@@ -1,0 +1,596 @@
+{
+ "abcm2ps_warnings": {
+  "kern-M/converter21:kern2abc/test_mono_scores_mozart_sonata09_1_right_hand__r11": "Bad character in grace note sequence／EOLN in grace note sequence",
+  "kern-P/converter21:kern2abc/scarlatti_L348K244__L348K244_2__r4": "Bad tie",
+  "kern-P/hum2abc/scarlatti_L348K244__L348K244_2__r4": "Bad tie",
+  "kern-P/music21+xml2abc/scarlatti_L348K244__L348K244_2__r4": "Bad tie",
+  "musicxml-P/converter21:xml2abc/5026309_p6-s3": "Bad tie／Decoration !///-! not defined",
+  "musicxml-P/converter21:xml2abc/6209607_p2-s3": "Bad tie",
+  "musicxml-P/converter21:xml2abc/6447342_p2-s2": "Decoration !courtesy! not defined",
+  "musicxml-P/converter21:xml2abc/6565727_p7-s2": "Decoration !///-! not defined",
+  "musicxml-P/converter21:xml2abc/6686901_p2-s1": "Decoration !sf! not defined",
+  "musicxml-P/xml2abc/5026309_p6-s3": "Decoration !///-! not defined",
+  "musicxml-P/xml2abc/6209607_p2-s3": "Bad tie",
+  "musicxml-P/xml2abc/6447342_p2-s2": "Decoration !courtesy! not defined",
+  "musicxml-P/xml2abc/6565727_p7-s2": "Decoration !///-! not defined"
+ },
+ "candidates": {
+  "0400eb3bbf": {
+   "evidence": {
+    "chords_gt": 6,
+    "chords_pred": 6,
+    "identical": true
+   },
+   "key": "musicxml-M/converter21:xml2kern/pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx",
+   "kind": "harte"
+  },
+  "0d5d1eb0f5": {
+   "evidence": {
+    "gt_slurs_not_drawn": 2,
+    "gt_unmatched": 2
+   },
+   "key": "kern-P/hum2abc/scarlatti_L008K461__L008K461_1__r1",
+   "kind": "dangling_slur"
+  },
+  "13f2ca2d8b": {
+   "evidence": {
+    "abcm2ps_warning": "Decoration !///-! not defined",
+    "tremolo_read_back": 1
+   },
+   "key": "musicxml-P/xml2abc/5026309_p6-s3",
+   "kind": "tremolo"
+  },
+  "2bcd966743": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 1
+   },
+   "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_sonata11_1c_right_hand__r1",
+   "kind": "dangling_slur"
+  },
+  "38dfe1f886": {
+   "evidence": {
+    "chords_gt": 12,
+    "chords_pred": 12,
+    "identical": true
+   },
+   "key": "abc-M/converter21:abc2kern/nmd_jigs_099",
+   "kind": "harte"
+  },
+  "399b80e84b": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 0
+   },
+   "key": "kern-M/hum2abc/test_mono_scores_mozart_sonata05_1_left_hand__r2",
+   "kind": "dangling_slur"
+  },
+  "42e3569ceb": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 0
+   },
+   "key": "kern-P/music21+xml2abc/scarlatti_L056K281__L056K281_1__r1",
+   "kind": "dangling_slur"
+  },
+  "4a9c27cc92": {
+   "evidence": {
+    "chords_gt": 5,
+    "chords_pred": 5,
+    "identical": true
+   },
+   "key": "abc-M/converter21:abc2kern/nmd_jigs_122",
+   "kind": "harte"
+  },
+  "4c8460017d": {
+   "evidence": {
+    "gt_ties_over_other_notes": 9
+   },
+   "key": "musicxml-P/converter21:xml2kern/6209607_p2-s3",
+   "kind": "gapped_tie"
+  },
+  "577929377b": {
+   "evidence": {
+    "chords_gt": 2,
+    "chords_pred": 2,
+    "identical": true
+   },
+   "key": "abc-M/converter21:abc2kern/nmd_reelsu-z_014",
+   "kind": "harte"
+  },
+  "5de08844db": {
+   "evidence": {
+    "chords_gt": 5,
+    "chords_pred": 5,
+    "identical": true
+   },
+   "key": "musicxml-M/converter21:xml2kern/pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY",
+   "kind": "harte"
+  },
+  "79a9bd975b": {
+   "evidence": {
+    "chords_gt": 5,
+    "chords_pred": 5,
+    "identical": true
+   },
+   "key": "musicxml-M/converter21:xml2kern/pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf",
+   "kind": "harte"
+  },
+  "7da9ffd78e": {
+   "evidence": {
+    "gt_slurs_not_drawn": 2,
+    "gt_unmatched": 2
+   },
+   "key": "kern-P/music21+xml2abc/scarlatti_L008K461__L008K461_1__r1",
+   "kind": "dangling_slur"
+  },
+  "92baf8c789": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 0
+   },
+   "key": "kern-P/hum2abc/mozart_sonata07_3__sonata07_3_5__r5",
+   "kind": "dangling_slur"
+  },
+  "9513b965b8": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 1
+   },
+   "key": "kern-M/hum2abc/test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2",
+   "kind": "dangling_slur"
+  },
+  "95bd63827a": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 1
+   },
+   "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_sonata12_1_right_hand__r3",
+   "kind": "dangling_slur"
+  },
+  "a82eb09480": {
+   "evidence": {
+    "gt_ties_over_other_notes": 9
+   },
+   "key": "musicxml-P/musicxml2hum/6209607_p2-s3",
+   "kind": "gapped_tie"
+  },
+  "c27382c268": {
+   "evidence": {
+    "chords_gt": 7,
+    "chords_pred": 7,
+    "identical": true
+   },
+   "key": "abc-M/converter21:abc2kern/nmd_jigs_212",
+   "kind": "harte"
+  },
+  "c466817517": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 1
+   },
+   "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2",
+   "kind": "dangling_slur"
+  },
+  "eaf1579654": {
+   "evidence": {
+    "gt_slurs_not_drawn": 1,
+    "gt_unmatched": 1
+   },
+   "key": "kern-M/hum2abc/test_mono_scores_mozart_sonata11_1c_right_hand__r1",
+   "kind": "dangling_slur"
+  },
+  "fbced232ac": {
+   "evidence": {
+    "chords_gt": 6,
+    "chords_pred": 6,
+    "identical": true
+   },
+   "key": "abc-M/converter21:abc2kern/nmd_morris_018",
+   "kind": "harte"
+  }
+ },
+ "musescore_lost": {
+  "abc-M/abc2xml/nmd_reelsd-g_056": {
+   "direction:words": 1
+  },
+  "kern-M/converter21/test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+   "ornaments:delayed-turn": 1
+  },
+  "kern-M/music21/test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+   "ornaments:accidental-mark": 2
+  },
+  "kern-P/converter21/mozart_sonata07_3__sonata07_3_5__r5": {
+   "tied": 3
+  },
+  "kern-P/hum2xml/chopin_mazurka06_3__mazurka06_3_1__r2": {
+   "articulations:accent": 3,
+   "articulations:staccato": 28
+  },
+  "kern-P/hum2xml/liszt_etude10_05__etude10_05_1__r2": {
+   "articulations:accent": 2,
+   "articulations:staccato": 21
+  },
+  "kern-P/hum2xml/mozart_sonata07_3__sonata07_3_5__r5": {
+   "tied": 3
+  },
+  "kern-P/hum2xml/scarlatti_L348K244__L348K244_2__r4": {
+   "articulations:staccato": 3
+  },
+  "kern-P/music21/haydn_sonata15_1__sonata15_1_1__r4": {
+   "ornaments:accidental-mark": 1
+  },
+  "kern-P/music21/mozart_sonata07_3__sonata07_3_5__r5": {
+   "tied": 3
+  },
+  "musicxml-M/gt/pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+   "direction:segno": 1
+  },
+  "musicxml-P/gt/6209607_p2-s3": {
+   "tied": 1
+  },
+  "musicxml-P/gt/6243836_p6-s4": {
+   "direction:wedge": 1,
+   "slur": 1
+  },
+  "musicxml-P/gt/6447342_p2-s2": {
+   "slur": 1
+  },
+  "musicxml-P/gt/6565727_p7-s2": {
+   "direction:words": 1
+  },
+  "musicxml-P/gt/6586696_p4-s1": {
+   "direction:dashes": 1,
+   "direction:words": 1
+  },
+  "musicxml-P/gt/6686901_p2-s1": {
+   "direction:words": 8
+  },
+  "musicxml-P/gt/6993176_p5-s3": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:delinearize/6209607_p2-s3": {
+   "tied": 1
+  },
+  "musicxml-P/olimpic:delinearize/6243836_p6-s4": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:delinearize/6447342_p2-s2": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:delinearize/6993176_p5-s3": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:linearize/6209607_p2-s3": {
+   "tied": 1
+  },
+  "musicxml-P/olimpic:linearize/6243836_p6-s4": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:linearize/6447342_p2-s2": {
+   "slur": 1
+  },
+  "musicxml-P/olimpic:linearize/6993176_p5-s3": {
+   "slur": 1
+  }
+ },
+ "note": "由 tools/render_audit.py 產生；人工判斷見 render_review.json",
+ "render_fail": {
+  "musicxml-M/converter21:xml2abc/pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+   "has_X_field": false
+  },
+  "musicxml-M/converter21:xml2abc/pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+   "has_X_field": false
+  },
+  "musicxml-M/converter21:xml2abc/pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+   "has_X_field": false
+  },
+  "musicxml-M/converter21:xml2abc/pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+   "has_X_field": false
+  }
+ },
+ "verovio_kern": {
+  "files": {
+   "abc-M/converter21:abc2kern/nmd_hpps_052": {
+    "lost": {
+     "harm": 4
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_099": {
+    "lost": {
+     "harm": 12
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_122": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_133": {
+    "lost": {
+     "harm": 6
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_203": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_212": {
+    "lost": {
+     "harm": 7
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_247": {
+    "lost": {
+     "harm": 14
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_jigs_265": {
+    "lost": {
+     "harm": 6
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_morris_018": {
+    "lost": {
+     "harm": 6
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsa-c_035": {
+    "lost": {
+     "harm": 4
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsd-g_012": {
+    "lost": {
+     "harm": 4
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsd-g_056": {
+    "lost": {
+     "harm": 8
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsh-l_017": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsh-l_022": {
+    "lost": {
+     "harm": 6
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsh-l_044": {
+    "lost": {
+     "harm": 9
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsm-q_029": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsm-q_054": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsm-q_075": {
+    "lost": {
+     "harm": 3
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsu-z_014": {
+    "lost": {
+     "harm": 2
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "abc-M/converter21:abc2kern/nmd_reelsu-z_034": {
+    "lost": {
+     "harm": 3
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "kern-M/gt/test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "kern-M/gt/test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "kern-M/gt/test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "kern-M/gt/test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "kern-P/gt/mozart_sonata07_3__sonata07_3_5__r5": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "kern-P/gt/scarlatti_L008K461__L008K461_1__r1": {
+    "lost": {
+     "slur_start": 2
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 2
+   },
+   "kern-P/gt/scarlatti_L056K281__L056K281_1__r1": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "kern-P/gt/scarlatti_L336K093__L336K093_4__r1": {
+    "lost": {
+     "slur_start": 2
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-M/converter21:xml2kern/pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-M/converter21:xml2kern/pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+    "lost": {
+     "harm": 5
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-M/converter21:xml2kern/pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+    "lost": {
+     "harm": 6
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-M/converter21:xml2kern/pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+    "lost": {
+     "harm": 3
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-M/verovio:xml2kern/pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "musicxml-P/converter21:xml2kern/6209607_p2-s3": {
+    "lost": {
+     "arpeggio": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-P/converter21:xml2kern/6565727_p7-s2": {
+    "lost": {
+     "accent": 160,
+     "note": 387
+    },
+    "tremolo_spine": true,
+    "unmatched_slurs": 0
+   },
+   "musicxml-P/converter21:xml2kern/6993176_p5-s3": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "musicxml-P/musicxml2hum/6209607_p2-s3": {
+    "lost": {
+     "arpeggio": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   },
+   "musicxml-P/musicxml2hum/6243836_p6-s4": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "musicxml-P/musicxml2hum/6447342_p2-s2": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 1
+   },
+   "musicxml-P/musicxml2hum/6570310_p2-s4": {
+    "lost": {
+     "note": 91
+    },
+    "tremolo_spine": true,
+    "unmatched_slurs": 0
+   },
+   "musicxml-P/musicxml2hum/6993176_p5-s3": {
+    "lost": {
+     "slur_start": 1
+    },
+    "tremolo_spine": false,
+    "unmatched_slurs": 0
+   }
+  },
+  "harm_spine_drawn": {
+   "**harm": 1,
+   "**harte": 0,
+   "**mxhm": 1
+  },
+  "spine_types": {
+   "**dynam": 26,
+   "**harte": 24,
+   "**kern": 177,
+   "**mxhm": 24,
+   "**xmlid": 20
+  }
+ }
+}

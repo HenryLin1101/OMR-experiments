@@ -1,0 +1,71 @@
+{
+  "phase": "2",
+  "design": "方案 B：各模型原生粒度，評估單位為頁面",
+  "test_set": "data/phase1_page（118 頁 / 646 system，seed 20260905）",
+  "machine": "kai（TITAN RTX 24GB），SMT++ 與 LEGATO 併行",
+  "note": "僅統計數字，不含任何 SMB 衍生內容，可版控",
+  "models": {
+    "smt": {
+      "n": 118,
+      "status": {
+        "ok": 118
+      },
+      "failure_rate_pct": 0.0,
+      "seconds_total": 12871,
+      "seconds_median": 114,
+      "tokens_median": 2213,
+      "resized_pages": 118,
+      "scale_median": 1.69
+    },
+    "legato": {
+      "n": 118,
+      "status": {
+        "ok": 104,
+        "truncated": 14
+      },
+      "failure_rate_pct": 11.9,
+      "seconds_total": 9969,
+      "seconds_median": 67,
+      "seconds_max": 224,
+      "abc_chars_median": 2339
+    },
+    "zeus": {
+      "n": 118,
+      "n_systems": 646,
+      "measures_total": 3252,
+      "measures_median": 27
+    },
+    "smt_noupscale": {
+      "n": 118,
+      "status": {
+        "ok": 108,
+        "truncated": 10
+      },
+      "failure_rate_pct": 8.5,
+      "seconds_total": 9896,
+      "seconds_median": 29,
+      "tokens_median": 1213,
+      "resized_pages": 14
+    }
+  },
+  "ablation": {
+    "smt_preprocessing_scale": {
+      "note": "同一模型/資料/權重，只改輸入圖片縮放",
+      "only_shrink（舊）": {
+        "CER": 79.07,
+        "SER": 83.05,
+        "LER": 104.26,
+        "truncated": 10,
+        "length_ratio_median": 0.53
+      },
+      "scale_to_fill（新）": {
+        "CER": 34.92,
+        "SER": 44.64,
+        "LER": 74.55,
+        "truncated": 0,
+        "length_ratio_median": 1.03
+      },
+      "pages_improved": "102/118"
+    }
+  }
+}

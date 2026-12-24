@@ -1,0 +1,31 @@
+{
+ "recorded": "2026-10-09",
+ "platform": "macOS arm64；Python 工具用 exp2/.venv（Python 3.12）",
+ "tools": {
+  "music21": {"engine": "music21", "version": "10.5.0", "source": "PyPI"},
+  "converter21": {"engine": "converter21", "version": "4.0.2", "source": "PyPI",
+                  "note": "內附 Vree 的 abc2xml 268、xml2abc 172；ABC 讀寫走這兩支"},
+  "verovio": {"engine": "verovio", "version": "6.3.0-425dd7b", "source": "PyPI",
+              "note": "MusicXML → kern 走 Verovio 自己的 MusicXML 匯入 → MEI → convertMEIToHumdrum；不用 musicxml-hum 模式（那是 humlib 引擎）"},
+  "hum2xml / hum2abc": {"engine": "humextra", "version": "commit 3247806（2025-10-16）", "source": "github.com/craigsapp/humextra，自行編譯"},
+  "musicxml2hum": {"engine": "humlib", "version": "commit df7fdc2（2026-08-27）", "source": "github.com/craigsapp/humlib，自行編譯"},
+  "abc2xml": {"engine": "Vree abc2xml", "version": "268（官方最新）", "source": "https://wim.vree.org/svgParse/abc2xml.py-268.zip",
+              "sha256": "7beb1483e1a5c1f744a1faff71dda8f6cd68e1e9c75ab5b44eeeadc30754461f"},
+  "xml2abc": {"engine": "Vree xml2abc", "version": "177（官方最新）", "source": "https://wim.vree.org/svgParse/xml2abc.py-177.zip",
+              "sha256": "158ae6ac87c34b7f170a7a57712206fac756e0434806e38a280f6fd968c8816d"},
+  "legato:abc2xml": {"engine": "Vree abc2xml", "version": "245（LEGATO 內附）＋ cleanup_abc", "source": "legato commit 179c228"},
+  "olimpic linearize / delinearize": {"engine": "olimpic", "version": "commit a30b153（2024-09-19）",
+                                      "note": "linearize 用 Linearizer API；官方 CLI 只讀輸入的第一行，多行 MusicXML 必定失敗"}
+ },
+ "metrics": {
+  "musicdiff": {"version": "5.2", "source": "PyPI", "installed": "2026-10-17",
+                "note": "Stage 4 自動指標（OMR-NED）；與實驗一相同版本。安裝前後 uv pip freeze 只多了 musicdiff，受測工具版本未變"}
+ },
+ "renderers": {
+  "verovio": "6.3.0（kern）",
+  "abcm2ps": "8.14.18（2026-01-28，Homebrew）",
+  "rsvg-convert": "SVG → PNG",
+  "MuseScore 4": "4.7.5（實際用 Homebrew 的 /opt/homebrew/bin/mscore，exec 到 ~/Applications 的 MuseScore 4.app；全域 /Applications/MuseScore 4.app 仍是 0 bytes 空殼。2026-11-18 更正：舊註寫「尚未安裝」是錯的，第 4 步渲染確實用了它）"
+ },
+ "same_engine_versions": "Vree abc2xml 本機同時有 244（PyPI abc-xml-converter）、245（LEGATO）、268（官方與 converter21）；xml2abc 有 147（PyPI）、172（converter21）、177（官方）"
+}

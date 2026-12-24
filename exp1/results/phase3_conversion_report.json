@@ -1,0 +1,148 @@
+{
+  "round2": {
+    "representation": "krn",
+    "models": {
+      "gt": {
+        "tool": "native",
+        "hops": 0,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "native": 118
+        }
+      },
+      "smt": {
+        "tool": "native",
+        "hops": 0,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "native": 118
+        }
+      },
+      "zeus": {
+        "tool": "lmx_to_kern",
+        "hops": 2,
+        "n": 118,
+        "ok": 117,
+        "ok_pct": 99.2,
+        "paths": {
+          "musicxml2hum": 117,
+          "failed": 1
+        }
+      },
+      "legato": {
+        "tool": "abc_to_kern",
+        "hops": 2,
+        "n": 118,
+        "ok": 115,
+        "ok_pct": 97.5,
+        "paths": {
+          "musicxml2hum": 115,
+          "failed": 3
+        }
+      }
+    }
+  },
+  "round1": {
+    "representation": "musicxml",
+    "models": {
+      "gt": {
+        "tool": "kern_to_musicxml",
+        "hops": 1,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "music21": 118
+        }
+      },
+      "smt": {
+        "tool": "kern_to_musicxml",
+        "hops": 1,
+        "n": 118,
+        "ok": 49,
+        "ok_pct": 41.5,
+        "paths": {
+          "music21+repair": 31,
+          "failed": 69,
+          "music21": 18
+        }
+      },
+      "zeus": {
+        "tool": "lmx_to_musicxml",
+        "hops": 1,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "olimpic-delinearizer": 118
+        }
+      },
+      "legato": {
+        "tool": "abc_to_musicxml",
+        "hops": 1,
+        "n": 118,
+        "ok": 117,
+        "ok_pct": 99.2,
+        "paths": {
+          "abc2xml": 117,
+          "failed": 1
+        }
+      }
+    }
+  },
+  "round3": {
+    "representation": "abc",
+    "models": {
+      "gt": {
+        "tool": "kern_to_abc_via_xml",
+        "hops": 2,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "xml2abc": 118
+        },
+        "slur_marks_stripped": 0
+      },
+      "smt": {
+        "tool": "kern_to_abc_via_xml",
+        "hops": 2,
+        "n": 118,
+        "ok": 49,
+        "ok_pct": 41.5,
+        "paths": {
+          "xml2abc": 49,
+          "failed": 69
+        },
+        "slur_marks_stripped": 0
+      },
+      "zeus": {
+        "tool": "lmx_to_abc_via_xml",
+        "hops": 2,
+        "n": 118,
+        "ok": 117,
+        "ok_pct": 99.2,
+        "paths": {
+          "xml2abc": 117,
+          "failed": 1
+        },
+        "slur_marks_stripped": 5118
+      },
+      "legato": {
+        "tool": "native",
+        "hops": 0,
+        "n": 118,
+        "ok": 118,
+        "ok_pct": 100.0,
+        "paths": {
+          "native": 118
+        },
+        "slur_marks_stripped": 9443
+      }
+    }
+  }
+}

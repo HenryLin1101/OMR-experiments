@@ -1,0 +1,26 @@
+diff --git a/legato/models/modeling_legato.py b/legato/models/modeling_legato.py
+index 4595795..031dcb0 100644
+--- a/legato/models/modeling_legato.py
++++ b/legato/models/modeling_legato.py
+@@ -64,7 +64,7 @@ class LegatoModel(MllamaForConditionalGeneration):
+             logger.info(f"Loading vision encoder from {encoder_ref}")
+             if 'config' in kwargs:
+                 kwargs.pop('config')
+-            model.model.vision_model = MllamaVisionModel.from_pretrained(encoder_ref, *model_args, **kwargs)
++            model.model.vision_model = MllamaVisionModel.from_pretrained(encoder_ref, config=model.config.vision_config, *model_args, **kwargs)
+             model.config.vision_config = model.vision_model.config
+             for param in model.vision_model.parameters():
+                 param.requires_grad = False
+diff --git a/requirements.txt b/requirements.txt
+index 029469f..7d7a72f 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -2,7 +2,7 @@ accelerate==1.8.0
+ datasets==3.2.0
+ fire==0.7.0
+ transformers==4.54.0
+-torch==2.6.0
++torch==2.9.0
+ pillow==11.1.0
+ numpy==1.26.4
+ deepspeed

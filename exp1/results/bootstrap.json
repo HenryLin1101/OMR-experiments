@@ -1,0 +1,848 @@
+{
+  "B": 10000,
+  "seed": 20260919,
+  "views": {
+    "① all（主結果）": {
+      "n_pages": 118,
+      "rounds": {
+        "R1 TEDn": {
+          "point": {
+            "smt": 80.283,
+            "zeus": 48.709,
+            "legato": 43.506
+          },
+          "ci95": {
+            "smt": [
+              74.701,
+              85.614
+            ],
+            "zeus": [
+              46.049,
+              51.671
+            ],
+            "legato": [
+              39.554,
+              47.791
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0207
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 0.9793,
+            "zeus / legato / smt": 0.0207
+          }
+        },
+        "R2 OMR-NED": {
+          "point": {
+            "smt": 73.482,
+            "zeus": 57.681,
+            "legato": 44.012
+          },
+          "ci95": {
+            "smt": [
+              67.432,
+              79.801
+            ],
+            "zeus": [
+              54.186,
+              61.043
+            ],
+            "legato": [
+              39.415,
+              48.792
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 1.0
+          }
+        },
+        "R3 CER": {
+          "point": {
+            "smt": 83.26,
+            "zeus": 83.734,
+            "legato": 72.733
+          },
+          "ci95": {
+            "smt": [
+              78.318,
+              87.947
+            ],
+            "zeus": [
+              78.006,
+              90.0
+            ],
+            "legato": [
+              66.877,
+              78.884
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.5341,
+            "smt<legato": 0.0021,
+            "zeus<legato": 0.003
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.5321,
+            "legato / zeus / smt": 0.4629,
+            "zeus / legato / smt": 0.0029,
+            "smt / legato / zeus": 0.002,
+            "zeus / smt / legato": 0.0001
+          }
+        },
+        "R3 SER": {
+          "point": {
+            "smt": 88.825,
+            "zeus": 82.046,
+            "legato": 71.148
+          },
+          "ci95": {
+            "smt": [
+              84.635,
+              92.872
+            ],
+            "zeus": [
+              78.146,
+              85.888
+            ],
+            "legato": [
+              67.627,
+              75.303
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0121,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 0.9878,
+            "legato / smt / zeus": 0.0122
+          }
+        },
+        "R3 LER": {
+          "point": {
+            "smt": 86.701,
+            "zeus": 99.557,
+            "legato": 90.404
+          },
+          "ci95": {
+            "smt": [
+              83.267,
+              89.97
+            ],
+            "zeus": [
+              95.027,
+              104.329
+            ],
+            "legato": [
+              86.861,
+              93.987
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 0.9501,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.9512,
+            "legato / smt / zeus": 0.0488
+          }
+        }
+      },
+      "flips": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "smt/zeus": 0.0,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0207
+        },
+        "R1 TEDn vs R3 CER": {
+          "smt/zeus": 0.5341,
+          "smt/legato": 0.0021,
+          "zeus/legato": 0.0211
+        },
+        "R1 TEDn vs R3 SER": {
+          "smt/zeus": 0.0121,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0207
+        },
+        "R1 TEDn vs R3 LER": {
+          "smt/zeus": 1.0,
+          "smt/legato": 0.9501,
+          "zeus/legato": 0.0207
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "smt/zeus": 0.5341,
+          "smt/legato": 0.0021,
+          "zeus/legato": 0.003
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "smt/zeus": 0.0121,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "smt/zeus": 1.0,
+          "smt/legato": 0.9501,
+          "zeus/legato": 0.0
+        },
+        "R3 CER vs R3 SER": {
+          "smt/zeus": 0.522,
+          "smt/legato": 0.0021,
+          "zeus/legato": 0.003
+        },
+        "R3 CER vs R3 LER": {
+          "smt/zeus": 0.4659,
+          "smt/legato": 0.948,
+          "zeus/legato": 0.003
+        },
+        "R3 SER vs R3 LER": {
+          "smt/zeus": 0.9879,
+          "smt/legato": 0.9501,
+          "zeus/legato": 0.0
+        }
+      }
+    },
+    "② no_failure（排除轉換失敗）": {
+      "n_pages": 45,
+      "rounds": {
+        "R1 TEDn": {
+          "point": {
+            "smt": 48.418,
+            "zeus": 49.55,
+            "legato": 38.129
+          },
+          "ci95": {
+            "smt": [
+              41.234,
+              56.017
+            ],
+            "zeus": [
+              45.421,
+              53.865
+            ],
+            "legato": [
+              33.082,
+              43.892
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.6069,
+            "smt<legato": 0.0029,
+            "zeus<legato": 0.0004
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.604,
+            "legato / zeus / smt": 0.3928,
+            "smt / legato / zeus": 0.0028,
+            "zeus / legato / smt": 0.0003,
+            "smt / zeus / legato": 0.0001
+          }
+        },
+        "R2 OMR-NED": {
+          "point": {
+            "smt": 49.936,
+            "zeus": 61.393,
+            "legato": 45.503
+          },
+          "ci95": {
+            "smt": [
+              42.817,
+              57.491
+            ],
+            "zeus": [
+              55.116,
+              67.441
+            ],
+            "legato": [
+              38.635,
+              52.731
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.9875,
+            "smt<legato": 0.0995,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.888,
+            "smt / legato / zeus": 0.0995,
+            "legato / zeus / smt": 0.0125
+          }
+        },
+        "R3 CER": {
+          "point": {
+            "smt": 52.789,
+            "zeus": 86.28,
+            "legato": 65.926
+          },
+          "ci95": {
+            "smt": [
+              46.205,
+              59.713
+            ],
+            "zeus": [
+              75.392,
+              98.401
+            ],
+            "legato": [
+              56.554,
+              76.831
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 0.9951,
+            "zeus<legato": 0.0051
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.99,
+            "smt / zeus / legato": 0.0051,
+            "legato / smt / zeus": 0.0049
+          }
+        },
+        "R3 SER": {
+          "point": {
+            "smt": 66.702,
+            "zeus": 82.588,
+            "legato": 67.759
+          },
+          "ci95": {
+            "smt": [
+              58.728,
+              75.849
+            ],
+            "zeus": [
+              75.618,
+              89.814
+            ],
+            "legato": [
+              62.733,
+              72.76
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.9975,
+            "smt<legato": 0.6168,
+            "zeus<legato": 0.0006
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.6169,
+            "legato / smt / zeus": 0.38,
+            "legato / zeus / smt": 0.0025,
+            "smt / zeus / legato": 0.0006
+          }
+        },
+        "R3 LER": {
+          "point": {
+            "smt": 64.045,
+            "zeus": 97.228,
+            "legato": 84.644
+          },
+          "ci95": {
+            "smt": [
+              60.173,
+              68.234
+            ],
+            "zeus": [
+              89.302,
+              105.882
+            ],
+            "legato": [
+              79.432,
+              90.223
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 1.0,
+            "zeus<legato": 0.0029
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.9967,
+            "smt / zeus / legato": 0.0033
+          }
+        }
+      },
+      "flips": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "smt/zeus": 0.3806,
+          "smt/legato": 0.0976,
+          "zeus/legato": 0.0004
+        },
+        "R1 TEDn vs R3 CER": {
+          "smt/zeus": 0.3931,
+          "smt/legato": 0.9922,
+          "zeus/legato": 0.0049
+        },
+        "R1 TEDn vs R3 SER": {
+          "smt/zeus": 0.3908,
+          "smt/legato": 0.6141,
+          "zeus/legato": 0.001
+        },
+        "R1 TEDn vs R3 LER": {
+          "smt/zeus": 0.3931,
+          "smt/legato": 0.9971,
+          "zeus/legato": 0.0031
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "smt/zeus": 0.0125,
+          "smt/legato": 0.8958,
+          "zeus/legato": 0.0051
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "smt/zeus": 0.0128,
+          "smt/legato": 0.5535,
+          "zeus/legato": 0.0006
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "smt/zeus": 0.0125,
+          "smt/legato": 0.9005,
+          "zeus/legato": 0.0029
+        },
+        "R3 CER vs R3 SER": {
+          "smt/zeus": 0.0025,
+          "smt/legato": 0.3783,
+          "zeus/legato": 0.0051
+        },
+        "R3 CER vs R3 LER": {
+          "smt/zeus": 0.0,
+          "smt/legato": 0.0049,
+          "zeus/legato": 0.0042
+        },
+        "R3 SER vs R3 LER": {
+          "smt/zeus": 0.0025,
+          "smt/legato": 0.3832,
+          "zeus/legato": 0.0029
+        }
+      }
+    },
+    "③ no_collapse（排除 LEGATO 崩壞）": {
+      "n_pages": 104,
+      "rounds": {
+        "R1 TEDn": {
+          "point": {
+            "smt": 79.006,
+            "zeus": 48.908,
+            "legato": 38.231
+          },
+          "ci95": {
+            "smt": [
+              72.947,
+              84.777
+            ],
+            "zeus": [
+              45.95,
+              52.203
+            ],
+            "legato": [
+              35.193,
+              41.581
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 1.0
+          }
+        },
+        "R2 OMR-NED": {
+          "point": {
+            "smt": 71.734,
+            "zeus": 57.581,
+            "legato": 38.055
+          },
+          "ci95": {
+            "smt": [
+              65.179,
+              78.701
+            ],
+            "zeus": [
+              53.784,
+              61.267
+            ],
+            "legato": [
+              34.393,
+              41.848
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0004,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 0.9996,
+            "legato / smt / zeus": 0.0004
+          }
+        },
+        "R3 CER": {
+          "point": {
+            "smt": 82.048,
+            "zeus": 83.724,
+            "legato": 67.249
+          },
+          "ci95": {
+            "smt": [
+              76.616,
+              87.005
+            ],
+            "zeus": [
+              77.233,
+              90.83
+            ],
+            "legato": [
+              61.996,
+              72.596
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.632,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0001
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.632,
+            "legato / zeus / smt": 0.3679,
+            "zeus / legato / smt": 0.0001
+          }
+        },
+        "R3 SER": {
+          "point": {
+            "smt": 88.022,
+            "zeus": 81.114,
+            "legato": 67.842
+          },
+          "ci95": {
+            "smt": [
+              83.442,
+              92.348
+            ],
+            "zeus": [
+              76.787,
+              85.519
+            ],
+            "legato": [
+              64.996,
+              70.534
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.0187,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / zeus / smt": 0.9813,
+            "legato / smt / zeus": 0.0187
+          }
+        },
+        "R3 LER": {
+          "point": {
+            "smt": 86.263,
+            "zeus": 99.881,
+            "legato": 89.333
+          },
+          "ci95": {
+            "smt": [
+              82.634,
+              89.745
+            ],
+            "zeus": [
+              94.947,
+              105.277
+            ],
+            "legato": [
+              85.749,
+              93.03
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 0.9064,
+            "zeus<legato": 0.0001
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.9078,
+            "legato / smt / zeus": 0.0921,
+            "smt / zeus / legato": 0.0001
+          }
+        }
+      },
+      "flips": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "smt/zeus": 0.0004,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0
+        },
+        "R1 TEDn vs R3 CER": {
+          "smt/zeus": 0.632,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0001
+        },
+        "R1 TEDn vs R3 SER": {
+          "smt/zeus": 0.0187,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0
+        },
+        "R1 TEDn vs R3 LER": {
+          "smt/zeus": 1.0,
+          "smt/legato": 0.9064,
+          "zeus/legato": 0.0001
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "smt/zeus": 0.6316,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0001
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "smt/zeus": 0.0185,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "smt/zeus": 0.9996,
+          "smt/legato": 0.9064,
+          "zeus/legato": 0.0001
+        },
+        "R3 CER vs R3 SER": {
+          "smt/zeus": 0.6133,
+          "smt/legato": 0.0,
+          "zeus/legato": 0.0001
+        },
+        "R3 CER vs R3 LER": {
+          "smt/zeus": 0.368,
+          "smt/legato": 0.9064,
+          "zeus/legato": 0.0
+        },
+        "R3 SER vs R3 LER": {
+          "smt/zeus": 0.9813,
+          "smt/legato": 0.9064,
+          "zeus/legato": 0.0001
+        }
+      }
+    },
+    "④ neither（兩者皆排除）": {
+      "n_pages": 41,
+      "rounds": {
+        "R1 TEDn": {
+          "point": {
+            "smt": 48.09,
+            "zeus": 49.434,
+            "legato": 35.236
+          },
+          "ci95": {
+            "smt": [
+              40.492,
+              55.898
+            ],
+            "zeus": [
+              44.979,
+              54.16
+            ],
+            "legato": [
+              31.012,
+              40.041
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.6258,
+            "smt<legato": 0.0,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.6258,
+            "legato / zeus / smt": 0.3742
+          }
+        },
+        "R2 OMR-NED": {
+          "point": {
+            "smt": 48.933,
+            "zeus": 61.086,
+            "legato": 42.344
+          },
+          "ci95": {
+            "smt": [
+              41.388,
+              56.694
+            ],
+            "zeus": [
+              54.581,
+              67.361
+            ],
+            "legato": [
+              36.069,
+              48.937
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.9893,
+            "smt<legato": 0.0222,
+            "zeus<legato": 0.0
+          },
+          "rank_freq": {
+            "legato / smt / zeus": 0.9671,
+            "smt / legato / zeus": 0.0222,
+            "legato / zeus / smt": 0.0107
+          }
+        },
+        "R3 CER": {
+          "point": {
+            "smt": 52.87,
+            "zeus": 86.73,
+            "legato": 62.377
+          },
+          "ci95": {
+            "smt": [
+              46.053,
+              60.006
+            ],
+            "zeus": [
+              75.052,
+              99.687
+            ],
+            "legato": [
+              53.581,
+              72.402
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 0.9708,
+            "zeus<legato": 0.0005
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.9705,
+            "legato / smt / zeus": 0.029,
+            "smt / zeus / legato": 0.0005
+          }
+        },
+        "R3 SER": {
+          "point": {
+            "smt": 66.655,
+            "zeus": 82.586,
+            "legato": 66.812
+          },
+          "ci95": {
+            "smt": [
+              58.399,
+              76.281
+            ],
+            "zeus": [
+              75.191,
+              90.382
+            ],
+            "legato": [
+              61.67,
+              72.106
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 0.9965,
+            "smt<legato": 0.5569,
+            "zeus<legato": 0.0004
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.5572,
+            "legato / smt / zeus": 0.4389,
+            "legato / zeus / smt": 0.0035,
+            "smt / zeus / legato": 0.0004
+          }
+        },
+        "R3 LER": {
+          "point": {
+            "smt": 64.682,
+            "zeus": 98.311,
+            "legato": 85.117
+          },
+          "ci95": {
+            "smt": [
+              60.436,
+              68.884
+            ],
+            "zeus": [
+              90.032,
+              107.312
+            ],
+            "legato": [
+              79.593,
+              91.079
+            ]
+          },
+          "p_better": {
+            "smt<zeus": 1.0,
+            "smt<legato": 1.0,
+            "zeus<legato": 0.0034
+          },
+          "rank_freq": {
+            "smt / legato / zeus": 0.9965,
+            "smt / zeus / legato": 0.0035
+          }
+        }
+      },
+      "flips": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "smt/zeus": 0.3635,
+          "smt/legato": 0.0222,
+          "zeus/legato": 0.0
+        },
+        "R1 TEDn vs R3 CER": {
+          "smt/zeus": 0.3742,
+          "smt/legato": 0.9708,
+          "zeus/legato": 0.0005
+        },
+        "R1 TEDn vs R3 SER": {
+          "smt/zeus": 0.3709,
+          "smt/legato": 0.5569,
+          "zeus/legato": 0.0004
+        },
+        "R1 TEDn vs R3 LER": {
+          "smt/zeus": 0.3742,
+          "smt/legato": 1.0,
+          "zeus/legato": 0.0034
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "smt/zeus": 0.0107,
+          "smt/legato": 0.9488,
+          "zeus/legato": 0.0005
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "smt/zeus": 0.0114,
+          "smt/legato": 0.5421,
+          "zeus/legato": 0.0004
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "smt/zeus": 0.0107,
+          "smt/legato": 0.9778,
+          "zeus/legato": 0.0034
+        },
+        "R3 CER vs R3 SER": {
+          "smt/zeus": 0.0035,
+          "smt/legato": 0.4139,
+          "zeus/legato": 0.0005
+        },
+        "R3 CER vs R3 LER": {
+          "smt/zeus": 0.0,
+          "smt/legato": 0.0292,
+          "zeus/legato": 0.0029
+        },
+        "R3 SER vs R3 LER": {
+          "smt/zeus": 0.0035,
+          "smt/legato": 0.4431,
+          "zeus/legato": 0.0032
+        }
+      }
+    }
+  }
+}

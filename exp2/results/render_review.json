@@ -1,0 +1,112 @@
+{
+ "0400eb3bbf": {
+  "key": "musicxml-M/converter21:xml2kern/pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "0d5d1eb0f5": {
+  "key": "kern-P/hum2abc/scarlatti_L008K461__L008K461_1__r1",
+  "kind": "dangling",
+  "verdict": "only_renderer"
+ },
+ "13f2ca2d8b": {
+  "key": "musicxml-P/xml2abc/5026309_p6-s3",
+  "kind": "tremolo",
+  "verdict": "only_renderer"
+ },
+ "2bcd966743": {
+  "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_sonata11_1c_right_hand__r1",
+  "kind": "dangling",
+  "note": "輸出圖完全沒有圓滑線，原圖有三條圓滑線。GT有原圖有的圓滑線，但是GT最右邊少了一條原圖有的圓滑線。",
+  "verdict": "other_diff"
+ },
+ "38dfe1f886": {
+  "key": "abc-M/converter21:abc2kern/nmd_jigs_099",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "399b80e84b": {
+  "key": "kern-M/hum2abc/test_mono_scores_mozart_sonata05_1_left_hand__r2",
+  "kind": "dangling",
+  "verdict": "only_renderer"
+ },
+ "42e3569ceb": {
+  "key": "kern-P/music21+xml2abc/scarlatti_L056K281__L056K281_1__r1",
+  "kind": "dangling",
+  "note": "輸出圖只有下面的聲部有圓滑線（上面的聲部都沒有），原圖有九條圓滑線。GT有原圖有的圓滑線，但是GT最左邊和最右邊少了兩條原圖有的圓滑線。",
+  "verdict": "other_diff"
+ },
+ "4a9c27cc92": {
+  "key": "abc-M/converter21:abc2kern/nmd_jigs_122",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "4c8460017d": {
+  "key": "musicxml-P/converter21:xml2kern/6209607_p2-s3",
+  "kind": "ties",
+  "verdict": "only_renderer"
+ },
+ "577929377b": {
+  "key": "abc-M/converter21:abc2kern/nmd_reelsu-z_014",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "5de08844db": {
+  "key": "musicxml-M/converter21:xml2kern/pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "79a9bd975b": {
+  "key": "musicxml-M/converter21:xml2kern/pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "7da9ffd78e": {
+  "key": "kern-P/music21+xml2abc/scarlatti_L008K461__L008K461_1__r1",
+  "kind": "dangling",
+  "note": "輸出圖完全沒有圓滑線，原圖有九條圓滑線。GT有原圖有的圓滑線，但是GT最右邊少了兩條（兩聲部各一條）原圖有的圓滑線。",
+  "verdict": "other_diff"
+ },
+ "92baf8c789": {
+  "key": "kern-P/hum2abc/mozart_sonata07_3__sonata07_3_5__r5",
+  "kind": "dangling",
+  "verdict": "only_renderer"
+ },
+ "9513b965b8": {
+  "key": "kern-M/hum2abc/test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2",
+  "kind": "dangling",
+  "verdict": "only_renderer"
+ },
+ "95bd63827a": {
+  "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_sonata12_1_right_hand__r3",
+  "kind": "dangling",
+  "note": "輸出圖只有兩條圓滑線，原圖有七條圓滑線。GT有原圖有的圓滑線，但是GT最右邊少了一條原圖有的圓滑線。",
+  "verdict": "other_diff"
+ },
+ "a82eb09480": {
+  "key": "musicxml-P/musicxml2hum/6209607_p2-s3",
+  "kind": "ties",
+  "verdict": "only_renderer"
+ },
+ "c27382c268": {
+  "key": "abc-M/converter21:abc2kern/nmd_jigs_212",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ },
+ "c466817517": {
+  "key": "kern-M/music21+xml2abc/test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2",
+  "kind": "dangling",
+  "note": "輸出圖完全沒有圓滑線，原圖有四條圓滑線。GT有原圖有的圓滑線，但是GT最右邊少了一條原圖有的圓滑線。",
+  "verdict": "other_diff"
+ },
+ "eaf1579654": {
+  "key": "kern-M/hum2abc/test_mono_scores_mozart_sonata11_1c_right_hand__r1",
+  "kind": "dangling",
+  "verdict": "only_renderer"
+ },
+ "fbced232ac": {
+  "key": "abc-M/converter21:abc2kern/nmd_morris_018",
+  "kind": "harte",
+  "verdict": "only_renderer"
+ }
+}

@@ -1,0 +1,21 @@
+# 系統與 Python 產生的檔案
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 資料集與衍生資料（SMB 為 gated、CC BY-NC 4.0，不可散布）
+data/
+
+# setup.sh 下載的上游 repo、自行編譯的工具與快取
+/legato/
+/SMT/
+/olimpic-icdar24/
+/humextra/
+/humlib/
+.hf-cache/
+.uv-cache/
+
+# 執行紀錄
+logs/

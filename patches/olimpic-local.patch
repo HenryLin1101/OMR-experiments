@@ -1,0 +1,74 @@
+diff --git a/app/evaluation/TEDn_lmx_xml.py b/app/evaluation/TEDn_lmx_xml.py
+index 77d9da1..9a15847 100644
+--- a/app/evaluation/TEDn_lmx_xml.py
++++ b/app/evaluation/TEDn_lmx_xml.py
+@@ -1,6 +1,6 @@
+ from ..linearization.Delinearizer import Delinearizer
+ from .TEDn import TEDn, TEDnResult
+-from ..symbolic.Pruner import Pruner
++from ..symbolic.Pruner import Pruner, strip_slurs
+ from ..symbolic.actual_durations_to_fractional import actual_durations_to_fractional
+ from ..symbolic.debug_compare import compare_parts
+ import xml.etree.ElementTree as ET
+@@ -14,6 +14,7 @@ def TEDn_lmx_xml(
+     flavor: Literal["full", "lmx"],
+     debug=False,
+     canonicalize_gold=True,
++    prune_slurs=False,
+     errout: Optional[TextIO] = None
+ ) -> TEDnResult:
+     """
+@@ -36,6 +37,10 @@ def TEDn_lmx_xml(
+     :param bool canonicalize_gold: Run XML canonicalization on the gold string.
+         Not necessary, but recommended. It primarily strips away whitespace
+         (but TEDn ignores whitespace anyway).
++    :param bool prune_slurs: Drop every <slur> from both sides before scoring.
++        Needed when the gold comes from **kern, which no available converter
++        carries slurs out of, while the prediction does have them. Applies to
++        both flavors, unlike the rest of the pruning. See strip_slurs().
+     :param Optional[TextIO] errout: Delinearizer soft and hard errors are sent here.
+     """
+ 
+@@ -71,6 +76,11 @@ def TEDn_lmx_xml(
+             print("DELINEARIZATION CRASHED:", traceback.format_exc(), file=errout)
+         predicted_part = ET.Element("part") # pretend empty output
+     
++    # drop slurs before the flavor split, so that flavor="full" is covered too
++    if prune_slurs:
++        strip_slurs(gold_part)
++        strip_slurs(predicted_part)
++
+     # prune down to the elements that we actually predict
+     # (otherwise TEDn penalizes missing <direction> and various ornaments)
+     if flavor == "lmx":
+diff --git a/app/symbolic/Pruner.py b/app/symbolic/Pruner.py
+index a9560fc..cf57059 100644
+--- a/app/symbolic/Pruner.py
++++ b/app/symbolic/Pruner.py
+@@ -177,3 +177,26 @@ def allow_children(element: ET.Element, tags: set):
+     ]
+     for ch in children_to_remove:
+         element.remove(ch)
++
++
++def strip_slurs(part: ET.Element):
++    """Remove every <slur> from a part, and any <notations> left empty.
++
++    No kern -> MusicXML converter available to us carries slurs across:
++    music21's humdrum parser has them as an explicit TODO, and humextra's
++    hum2xml never implemented them. verovio does read them, but only emits
++    MEI. So a ground truth built from **kern has no slurs, while a model
++    going through olimpic's own delinearizer emits them — and TEDn scores
++    slurs, since LMX has slur:start/slur:stop and Pruner only strips their
++    numbering. That asymmetry penalizes a model for being right.
++
++    Applying this to the gold and to every prediction alike removes the
++    bias, at the cost of not evaluating slurs at all.
++    """
++    assert part.tag == "part"
++    for notations in part.iter("notations"):
++        prune_children(notations, {"slur"})
++    for note in part.iter("note"):
++        notations = note.find("notations")
++        if notations is not None and len(notations) == 0:
++            note.remove(notations)

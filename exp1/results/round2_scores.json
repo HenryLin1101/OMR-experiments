@@ -1,0 +1,1381 @@
+{
+  "metric": "OMR-NED",
+  "tool": "musicdiff._diff_omr_ned_metrics",
+  "aggregation": "micro：總 edit ÷ (總預測符號 + 總 GT 符號)",
+  "detail": "AllObjects & ~Slurs",
+  "unparseable": {
+    "smt": {
+      "repaired": 31,
+      "empty_parse": 69
+    },
+    "zeus": {
+      "missing": 1
+    },
+    "legato": {
+      "repaired": 4,
+      "missing": 2
+    }
+  },
+  "n_all": 118,
+  "n_convertible": 47,
+  "views": {
+    "main（全部 118 頁）": {
+      "n_pages": 118,
+      "scores": {
+        "smt": 73.48,
+        "zeus": 57.68,
+        "legato": 44.01
+      },
+      "n_missing": {
+        "smt": 69,
+        "zeus": 1,
+        "legato": 2
+      }
+    },
+    "附錄A（僅三模型都可計分）": {
+      "n_pages": 47,
+      "scores": {
+        "smt": 51.22,
+        "zeus": 62.14,
+        "legato": 46.47
+      },
+      "n_missing": {
+        "smt": 0,
+        "zeus": 0,
+        "legato": 0
+      }
+    }
+  },
+  "metrics": {
+    "omr_ned": {
+      "gold_size": {
+        "test_bach_bwv978_3_bwv978_3_1": 1863,
+        "test_beethoven_sonata01_2_sonata01_2_2": 1778,
+        "test_beethoven_sonata01_4_sonata01_4_4": 1703,
+        "test_beethoven_sonata02_1_sonata02_1_5": 1817,
+        "test_beethoven_sonata02_2_sonata02_2_1": 1772,
+        "test_beethoven_sonata03_1_sonata03_1_4": 1971,
+        "test_beethoven_sonata05_1_sonata05_1_2": 1697,
+        "test_beethoven_sonata07_4_sonata07_4_2": 1887,
+        "test_beethoven_sonata08_3_sonata08_3_4": 1432,
+        "test_beethoven_sonata09_2_sonata09_2_4": 832,
+        "test_beethoven_sonata10_2_sonata10_2_1": 1171,
+        "test_beethoven_sonata10_3_sonata10_3_1": 1489,
+        "test_beethoven_sonata11_1_sonata11_1_3": 2003,
+        "test_beethoven_sonata11_3_sonata11_3_1": 401,
+        "test_beethoven_sonata11_4_sonata11_4_5": 2500,
+        "test_beethoven_sonata13_1_sonata13_1_2": 1916,
+        "test_beethoven_sonata15_3_sonata15_3_1": 907,
+        "test_beethoven_sonata17_1_sonata17_1_6": 1426,
+        "test_beethoven_sonata20_2_sonata20_2_2": 1407,
+        "test_beethoven_sonata21_1_sonata21_1_14": 352,
+        "test_beethoven_sonata22_1_sonata22_1_3": 1465,
+        "test_beethoven_sonata22_2_sonata22_2_6": 2051,
+        "test_beethoven_sonata23_3_sonata23_3_1": 467,
+        "test_beethoven_sonata25_1_sonata25_1_5": 1426,
+        "test_beethoven_sonata26_1_sonata26_1_5": 1498,
+        "test_beethoven_sonata28_4_sonata28_4_5": 1887,
+        "test_beethoven_sonata31_1_sonata31_1_4": 2087,
+        "test_chopin_etude10_09_etude10_09_1": 1768,
+        "test_chopin_mazurka06_3_mazurka06_3_3": 1135,
+        "test_chopin_mazurka07_3_mazurka07_3_4": 1034,
+        "test_chopin_mazurka07_4_mazurka07_4_2": 1002,
+        "test_chopin_mazurka17_2_mazurka17_2_2": 1261,
+        "test_chopin_mazurka24_1_mazurka24_1_2": 1395,
+        "test_chopin_mazurka30_2_mazurka30_2_1": 1131,
+        "test_chopin_mazurka41_1_mazurka41_1_2": 1445,
+        "test_chopin_mazurka67_1_mazurka67_1_2": 1148,
+        "test_chopin_mazurka67_2_mazurka67_2_1": 779,
+        "test_chopin_mazurka68_4_mazurka68_4_1": 620,
+        "test_chopin_mazurka_51_mazurka_51_2": 1495,
+        "test_chopin_prelude28_02_prelude28_02_1": 1144,
+        "test_chopin_prelude28_23_prelude28_23_2": 1301,
+        "test_grieg_op12_2_op12_2_1": 880,
+        "test_grieg_op66_06_op66_06_1": 1207,
+        "test_haydn_sonata03_4_sonata03_4_7": 1538,
+        "test_haydn_sonata15_1_sonata15_1_1": 2017,
+        "test_haydn_sonata16_2_sonata16_2_1": 1579,
+        "test_haydn_sonata29_3_sonata29_3_1": 1846,
+        "test_haydn_sonata53_3_sonata53_3_4": 1459,
+        "test_haydn_sonata61_1_sonata61_1_3": 1625,
+        "test_hummel_prelude67_04_prelude67_04_1": 454,
+        "test_hummel_prelude67_13_prelude67_13_1": 507,
+        "test_hummel_prelude67_14_prelude67_14_1": 226,
+        "test_hummel_prelude67_20_prelude67_20_1": 401,
+        "test_joplin_augustan_augustan_4": 1165,
+        "test_joplin_binks_binks_5": 629,
+        "test_joplin_breeze_breeze_4": 2009,
+        "test_joplin_leola_leola_4": 1829,
+        "test_joplin_lilyqueen_lilyqueen_3": 1301,
+        "test_joplin_mapleleaf_mapleleaf_1": 1409,
+        "test_joplin_newrag_newrag_3": 2068,
+        "test_joplin_nonpareil_nonpareil_1": 1241,
+        "test_joplin_pleasant_pleasant_4": 953,
+        "test_joplin_rosebud_rosebud_2": 1375,
+        "test_joplin_roseleaf_roseleaf_3": 2084,
+        "test_joplin_searchlight_searchlight_2": 1274,
+        "test_liszt_etude10_05_etude10_05_4": 1786,
+        "test_mozart_Sonate_in_B_-_KV_281_27": 1895,
+        "test_mozart_Sonate_in_C_-_KV_545_125": 1364,
+        "test_mozart_Sonate_in_D_-_KV_576_150": 1637,
+        "test_mozart_Sonate_in_Es_-_KV_282_40": 1582,
+        "test_mozart_Sonate_in_G_-_KV_283_49": 1666,
+        "test_mozart_sonata02_1_sonata02_1_2": 1931,
+        "test_mozart_sonata03_1_sonata03_1_4": 2622,
+        "test_mozart_sonata03_3_sonata03_3_2": 1768,
+        "test_mozart_sonata04_1_sonata04_1_1": 1929,
+        "test_mozart_sonata04_2_sonata04_2_2": 1685,
+        "test_mozart_sonata04_3_sonata04_3_1": 2025,
+        "test_mozart_sonata06_3f_sonata06_3f_1": 981,
+        "test_mozart_sonata06_3j_sonata06_3j_1": 841,
+        "test_mozart_sonata06_3l_sonata06_3l_3": 1466,
+        "test_mozart_sonata07_2_sonata07_2_4": 357,
+        "test_mozart_sonata07_3_sonata07_3_1": 1996,
+        "test_mozart_sonata08_2_sonata08_2_1": 1467,
+        "test_mozart_sonata09_2_sonata09_2_3": 1182,
+        "test_mozart_sonata09_3_sonata09_3_5": 1997,
+        "test_mozart_sonata10_2_sonata10_2_2": 1971,
+        "test_mozart_sonata11_1b_sonata11_1b_1": 1092,
+        "test_mozart_sonata14_1_sonata14_1_4": 1609,
+        "test_mozart_sonata14_2_sonata14_2_3": 2350,
+        "test_mozart_sonata15_1_sonata15_1_3": 1761,
+        "test_mozart_sonata15_3_sonata15_3_2": 1854,
+        "test_mozart_sonata16_3_sonata16_3_3": 1170,
+        "test_mozart_sonata17_2_sonata17_2_1": 1137,
+        "test_mozart_viennese1_1_viennese1_1_1": 994,
+        "test_mozart_viennese6_1_viennese6_1_1": 1655,
+        "test_mozart_viennese6_2_viennese6_2_1": 1070,
+        "test_ravel_sonatine_1_sonatine_1_3": 1750,
+        "test_scarlatti_L003K502_L003K502_4": 1284,
+        "test_scarlatti_L008K461_L008K461_4": 1251,
+        "test_scarlatti_L016K306_L016K306_2": 1324,
+        "test_scarlatti_L053K075_L053K075_2": 985,
+        "test_scarlatti_L055K330_L055K330_2": 1087,
+        "test_scarlatti_L056K281_L056K281_2": 859,
+        "test_scarlatti_L064K148_L064K148_1": 1101,
+        "test_scarlatti_L154K235_L154K235_2": 1094,
+        "test_scarlatti_L166K085_L166K085_2": 1512,
+        "test_scarlatti_L240K369_L240K369_4": 1102,
+        "test_scarlatti_L267K052_L267K052_4": 893,
+        "test_scarlatti_L301K049_L301K049_4": 1055,
+        "test_scarlatti_L304K470_L304K470_6": 679,
+        "test_scarlatti_L319K442_L319K442_1": 862,
+        "test_scarlatti_L334K122_L334K122_3": 1202,
+        "test_scarlatti_L336K093_L336K093_3": 793,
+        "test_scarlatti_L339K512_L339K512_1": 653,
+        "test_scarlatti_L348K244_L348K244_1": 1356,
+        "test_scarlatti_L400K360_L400K360_4": 591,
+        "test_scarlatti_L481K025_L481K025_2": 1546,
+        "test_sousa_venus_transit_venus_transit_2": 1321
+      },
+      "per_page": {
+        "smt": {
+          "test_bach_bwv978_3_bwv978_3_1": {
+            "num": 696,
+            "den": 3414
+          },
+          "test_beethoven_sonata01_2_sonata01_2_2": {
+            "num": 2877,
+            "den": 3538
+          },
+          "test_beethoven_sonata01_4_sonata01_4_4": null,
+          "test_beethoven_sonata02_1_sonata02_1_5": null,
+          "test_beethoven_sonata02_2_sonata02_2_1": null,
+          "test_beethoven_sonata03_1_sonata03_1_4": null,
+          "test_beethoven_sonata05_1_sonata05_1_2": null,
+          "test_beethoven_sonata07_4_sonata07_4_2": null,
+          "test_beethoven_sonata08_3_sonata08_3_4": null,
+          "test_beethoven_sonata09_2_sonata09_2_4": {
+            "num": 1134,
+            "den": 1502
+          },
+          "test_beethoven_sonata10_2_sonata10_2_1": null,
+          "test_beethoven_sonata10_3_sonata10_3_1": null,
+          "test_beethoven_sonata11_1_sonata11_1_3": null,
+          "test_beethoven_sonata11_3_sonata11_3_1": {
+            "num": 426,
+            "den": 628
+          },
+          "test_beethoven_sonata11_4_sonata11_4_5": null,
+          "test_beethoven_sonata13_1_sonata13_1_2": null,
+          "test_beethoven_sonata15_3_sonata15_3_1": null,
+          "test_beethoven_sonata17_1_sonata17_1_6": null,
+          "test_beethoven_sonata20_2_sonata20_2_2": null,
+          "test_beethoven_sonata21_1_sonata21_1_14": null,
+          "test_beethoven_sonata22_1_sonata22_1_3": null,
+          "test_beethoven_sonata22_2_sonata22_2_6": {
+            "num": 775,
+            "den": 3772
+          },
+          "test_beethoven_sonata23_3_sonata23_3_1": {
+            "num": 358,
+            "den": 970
+          },
+          "test_beethoven_sonata25_1_sonata25_1_5": null,
+          "test_beethoven_sonata26_1_sonata26_1_5": null,
+          "test_beethoven_sonata28_4_sonata28_4_5": null,
+          "test_beethoven_sonata31_1_sonata31_1_4": {
+            "num": 2498,
+            "den": 3864
+          },
+          "test_chopin_etude10_09_etude10_09_1": {
+            "num": 1931,
+            "den": 3209
+          },
+          "test_chopin_mazurka06_3_mazurka06_3_3": null,
+          "test_chopin_mazurka07_3_mazurka07_3_4": null,
+          "test_chopin_mazurka07_4_mazurka07_4_2": {
+            "num": 1189,
+            "den": 1743
+          },
+          "test_chopin_mazurka17_2_mazurka17_2_2": null,
+          "test_chopin_mazurka24_1_mazurka24_1_2": null,
+          "test_chopin_mazurka30_2_mazurka30_2_1": null,
+          "test_chopin_mazurka41_1_mazurka41_1_2": null,
+          "test_chopin_mazurka67_1_mazurka67_1_2": null,
+          "test_chopin_mazurka67_2_mazurka67_2_1": {
+            "num": 865,
+            "den": 985
+          },
+          "test_chopin_mazurka68_4_mazurka68_4_1": {
+            "num": 493,
+            "den": 771
+          },
+          "test_chopin_mazurka_51_mazurka_51_2": null,
+          "test_chopin_prelude28_02_prelude28_02_1": {
+            "num": 676,
+            "den": 2344
+          },
+          "test_chopin_prelude28_23_prelude28_23_2": {
+            "num": 1622,
+            "den": 1878
+          },
+          "test_grieg_op12_2_op12_2_1": null,
+          "test_grieg_op66_06_op66_06_1": null,
+          "test_haydn_sonata03_4_sonata03_4_7": null,
+          "test_haydn_sonata15_1_sonata15_1_1": {
+            "num": 2472,
+            "den": 3880
+          },
+          "test_haydn_sonata16_2_sonata16_2_1": null,
+          "test_haydn_sonata29_3_sonata29_3_1": null,
+          "test_haydn_sonata53_3_sonata53_3_4": {
+            "num": 1104,
+            "den": 2673
+          },
+          "test_haydn_sonata61_1_sonata61_1_3": {
+            "num": 1834,
+            "den": 2242
+          },
+          "test_hummel_prelude67_04_prelude67_04_1": {
+            "num": 744,
+            "den": 851
+          },
+          "test_hummel_prelude67_13_prelude67_13_1": null,
+          "test_hummel_prelude67_14_prelude67_14_1": {
+            "num": 192,
+            "den": 504
+          },
+          "test_hummel_prelude67_20_prelude67_20_1": {
+            "num": 248,
+            "den": 736
+          },
+          "test_joplin_augustan_augustan_4": null,
+          "test_joplin_binks_binks_5": {
+            "num": 741,
+            "den": 879
+          },
+          "test_joplin_breeze_breeze_4": null,
+          "test_joplin_leola_leola_4": {
+            "num": 889,
+            "den": 3634
+          },
+          "test_joplin_lilyqueen_lilyqueen_3": {
+            "num": 891,
+            "den": 2280
+          },
+          "test_joplin_mapleleaf_mapleleaf_1": {
+            "num": 1704,
+            "den": 3236
+          },
+          "test_joplin_newrag_newrag_3": null,
+          "test_joplin_nonpareil_nonpareil_1": null,
+          "test_joplin_pleasant_pleasant_4": null,
+          "test_joplin_rosebud_rosebud_2": {
+            "num": 458,
+            "den": 2664
+          },
+          "test_joplin_roseleaf_roseleaf_3": null,
+          "test_joplin_searchlight_searchlight_2": null,
+          "test_liszt_etude10_05_etude10_05_4": {
+            "num": 1899,
+            "den": 3019
+          },
+          "test_mozart_Sonate_in_B_-_KV_281_27": {
+            "num": 2328,
+            "den": 2832
+          },
+          "test_mozart_Sonate_in_C_-_KV_545_125": {
+            "num": 359,
+            "den": 2505
+          },
+          "test_mozart_Sonate_in_D_-_KV_576_150": {
+            "num": 432,
+            "den": 2877
+          },
+          "test_mozart_Sonate_in_Es_-_KV_282_40": {
+            "num": 1770,
+            "den": 2339
+          },
+          "test_mozart_Sonate_in_G_-_KV_283_49": null,
+          "test_mozart_sonata02_1_sonata02_1_2": {
+            "num": 1977,
+            "den": 3309
+          },
+          "test_mozart_sonata03_1_sonata03_1_4": null,
+          "test_mozart_sonata03_3_sonata03_3_2": null,
+          "test_mozart_sonata04_1_sonata04_1_1": {
+            "num": 1915,
+            "den": 3586
+          },
+          "test_mozart_sonata04_2_sonata04_2_2": {
+            "num": 1034,
+            "den": 3354
+          },
+          "test_mozart_sonata04_3_sonata04_3_1": {
+            "num": 1989,
+            "den": 2225
+          },
+          "test_mozart_sonata06_3f_sonata06_3f_1": {
+            "num": 617,
+            "den": 1955
+          },
+          "test_mozart_sonata06_3j_sonata06_3j_1": {
+            "num": 114,
+            "den": 1702
+          },
+          "test_mozart_sonata06_3l_sonata06_3l_3": null,
+          "test_mozart_sonata07_2_sonata07_2_4": {
+            "num": 280,
+            "den": 676
+          },
+          "test_mozart_sonata07_3_sonata07_3_1": {
+            "num": 1699,
+            "den": 3626
+          },
+          "test_mozart_sonata08_2_sonata08_2_1": null,
+          "test_mozart_sonata09_2_sonata09_2_3": {
+            "num": 904,
+            "den": 2173
+          },
+          "test_mozart_sonata09_3_sonata09_3_5": {
+            "num": 976,
+            "den": 3526
+          },
+          "test_mozart_sonata10_2_sonata10_2_2": null,
+          "test_mozart_sonata11_1b_sonata11_1b_1": {
+            "num": 817,
+            "den": 2075
+          },
+          "test_mozart_sonata14_1_sonata14_1_4": null,
+          "test_mozart_sonata14_2_sonata14_2_3": {
+            "num": 3188,
+            "den": 4236
+          },
+          "test_mozart_sonata15_1_sonata15_1_3": null,
+          "test_mozart_sonata15_3_sonata15_3_2": {
+            "num": 1534,
+            "den": 3391
+          },
+          "test_mozart_sonata16_3_sonata16_3_3": null,
+          "test_mozart_sonata17_2_sonata17_2_1": null,
+          "test_mozart_viennese1_1_viennese1_1_1": null,
+          "test_mozart_viennese6_1_viennese6_1_1": null,
+          "test_mozart_viennese6_2_viennese6_2_1": null,
+          "test_ravel_sonatine_1_sonatine_1_3": {
+            "num": 1397,
+            "den": 3273
+          },
+          "test_scarlatti_L003K502_L003K502_4": null,
+          "test_scarlatti_L008K461_L008K461_4": null,
+          "test_scarlatti_L016K306_L016K306_2": null,
+          "test_scarlatti_L053K075_L053K075_2": null,
+          "test_scarlatti_L055K330_L055K330_2": null,
+          "test_scarlatti_L056K281_L056K281_2": {
+            "num": 811,
+            "den": 1157
+          },
+          "test_scarlatti_L064K148_L064K148_1": null,
+          "test_scarlatti_L154K235_L154K235_2": null,
+          "test_scarlatti_L166K085_L166K085_2": {
+            "num": 2112,
+            "den": 2583
+          },
+          "test_scarlatti_L240K369_L240K369_4": null,
+          "test_scarlatti_L267K052_L267K052_4": {
+            "num": 900,
+            "den": 1165
+          },
+          "test_scarlatti_L301K049_L301K049_4": {
+            "num": 1355,
+            "den": 1487
+          },
+          "test_scarlatti_L304K470_L304K470_6": null,
+          "test_scarlatti_L319K442_L319K442_1": {
+            "num": 1022,
+            "den": 1437
+          },
+          "test_scarlatti_L334K122_L334K122_3": null,
+          "test_scarlatti_L336K093_L336K093_3": null,
+          "test_scarlatti_L339K512_L339K512_1": null,
+          "test_scarlatti_L348K244_L348K244_1": null,
+          "test_scarlatti_L400K360_L400K360_4": null,
+          "test_scarlatti_L481K025_L481K025_2": null,
+          "test_sousa_venus_transit_venus_transit_2": {
+            "num": 998,
+            "den": 2753
+          }
+        },
+        "zeus": {
+          "test_bach_bwv978_3_bwv978_3_1": {
+            "num": 3928,
+            "den": 4687
+          },
+          "test_beethoven_sonata01_2_sonata01_2_2": {
+            "num": 2752,
+            "den": 3834
+          },
+          "test_beethoven_sonata01_4_sonata01_4_4": {
+            "num": 1888,
+            "den": 3885
+          },
+          "test_beethoven_sonata02_1_sonata02_1_5": {
+            "num": 1424,
+            "den": 3661
+          },
+          "test_beethoven_sonata02_2_sonata02_2_1": {
+            "num": 2633,
+            "den": 3160
+          },
+          "test_beethoven_sonata03_1_sonata03_1_4": {
+            "num": 1908,
+            "den": 4003
+          },
+          "test_beethoven_sonata05_1_sonata05_1_2": {
+            "num": 1125,
+            "den": 3403
+          },
+          "test_beethoven_sonata07_4_sonata07_4_2": {
+            "num": 2479,
+            "den": 4114
+          },
+          "test_beethoven_sonata08_3_sonata08_3_4": {
+            "num": 1679,
+            "den": 3187
+          },
+          "test_beethoven_sonata09_2_sonata09_2_4": {
+            "num": 725,
+            "den": 1926
+          },
+          "test_beethoven_sonata10_2_sonata10_2_1": {
+            "num": 1335,
+            "den": 2450
+          },
+          "test_beethoven_sonata10_3_sonata10_3_1": {
+            "num": 1668,
+            "den": 2984
+          },
+          "test_beethoven_sonata11_1_sonata11_1_3": {
+            "num": 3278,
+            "den": 5115
+          },
+          "test_beethoven_sonata11_3_sonata11_3_1": {
+            "num": 797,
+            "den": 896
+          },
+          "test_beethoven_sonata11_4_sonata11_4_5": {
+            "num": 3256,
+            "den": 5049
+          },
+          "test_beethoven_sonata13_1_sonata13_1_2": {
+            "num": 2657,
+            "den": 4228
+          },
+          "test_beethoven_sonata15_3_sonata15_3_1": {
+            "num": 1003,
+            "den": 2010
+          },
+          "test_beethoven_sonata17_1_sonata17_1_6": {
+            "num": 2022,
+            "den": 3017
+          },
+          "test_beethoven_sonata20_2_sonata20_2_2": {
+            "num": 1278,
+            "den": 2804
+          },
+          "test_beethoven_sonata21_1_sonata21_1_14": {
+            "num": 84,
+            "den": 719
+          },
+          "test_beethoven_sonata22_1_sonata22_1_3": {
+            "num": 1337,
+            "den": 2921
+          },
+          "test_beethoven_sonata22_2_sonata22_2_6": {
+            "num": 1407,
+            "den": 4194
+          },
+          "test_beethoven_sonata23_3_sonata23_3_1": {
+            "num": 475,
+            "den": 999
+          },
+          "test_beethoven_sonata25_1_sonata25_1_5": {
+            "num": 1747,
+            "den": 3131
+          },
+          "test_beethoven_sonata26_1_sonata26_1_5": {
+            "num": 2003,
+            "den": 3192
+          },
+          "test_beethoven_sonata28_4_sonata28_4_5": {
+            "num": 1511,
+            "den": 4028
+          },
+          "test_beethoven_sonata31_1_sonata31_1_4": {
+            "num": 4207,
+            "den": 5697
+          },
+          "test_chopin_etude10_09_etude10_09_1": {
+            "num": 619,
+            "den": 3519
+          },
+          "test_chopin_mazurka06_3_mazurka06_3_3": null,
+          "test_chopin_mazurka07_3_mazurka07_3_4": {
+            "num": 784,
+            "den": 2105
+          },
+          "test_chopin_mazurka07_4_mazurka07_4_2": {
+            "num": 1166,
+            "den": 2006
+          },
+          "test_chopin_mazurka17_2_mazurka17_2_2": {
+            "num": 1545,
+            "den": 2575
+          },
+          "test_chopin_mazurka24_1_mazurka24_1_2": {
+            "num": 965,
+            "den": 2898
+          },
+          "test_chopin_mazurka30_2_mazurka30_2_1": {
+            "num": 759,
+            "den": 2289
+          },
+          "test_chopin_mazurka41_1_mazurka41_1_2": {
+            "num": 1033,
+            "den": 2408
+          },
+          "test_chopin_mazurka67_1_mazurka67_1_2": {
+            "num": 518,
+            "den": 2341
+          },
+          "test_chopin_mazurka67_2_mazurka67_2_1": {
+            "num": 465,
+            "den": 1608
+          },
+          "test_chopin_mazurka68_4_mazurka68_4_1": {
+            "num": 656,
+            "den": 1338
+          },
+          "test_chopin_mazurka_51_mazurka_51_2": {
+            "num": 1714,
+            "den": 3038
+          },
+          "test_chopin_prelude28_02_prelude28_02_1": {
+            "num": 1117,
+            "den": 2273
+          },
+          "test_chopin_prelude28_23_prelude28_23_2": {
+            "num": 1957,
+            "den": 3085
+          },
+          "test_grieg_op12_2_op12_2_1": {
+            "num": 1039,
+            "den": 1818
+          },
+          "test_grieg_op66_06_op66_06_1": {
+            "num": 1120,
+            "den": 2550
+          },
+          "test_haydn_sonata03_4_sonata03_4_7": {
+            "num": 1833,
+            "den": 3192
+          },
+          "test_haydn_sonata15_1_sonata15_1_1": {
+            "num": 3563,
+            "den": 4748
+          },
+          "test_haydn_sonata16_2_sonata16_2_1": {
+            "num": 4101,
+            "den": 4801
+          },
+          "test_haydn_sonata29_3_sonata29_3_1": {
+            "num": 5495,
+            "den": 5845
+          },
+          "test_haydn_sonata53_3_sonata53_3_4": {
+            "num": 1749,
+            "den": 3353
+          },
+          "test_haydn_sonata61_1_sonata61_1_3": {
+            "num": 2434,
+            "den": 3843
+          },
+          "test_hummel_prelude67_04_prelude67_04_1": {
+            "num": 700,
+            "den": 743
+          },
+          "test_hummel_prelude67_13_prelude67_13_1": {
+            "num": 1277,
+            "den": 1423
+          },
+          "test_hummel_prelude67_14_prelude67_14_1": {
+            "num": 375,
+            "den": 493
+          },
+          "test_hummel_prelude67_20_prelude67_20_1": {
+            "num": 420,
+            "den": 829
+          },
+          "test_joplin_augustan_augustan_4": {
+            "num": 1274,
+            "den": 2354
+          },
+          "test_joplin_binks_binks_5": {
+            "num": 509,
+            "den": 1283
+          },
+          "test_joplin_breeze_breeze_4": {
+            "num": 2473,
+            "den": 4252
+          },
+          "test_joplin_leola_leola_4": {
+            "num": 2836,
+            "den": 4232
+          },
+          "test_joplin_lilyqueen_lilyqueen_3": {
+            "num": 965,
+            "den": 2622
+          },
+          "test_joplin_mapleleaf_mapleleaf_1": {
+            "num": 705,
+            "den": 2773
+          },
+          "test_joplin_newrag_newrag_3": {
+            "num": 1655,
+            "den": 4187
+          },
+          "test_joplin_nonpareil_nonpareil_1": {
+            "num": 557,
+            "den": 2437
+          },
+          "test_joplin_pleasant_pleasant_4": {
+            "num": 545,
+            "den": 1910
+          },
+          "test_joplin_rosebud_rosebud_2": {
+            "num": 2031,
+            "den": 3214
+          },
+          "test_joplin_roseleaf_roseleaf_3": {
+            "num": 1799,
+            "den": 4221
+          },
+          "test_joplin_searchlight_searchlight_2": {
+            "num": 1160,
+            "den": 2529
+          },
+          "test_liszt_etude10_05_etude10_05_4": {
+            "num": 2747,
+            "den": 3204
+          },
+          "test_mozart_Sonate_in_B_-_KV_281_27": {
+            "num": 3121,
+            "den": 3252
+          },
+          "test_mozart_Sonate_in_C_-_KV_545_125": {
+            "num": 3383,
+            "den": 3798
+          },
+          "test_mozart_Sonate_in_D_-_KV_576_150": {
+            "num": 2784,
+            "den": 3073
+          },
+          "test_mozart_Sonate_in_Es_-_KV_282_40": {
+            "num": 2118,
+            "den": 3410
+          },
+          "test_mozart_Sonate_in_G_-_KV_283_49": {
+            "num": 1677,
+            "den": 3540
+          },
+          "test_mozart_sonata02_1_sonata02_1_2": {
+            "num": 3539,
+            "den": 4690
+          },
+          "test_mozart_sonata03_1_sonata03_1_4": {
+            "num": 4164,
+            "den": 5166
+          },
+          "test_mozart_sonata03_3_sonata03_3_2": {
+            "num": 1597,
+            "den": 3517
+          },
+          "test_mozart_sonata04_1_sonata04_1_1": {
+            "num": 3013,
+            "den": 4039
+          },
+          "test_mozart_sonata04_2_sonata04_2_2": {
+            "num": 1479,
+            "den": 3415
+          },
+          "test_mozart_sonata04_3_sonata04_3_1": {
+            "num": 1237,
+            "den": 4097
+          },
+          "test_mozart_sonata06_3f_sonata06_3f_1": {
+            "num": 1862,
+            "den": 2274
+          },
+          "test_mozart_sonata06_3j_sonata06_3j_1": {
+            "num": 1442,
+            "den": 1875
+          },
+          "test_mozart_sonata06_3l_sonata06_3l_3": {
+            "num": 2338,
+            "den": 3405
+          },
+          "test_mozart_sonata07_2_sonata07_2_4": {
+            "num": 513,
+            "den": 706
+          },
+          "test_mozart_sonata07_3_sonata07_3_1": {
+            "num": 2917,
+            "den": 4560
+          },
+          "test_mozart_sonata08_2_sonata08_2_1": {
+            "num": 2147,
+            "den": 2695
+          },
+          "test_mozart_sonata09_2_sonata09_2_3": {
+            "num": 1357,
+            "den": 2578
+          },
+          "test_mozart_sonata09_3_sonata09_3_5": {
+            "num": 2109,
+            "den": 4076
+          },
+          "test_mozart_sonata10_2_sonata10_2_2": {
+            "num": 2675,
+            "den": 3707
+          },
+          "test_mozart_sonata11_1b_sonata11_1b_1": {
+            "num": 2346,
+            "den": 2874
+          },
+          "test_mozart_sonata14_1_sonata14_1_4": {
+            "num": 1347,
+            "den": 3333
+          },
+          "test_mozart_sonata14_2_sonata14_2_3": {
+            "num": 3188,
+            "den": 4638
+          },
+          "test_mozart_sonata15_1_sonata15_1_3": {
+            "num": 3174,
+            "den": 4441
+          },
+          "test_mozart_sonata15_3_sonata15_3_2": {
+            "num": 2306,
+            "den": 4278
+          },
+          "test_mozart_sonata16_3_sonata16_3_3": {
+            "num": 644,
+            "den": 2403
+          },
+          "test_mozart_sonata17_2_sonata17_2_1": {
+            "num": 1489,
+            "den": 2398
+          },
+          "test_mozart_viennese1_1_viennese1_1_1": {
+            "num": 778,
+            "den": 1981
+          },
+          "test_mozart_viennese6_1_viennese6_1_1": {
+            "num": 1753,
+            "den": 3521
+          },
+          "test_mozart_viennese6_2_viennese6_2_1": {
+            "num": 907,
+            "den": 2162
+          },
+          "test_ravel_sonatine_1_sonatine_1_3": {
+            "num": 1911,
+            "den": 3448
+          },
+          "test_scarlatti_L003K502_L003K502_4": {
+            "num": 1520,
+            "den": 2721
+          },
+          "test_scarlatti_L008K461_L008K461_4": {
+            "num": 924,
+            "den": 2575
+          },
+          "test_scarlatti_L016K306_L016K306_2": {
+            "num": 1394,
+            "den": 2783
+          },
+          "test_scarlatti_L053K075_L053K075_2": {
+            "num": 1715,
+            "den": 2421
+          },
+          "test_scarlatti_L055K330_L055K330_2": {
+            "num": 1418,
+            "den": 2399
+          },
+          "test_scarlatti_L056K281_L056K281_2": {
+            "num": 792,
+            "den": 1936
+          },
+          "test_scarlatti_L064K148_L064K148_1": {
+            "num": 1074,
+            "den": 2365
+          },
+          "test_scarlatti_L154K235_L154K235_2": {
+            "num": 875,
+            "den": 2190
+          },
+          "test_scarlatti_L166K085_L166K085_2": {
+            "num": 2065,
+            "den": 3299
+          },
+          "test_scarlatti_L240K369_L240K369_4": {
+            "num": 1005,
+            "den": 2437
+          },
+          "test_scarlatti_L267K052_L267K052_4": {
+            "num": 1501,
+            "den": 1721
+          },
+          "test_scarlatti_L301K049_L301K049_4": {
+            "num": 1460,
+            "den": 2305
+          },
+          "test_scarlatti_L304K470_L304K470_6": {
+            "num": 207,
+            "den": 1385
+          },
+          "test_scarlatti_L319K442_L319K442_1": {
+            "num": 1899,
+            "den": 2239
+          },
+          "test_scarlatti_L334K122_L334K122_3": {
+            "num": 1497,
+            "den": 2522
+          },
+          "test_scarlatti_L336K093_L336K093_3": {
+            "num": 1083,
+            "den": 1816
+          },
+          "test_scarlatti_L339K512_L339K512_1": {
+            "num": 288,
+            "den": 1334
+          },
+          "test_scarlatti_L348K244_L348K244_1": {
+            "num": 1275,
+            "den": 2894
+          },
+          "test_scarlatti_L400K360_L400K360_4": {
+            "num": 880,
+            "den": 1382
+          },
+          "test_scarlatti_L481K025_L481K025_2": {
+            "num": 1837,
+            "den": 3260
+          },
+          "test_sousa_venus_transit_venus_transit_2": {
+            "num": 2090,
+            "den": 3527
+          }
+        },
+        "legato": {
+          "test_bach_bwv978_3_bwv978_3_1": {
+            "num": 501,
+            "den": 3359
+          },
+          "test_beethoven_sonata01_2_sonata01_2_2": {
+            "num": 2368,
+            "den": 3330
+          },
+          "test_beethoven_sonata01_4_sonata01_4_4": {
+            "num": 593,
+            "den": 3287
+          },
+          "test_beethoven_sonata02_1_sonata02_1_5": {
+            "num": 731,
+            "den": 3374
+          },
+          "test_beethoven_sonata02_2_sonata02_2_1": {
+            "num": 1838,
+            "den": 3573
+          },
+          "test_beethoven_sonata03_1_sonata03_1_4": {
+            "num": 1799,
+            "den": 2180
+          },
+          "test_beethoven_sonata05_1_sonata05_1_2": {
+            "num": 1084,
+            "den": 3303
+          },
+          "test_beethoven_sonata07_4_sonata07_4_2": {
+            "num": 1598,
+            "den": 3654
+          },
+          "test_beethoven_sonata08_3_sonata08_3_4": {
+            "num": 1086,
+            "den": 2857
+          },
+          "test_beethoven_sonata09_2_sonata09_2_4": {
+            "num": 633,
+            "den": 1839
+          },
+          "test_beethoven_sonata10_2_sonata10_2_1": {
+            "num": 527,
+            "den": 2351
+          },
+          "test_beethoven_sonata10_3_sonata10_3_1": {
+            "num": 1000,
+            "den": 2695
+          },
+          "test_beethoven_sonata11_1_sonata11_1_3": {
+            "num": 1891,
+            "den": 2291
+          },
+          "test_beethoven_sonata11_3_sonata11_3_1": {
+            "num": 390,
+            "den": 796
+          },
+          "test_beethoven_sonata11_4_sonata11_4_5": {
+            "num": 2595,
+            "den": 4766
+          },
+          "test_beethoven_sonata13_1_sonata13_1_2": {
+            "num": 1387,
+            "den": 3111
+          },
+          "test_beethoven_sonata15_3_sonata15_3_1": {
+            "num": 252,
+            "den": 1846
+          },
+          "test_beethoven_sonata17_1_sonata17_1_6": {
+            "num": 1790,
+            "den": 1824
+          },
+          "test_beethoven_sonata20_2_sonata20_2_2": {
+            "num": 751,
+            "den": 2795
+          },
+          "test_beethoven_sonata21_1_sonata21_1_14": {
+            "num": 445,
+            "den": 765
+          },
+          "test_beethoven_sonata22_1_sonata22_1_3": {
+            "num": 1692,
+            "den": 2639
+          },
+          "test_beethoven_sonata22_2_sonata22_2_6": {
+            "num": 1672,
+            "den": 4323
+          },
+          "test_beethoven_sonata23_3_sonata23_3_1": {
+            "num": 1300,
+            "den": 1316
+          },
+          "test_beethoven_sonata25_1_sonata25_1_5": {
+            "num": 1802,
+            "den": 2940
+          },
+          "test_beethoven_sonata26_1_sonata26_1_5": {
+            "num": 1383,
+            "den": 2538
+          },
+          "test_beethoven_sonata28_4_sonata28_4_5": {
+            "num": 2486,
+            "den": 2598
+          },
+          "test_beethoven_sonata31_1_sonata31_1_4": null,
+          "test_chopin_etude10_09_etude10_09_1": {
+            "num": 615,
+            "den": 3265
+          },
+          "test_chopin_mazurka06_3_mazurka06_3_3": {
+            "num": 491,
+            "den": 2290
+          },
+          "test_chopin_mazurka07_3_mazurka07_3_4": {
+            "num": 888,
+            "den": 1939
+          },
+          "test_chopin_mazurka07_4_mazurka07_4_2": {
+            "num": 499,
+            "den": 1992
+          },
+          "test_chopin_mazurka17_2_mazurka17_2_2": {
+            "num": 941,
+            "den": 2470
+          },
+          "test_chopin_mazurka24_1_mazurka24_1_2": {
+            "num": 633,
+            "den": 2781
+          },
+          "test_chopin_mazurka30_2_mazurka30_2_1": {
+            "num": 746,
+            "den": 2556
+          },
+          "test_chopin_mazurka41_1_mazurka41_1_2": {
+            "num": 2542,
+            "den": 3348
+          },
+          "test_chopin_mazurka67_1_mazurka67_1_2": {
+            "num": 447,
+            "den": 2319
+          },
+          "test_chopin_mazurka67_2_mazurka67_2_1": {
+            "num": 1088,
+            "den": 1125
+          },
+          "test_chopin_mazurka68_4_mazurka68_4_1": {
+            "num": 90,
+            "den": 1240
+          },
+          "test_chopin_mazurka_51_mazurka_51_2": {
+            "num": 2457,
+            "den": 2497
+          },
+          "test_chopin_prelude28_02_prelude28_02_1": {
+            "num": 1068,
+            "den": 2428
+          },
+          "test_chopin_prelude28_23_prelude28_23_2": {
+            "num": 1706,
+            "den": 2475
+          },
+          "test_grieg_op12_2_op12_2_1": {
+            "num": 173,
+            "den": 1752
+          },
+          "test_grieg_op66_06_op66_06_1": {
+            "num": 882,
+            "den": 2325
+          },
+          "test_haydn_sonata03_4_sonata03_4_7": {
+            "num": 484,
+            "den": 2941
+          },
+          "test_haydn_sonata15_1_sonata15_1_1": {
+            "num": 1557,
+            "den": 3869
+          },
+          "test_haydn_sonata16_2_sonata16_2_1": {
+            "num": 875,
+            "den": 3146
+          },
+          "test_haydn_sonata29_3_sonata29_3_1": {
+            "num": 1315,
+            "den": 3460
+          },
+          "test_haydn_sonata53_3_sonata53_3_4": {
+            "num": 977,
+            "den": 2673
+          },
+          "test_haydn_sonata61_1_sonata61_1_3": {
+            "num": 2209,
+            "den": 2931
+          },
+          "test_hummel_prelude67_04_prelude67_04_1": {
+            "num": 725,
+            "den": 745
+          },
+          "test_hummel_prelude67_13_prelude67_13_1": {
+            "num": 656,
+            "den": 1068
+          },
+          "test_hummel_prelude67_14_prelude67_14_1": {
+            "num": 371,
+            "den": 507
+          },
+          "test_hummel_prelude67_20_prelude67_20_1": {
+            "num": 522,
+            "den": 666
+          },
+          "test_joplin_augustan_augustan_4": {
+            "num": 1105,
+            "den": 2243
+          },
+          "test_joplin_binks_binks_5": {
+            "num": 266,
+            "den": 1206
+          },
+          "test_joplin_breeze_breeze_4": {
+            "num": 1307,
+            "den": 4702
+          },
+          "test_joplin_leola_leola_4": {
+            "num": 1608,
+            "den": 3937
+          },
+          "test_joplin_lilyqueen_lilyqueen_3": {
+            "num": 540,
+            "den": 2510
+          },
+          "test_joplin_mapleleaf_mapleleaf_1": {
+            "num": 762,
+            "den": 2790
+          },
+          "test_joplin_newrag_newrag_3": {
+            "num": 778,
+            "den": 4074
+          },
+          "test_joplin_nonpareil_nonpareil_1": {
+            "num": 729,
+            "den": 2446
+          },
+          "test_joplin_pleasant_pleasant_4": {
+            "num": 343,
+            "den": 1888
+          },
+          "test_joplin_rosebud_rosebud_2": {
+            "num": 169,
+            "den": 2744
+          },
+          "test_joplin_roseleaf_roseleaf_3": {
+            "num": 4171,
+            "den": 4253
+          },
+          "test_joplin_searchlight_searchlight_2": {
+            "num": 363,
+            "den": 2436
+          },
+          "test_liszt_etude10_05_etude10_05_4": {
+            "num": 3076,
+            "den": 3127
+          },
+          "test_mozart_Sonate_in_B_-_KV_281_27": {
+            "num": 2428,
+            "den": 2535
+          },
+          "test_mozart_Sonate_in_C_-_KV_545_125": {
+            "num": 314,
+            "den": 2495
+          },
+          "test_mozart_Sonate_in_D_-_KV_576_150": {
+            "num": 772,
+            "den": 3136
+          },
+          "test_mozart_Sonate_in_Es_-_KV_282_40": {
+            "num": 2520,
+            "den": 4486
+          },
+          "test_mozart_Sonate_in_G_-_KV_283_49": {
+            "num": 657,
+            "den": 3072
+          },
+          "test_mozart_sonata02_1_sonata02_1_2": {
+            "num": 1457,
+            "den": 3495
+          },
+          "test_mozart_sonata03_1_sonata03_1_4": {
+            "num": 2564,
+            "den": 4465
+          },
+          "test_mozart_sonata03_3_sonata03_3_2": {
+            "num": 1213,
+            "den": 3389
+          },
+          "test_mozart_sonata04_1_sonata04_1_1": {
+            "num": 2103,
+            "den": 3687
+          },
+          "test_mozart_sonata04_2_sonata04_2_2": {
+            "num": 1410,
+            "den": 3190
+          },
+          "test_mozart_sonata04_3_sonata04_3_1": {
+            "num": 1188,
+            "den": 3853
+          },
+          "test_mozart_sonata06_3f_sonata06_3f_1": {
+            "num": 1182,
+            "den": 2062
+          },
+          "test_mozart_sonata06_3j_sonata06_3j_1": {
+            "num": 310,
+            "den": 1685
+          },
+          "test_mozart_sonata06_3l_sonata06_3l_3": {
+            "num": 2453,
+            "den": 2995
+          },
+          "test_mozart_sonata07_2_sonata07_2_4": {
+            "num": 670,
+            "den": 833
+          },
+          "test_mozart_sonata07_3_sonata07_3_1": {
+            "num": 2169,
+            "den": 3669
+          },
+          "test_mozart_sonata08_2_sonata08_2_1": {
+            "num": 1294,
+            "den": 2573
+          },
+          "test_mozart_sonata09_2_sonata09_2_3": {
+            "num": 1271,
+            "den": 2347
+          },
+          "test_mozart_sonata09_3_sonata09_3_5": {
+            "num": 1692,
+            "den": 3794
+          },
+          "test_mozart_sonata10_2_sonata10_2_2": {
+            "num": 1021,
+            "den": 3896
+          },
+          "test_mozart_sonata11_1b_sonata11_1b_1": {
+            "num": 683,
+            "den": 2030
+          },
+          "test_mozart_sonata14_1_sonata14_1_4": {
+            "num": 779,
+            "den": 3102
+          },
+          "test_mozart_sonata14_2_sonata14_2_3": {
+            "num": 2345,
+            "den": 2361
+          },
+          "test_mozart_sonata15_1_sonata15_1_3": {
+            "num": 881,
+            "den": 3242
+          },
+          "test_mozart_sonata15_3_sonata15_3_2": {
+            "num": 662,
+            "den": 3396
+          },
+          "test_mozart_sonata16_3_sonata16_3_3": {
+            "num": 283,
+            "den": 2303
+          },
+          "test_mozart_sonata17_2_sonata17_2_1": {
+            "num": 1131,
+            "den": 2086
+          },
+          "test_mozart_viennese1_1_viennese1_1_1": {
+            "num": 163,
+            "den": 1987
+          },
+          "test_mozart_viennese6_1_viennese6_1_1": {
+            "num": 640,
+            "den": 3271
+          },
+          "test_mozart_viennese6_2_viennese6_2_1": {
+            "num": 257,
+            "den": 2139
+          },
+          "test_ravel_sonatine_1_sonatine_1_3": {
+            "num": 1576,
+            "den": 3283
+          },
+          "test_scarlatti_L003K502_L003K502_4": {
+            "num": 1008,
+            "den": 2511
+          },
+          "test_scarlatti_L008K461_L008K461_4": {
+            "num": 581,
+            "den": 2339
+          },
+          "test_scarlatti_L016K306_L016K306_2": {
+            "num": 1185,
+            "den": 2575
+          },
+          "test_scarlatti_L053K075_L053K075_2": {
+            "num": 950,
+            "den": 1810
+          },
+          "test_scarlatti_L055K330_L055K330_2": {
+            "num": 621,
+            "den": 2164
+          },
+          "test_scarlatti_L056K281_L056K281_2": {
+            "num": 660,
+            "den": 1322
+          },
+          "test_scarlatti_L064K148_L064K148_1": {
+            "num": 784,
+            "den": 2182
+          },
+          "test_scarlatti_L154K235_L154K235_2": {
+            "num": 649,
+            "den": 1984
+          },
+          "test_scarlatti_L166K085_L166K085_2": {
+            "num": 2061,
+            "den": 2740
+          },
+          "test_scarlatti_L240K369_L240K369_4": {
+            "num": 4542,
+            "den": 4830
+          },
+          "test_scarlatti_L267K052_L267K052_4": {
+            "num": 734,
+            "den": 1897
+          },
+          "test_scarlatti_L301K049_L301K049_4": {
+            "num": 888,
+            "den": 2006
+          },
+          "test_scarlatti_L304K470_L304K470_6": {
+            "num": 160,
+            "den": 1353
+          },
+          "test_scarlatti_L319K442_L319K442_1": {
+            "num": 631,
+            "den": 1641
+          },
+          "test_scarlatti_L334K122_L334K122_3": {
+            "num": 561,
+            "den": 2388
+          },
+          "test_scarlatti_L336K093_L336K093_3": {
+            "num": 473,
+            "den": 1577
+          },
+          "test_scarlatti_L339K512_L339K512_1": {
+            "num": 111,
+            "den": 1331
+          },
+          "test_scarlatti_L348K244_L348K244_1": {
+            "num": 831,
+            "den": 2561
+          },
+          "test_scarlatti_L400K360_L400K360_4": {
+            "num": 391,
+            "den": 1227
+          },
+          "test_scarlatti_L481K025_L481K025_2": {
+            "num": 1149,
+            "den": 2774
+          },
+          "test_sousa_venus_transit_venus_transit_2": null
+        }
+      }
+    }
+  }
+}

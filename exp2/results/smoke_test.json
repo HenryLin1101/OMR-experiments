@@ -1,0 +1,506 @@
+{
+ "music21": {
+  "direction": "kern → musicxml",
+  "engine": "music21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.18,
+    "out_chars": 21585,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.19,
+    "out_chars": 37206,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.2,
+    "out_chars": 41921,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "converter21": {
+  "direction": "kern → musicxml",
+  "engine": "converter21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 23280,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 39763,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 43881,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "hum2xml": {
+  "direction": "kern → musicxml",
+  "engine": "humextra",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 16579,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 25914,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 26145,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "musicxml2hum": {
+  "direction": "musicxml → kern",
+  "engine": "humlib",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 624,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 683,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 962,
+    "stderr_tail": "Error: Inconsistent rhythm analysis occurring near line 56\nExpected durationFromStart to be: 19 but found it to be 16\nLine: 4En^\t1BB-\t8r\tmf\n\n"
+   }
+  ]
+ },
+ "converter21:xml2kern": {
+  "direction": "musicxml → kern",
+  "engine": "converter21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 816,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 940,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 1336,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "verovio:xml2kern": {
+  "direction": "musicxml → kern",
+  "engine": "verovio",
+  "ok": "0/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "crash",
+    "seconds": 0.11,
+    "out_chars": 0,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "crash",
+    "seconds": 0.1,
+    "out_chars": 0,
+    "stderr_tail": "[Warning] MusicXML import: There are 1 ties left open\n[Warning] MusicXML import: slur 1 from measure 5 could not be ended\n[Warning] MusicXML import: slur 2 from measure 5 could not be ended\n"
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "crash",
+    "seconds": 0.1,
+    "out_chars": 0,
+    "stderr_tail": "[Warning] MusicXML import: slur 1 from measure 5 could not be ended\n"
+   }
+  ]
+ },
+ "abc2xml": {
+  "direction": "abc → musicxml",
+  "engine": "vree-abc2xml-268",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "test_bach_bwv978_3_bwv978_3_1",
+    "status": "ok",
+    "seconds": 0.07,
+    "out_chars": 125135,
+    "stderr_tail": "-- decoded from utf-8\n-- skipped header: (field X,1)\n-- skipped I-field: linebreak $\n-- could not relocate to staff: staff -1\n-- could not relocate to staff: staff +1\n-- done in 0.03 secs\n"
+   },
+   {
+    "id": "test_beethoven_sonata01_2_sonata01_2_2",
+    "status": "ok",
+    "seconds": 0.07,
+    "out_chars": 110987,
+    "stderr_tail": "-- decoded from utf-8\n-- skipped header: (field X,1)\n-- skipped I-field: linebreak $\n-- could not relocate to staff: staff -1\n-- could not relocate to staff: staff +1\n-- could not relocate to staff: staff -1\n-- done in 0.03 secs\n"
+   },
+   {
+    "id": "test_beethoven_sonata01_4_sonata01_4_4",
+    "status": "ok",
+    "seconds": 0.07,
+    "out_chars": 148113,
+    "stderr_tail": "-- decoded from utf-8\n-- skipped header: (field X,1)\n-- skipped I-field: linebreak $\n-- done in 0.04 secs\n"
+   }
+  ]
+ },
+ "legato:abc2xml": {
+  "direction": "abc → musicxml",
+  "engine": "vree-abc2xml-245",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "test_bach_bwv978_3_bwv978_3_1",
+    "status": "ok",
+    "seconds": 0.16,
+    "out_chars": 137982,
+    "stderr_tail": "if not s.prevNote:  pbm = None\nlegato/utils/abc2xml.py:1280: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.\n  if not s.prevNote: return\n-- done in 0.05 secs\n"
+   },
+   {
+    "id": "test_beethoven_sonata01_2_sonata01_2_2",
+    "status": "ok",
+    "seconds": 0.15,
+    "out_chars": 122424,
+    "stderr_tail": "if not s.prevNote:  pbm = None\nlegato/utils/abc2xml.py:1280: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.\n  if not s.prevNote: return\n-- done in 0.05 secs\n"
+   },
+   {
+    "id": "test_beethoven_sonata01_4_sonata01_4_4",
+    "status": "ok",
+    "seconds": 0.16,
+    "out_chars": 162874,
+    "stderr_tail": "if not s.prevNote:  pbm = None\nlegato/utils/abc2xml.py:1280: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.\n  if not s.prevNote: return\n-- done in 0.06 secs\n"
+   }
+  ]
+ },
+ "music21:abc2xml": {
+  "direction": "abc → musicxml",
+  "engine": "music21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "test_bach_bwv978_3_bwv978_3_1",
+    "status": "ok",
+    "seconds": 0.37,
+    "out_chars": 188578,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_2_sonata01_2_2",
+    "status": "ok",
+    "seconds": 0.47,
+    "out_chars": 233375,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_4_sonata01_4_4",
+    "status": "ok",
+    "seconds": 0.32,
+    "out_chars": 175415,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "xml2abc": {
+  "direction": "musicxml → abc",
+  "engine": "vree-xml2abc-177",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.04,
+    "out_chars": 375,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmpk3dc4jef/in.abc written with 2 voices\n"
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.04,
+    "out_chars": 424,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmp0133gnxu/in.abc written with 4 voices\n"
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.04,
+    "out_chars": 595,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmp7j89xs43/in.abc written with 4 voices\n"
+   }
+  ]
+ },
+ "converter21:xml2abc": {
+  "direction": "musicxml → abc",
+  "engine": "converter21（內附 xml2abc 172）",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.22,
+    "out_chars": 466,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 572,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.23,
+    "out_chars": 662,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "hum2abc": {
+  "direction": "kern → abc",
+  "engine": "humextra",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.01,
+    "out_chars": 556,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 665,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.0,
+    "out_chars": 712,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "converter21:kern2abc": {
+  "direction": "kern → abc",
+  "engine": "converter21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.21,
+    "out_chars": 292,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.22,
+    "out_chars": 517,
+    "stderr_tail": ""
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.22,
+    "out_chars": 491,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "music21+xml2abc": {
+  "direction": "kern → abc",
+  "engine": "music21 → vree-xml2abc-177",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "bach_bwv978_3__bwv978_3_1__r2",
+    "status": "ok",
+    "seconds": 0.22,
+    "out_chars": 244,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmppyprvqiu/step0.abc written with 2 voices\n"
+   },
+   {
+    "id": "beethoven_sonata01_2__sonata01_2_4__r3",
+    "status": "ok",
+    "seconds": 0.23,
+    "out_chars": 491,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmp7oewau_5/step0.abc written with 4 voices\n"
+   },
+   {
+    "id": "beethoven_sonata01_4__sonata01_4_3__r1",
+    "status": "ok",
+    "seconds": 0.23,
+    "out_chars": 370,
+    "stderr_tail": "/var/folders/sk/qslrtmds1sj4p0bvhzzff5xc0000gn/T/tmp9iireezv/step0.abc written with 2 voices\n"
+   }
+  ]
+ },
+ "converter21:abc2kern": {
+  "direction": "abc → kern",
+  "engine": "converter21",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "test_bach_bwv978_3_bwv978_3_1",
+    "status": "ok",
+    "seconds": 0.41,
+    "out_chars": 4216,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_2_sonata01_2_2",
+    "status": "ok",
+    "seconds": 0.35,
+    "out_chars": 4243,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_4_sonata01_4_4",
+    "status": "ok",
+    "seconds": 0.35,
+    "out_chars": 3178,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "abc2xml+musicxml2hum": {
+  "direction": "abc → kern",
+  "engine": "vree-abc2xml-268 → humlib",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "test_bach_bwv978_3_bwv978_3_1",
+    "status": "ok",
+    "seconds": 0.08,
+    "out_chars": 2997,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_2_sonata01_2_2",
+    "status": "ok",
+    "seconds": 0.07,
+    "out_chars": 3032,
+    "stderr_tail": ""
+   },
+   {
+    "id": "test_beethoven_sonata01_4_sonata01_4_4",
+    "status": "ok",
+    "seconds": 0.08,
+    "out_chars": 2944,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "olimpic:delinearize": {
+  "direction": "lmx → musicxml",
+  "engine": "olimpic",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.06,
+    "out_chars": 17036,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.03,
+    "out_chars": 11319,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.03,
+    "out_chars": 14652,
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "olimpic:linearize": {
+  "direction": "musicxml → lmx",
+  "engine": "olimpic",
+  "ok": "3/3",
+  "runs": [
+   {
+    "id": "4919798/p1-s1",
+    "status": "ok",
+    "seconds": 0.02,
+    "out_chars": 2111,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4945954/p1-s1",
+    "status": "ok",
+    "seconds": 0.02,
+    "out_chars": 1836,
+    "stderr_tail": ""
+   },
+   {
+    "id": "4976604/p1-s1",
+    "status": "ok",
+    "seconds": 0.02,
+    "out_chars": 1925,
+    "stderr_tail": ""
+   }
+  ]
+ }
+}

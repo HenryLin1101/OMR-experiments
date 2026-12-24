@@ -1,0 +1,2658 @@
+{
+ "pack_version": "e69be90ad0ba",
+ "rater": "R1",
+ "slot": "1",
+ "started_at": "2026-10-14T16:01:46.351Z",
+ "exported_at": "2026-10-15T07:50:43.766Z",
+ "pages_total": 127,
+ "pages_done": 127,
+ "pos": 126,
+ "answers": {
+  "pa3fce50d76": {
+   "items": {
+    "f10769a34a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a834a8406c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 142.71
+  },
+  "p12aa9b37f4": {
+   "items": {
+    "a28969bc3a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "ac9f160bca": {
+     "score": 3,
+     "cats": [
+      "pitch",
+      "voice_staff"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 122.25999999999999
+  },
+  "p8fb8b24ba5": {
+   "items": {
+    "f9b0b0b009": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "9a2e4a48ad": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 66.93
+  },
+  "pa749f78882": {
+   "items": {
+    "46fb4ba80c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0b04e41af1": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 51.69500000000001
+  },
+  "p74afbb12ee": {
+   "items": {
+    "56293bfc18": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "4e37118762": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "d248245c62": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 154.62900000000002
+  },
+  "p932e0260db": {
+   "items": {
+    "988037eebe": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "1a99089c86": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 37.212999999999994
+  },
+  "p4f750fceff": {
+   "items": {
+    "cb83a94f91": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "5a2664b70b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 34.094
+  },
+  "p7a770185e1": {
+   "items": {
+    "75e508ddde": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 42.747
+  },
+  "p1ddbbcf8de": {
+   "items": {
+    "bb63ec984c": {
+     "score": 1,
+     "cats": [
+      "rhythm",
+      "missing"
+     ],
+     "note": ""
+    },
+    "88884081c0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "05530a8ea6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 90.831
+  },
+  "p0aaa6267cf": {
+   "items": {
+    "2bcd966743": {
+     "score": 2,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "eaf1579654": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "8d562fb333": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": true,
+   "gt_note": "連結線/圓滑線不一致",
+   "seconds": 125.063
+  },
+  "p528f5ea62f": {
+   "items": {
+    "66a44169e0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "5dbf75acc2": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 202.29499999999996
+  },
+  "pdc9d4b6c62": {
+   "items": {
+    "008ad4e8ef": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "80d76422b8": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "d86da16d25": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "fd0d4b3441": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.179
+  },
+  "pfa39b91bbc": {
+   "items": {
+    "e7bf03ac16": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    },
+    "144ef775be": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 402.8689999999999
+  },
+  "p8a471726c9": {
+   "items": {
+    "6e61e8616a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "659e647737": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 82.83
+  },
+  "p8685222da8": {
+   "items": {
+    "579b3d1f6c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "5ede2ceac8": {
+     "score": 1,
+     "cats": [
+      "pitch",
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "499111e874": {
+     "score": 2,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 167.04600000000002
+  },
+  "pc353feb04e": {
+   "items": {
+    "11aa5b895b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a58e23e1ef": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "11c9f60165": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 57.193
+  },
+  "p89ba3231ea": {
+   "items": {
+    "3479888854": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "185ff5fa4d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "ba20d4e5a3": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 76.99499999999999
+  },
+  "p100122824b": {
+   "items": {
+    "14e1ab22c5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "21c7364046": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "f5516c45a5": {
+     "score": 4,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    },
+    "da2effe735": {
+     "score": 3,
+     "cats": [
+      "rhythm",
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 102.546
+  },
+  "p5e42cd321f": {
+   "items": {
+    "2128154556": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b0ed80f042": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "fad7c74f05": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 181.446
+  },
+  "pc43581aeaf": {
+   "items": {
+    "83857da3bf": {
+     "score": 4,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    },
+    "a2ee0a9b36": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 30.263
+  },
+  "p9c466a0f1d": {
+   "items": {
+    "b163ea4f06": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 30.447
+  },
+  "p34fc0865f1": {
+   "items": {
+    "0763ac12c9": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "c934fe7b7a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "3518acfaac": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.53
+  },
+  "p44bc23c3e8": {
+   "items": {
+    "5b012235aa": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "56bc62af0d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 34.163000000000004
+  },
+  "p40b1c0b235": {
+   "items": {
+    "7561f67a16": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "004e52821c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "d5af9fd637": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 475.367
+  },
+  "p0ba07a2be1": {
+   "items": {
+    "49317bc5ef": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 17.345
+  },
+  "p520cd6aa7b": {
+   "items": {
+    "54f742391d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b4f00ce2c4": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "aca5621edd": {
+     "score": 3,
+     "cats": [
+      "rhythm"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 75.964
+  },
+  "pfafaa2bfb5": {
+   "items": {
+    "7260fb34b7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "762f123f45": {
+     "score": 1,
+     "cats": [
+      "accidental"
+     ],
+     "note": ""
+    },
+    "d78cb1b1a4": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 115.24600000000001
+  },
+  "p3500e328dc": {
+   "items": {
+    "696bdf037a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "9d9a61d499": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "a44d1b2f7a": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 27.613999999999997
+  },
+  "pd579ebe32b": {
+   "items": {
+    "6c413fe28d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e6372341cd": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0adb189d5f": {
+     "score": 1,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 73.995
+  },
+  "pa5e6328e42": {
+   "items": {
+    "c6d24e1d57": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.245000000000005
+  },
+  "p223d4ec737": {
+   "items": {
+    "a63f2f6571": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "7830e9705e": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 45.163000000000004
+  },
+  "pe1640dbdc9": {
+   "items": {
+    "252c7ba0d2": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "f954ed8feb": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "11656d199f": {
+     "score": 4,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    },
+    "fea629d597": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 251.13
+  },
+  "p27dcb6a461": {
+   "items": {
+    "9b8259624b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "08ff7df0db": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 51.448
+  },
+  "pccf2cfb7dc": {
+   "items": {
+    "77a012f2d0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "3d6814d861": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 32.479
+  },
+  "pd952c5337f": {
+   "items": {
+    "f2d0783d22": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    },
+    "78937d3631": {
+     "score": 3,
+     "cats": [
+      "rhythm",
+      "expression"
+     ],
+     "note": ""
+    },
+    "b2375c77a0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 65.883
+  },
+  "p449048a32b": {
+   "items": {
+    "d730591e52": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "3f1ea10fb7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 23.562
+  },
+  "pcb57c130ad": {
+   "items": {
+    "d64255a4ea": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "ab09695ec6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "92baf8c789": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 71.83000000000001
+  },
+  "p59d2b45174": {
+   "items": {
+    "6febce18d5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "6f0e357310": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "dc8fe782b4": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 49.199000000000005
+  },
+  "p25f483edf0": {
+   "items": {
+    "b393618816": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0a0d509e0a": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "de18b14351": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 34.012
+  },
+  "p5aafccd420": {
+   "items": {
+    "df3865cfe9": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 21.232
+  },
+  "p020345b071": {
+   "items": {
+    "02d2682891": {
+     "score": 3,
+     "cats": [
+      "accidental"
+     ],
+     "note": ""
+    },
+    "8044cf47af": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "9a509447ca": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 304.024
+  },
+  "p99a41b1b72": {
+   "items": {
+    "23210ca5b7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "cab07390f6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 20.298
+  },
+  "p15b10df301": {
+   "items": {
+    "66df6d2df4": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "aab66f21c6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "011b2834bd": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 47.217999999999996
+  },
+  "pb8b53b0c7c": {
+   "items": {
+    "90869f7e53": {
+     "score": 1,
+     "cats": [
+      "key_time",
+      "voice_staff"
+     ],
+     "note": ""
+    },
+    "9aebeede9d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 120.65100000000001
+  },
+  "p0f2fbc520d": {
+   "items": {
+    "e58a40fa9c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b6a2562c59": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 73.094
+  },
+  "p066123b985": {
+   "items": {
+    "5f0d527f3b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a37bb4ef10": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a40267b797": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": true,
+   "gt_note": "圓滑線全消失",
+   "seconds": 147.546
+  },
+  "p20f7f5f98f": {
+   "items": {
+    "40d62d485d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "80605174af": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "98261b96e0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 47.724000000000004
+  },
+  "pbd92dcc048": {
+   "items": {
+    "0ff5384670": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 52.879
+  },
+  "pd760e18212": {
+   "items": {
+    "ee7ce1a8b0": {
+     "score": 1,
+     "cats": [
+      "tie_slur",
+      "missing"
+     ],
+     "note": ""
+    },
+    "6a701e25fc": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "bc03094279": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 62.044
+  },
+  "pa49ce8abf1": {
+   "items": {
+    "20a2c6cc4b": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 11.747
+  },
+  "pcfb658c27c": {
+   "items": {
+    "2a4e0e69ac": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    },
+    "b5094ea8fe": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 47.314
+  },
+  "p4460a6387d": {
+   "items": {
+    "f441c18232": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "683a04e347": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "8042b434d7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 29.046999999999997
+  },
+  "p3d52e12b87": {
+   "items": {
+    "8fb00e5641": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "64a99cf8e7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "774b9a7741": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 57.479
+  },
+  "pa9d9442fbd": {
+   "items": {
+    "b88bf40ba5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 41.746
+  },
+  "p6a6319de41": {
+   "items": {
+    "1177a32f49": {
+     "score": 1,
+     "cats": [
+      "key_time",
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "cd902c316c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "83322798bc": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 42.512
+  },
+  "p53147b68c0": {
+   "items": {
+    "5d5450d9f6": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 17.913
+  },
+  "p99d9b3e4ff": {
+   "items": {
+    "16d9ae1492": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "98848681df": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 28.48
+  },
+  "p70071842cf": {
+   "items": {
+    "b1c9f0d4a6": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "1c989bdf4d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "24ce56f70b": {
+     "score": 2,
+     "cats": [
+      "tie_slur",
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 266.385
+  },
+  "p4a14dddeca": {
+   "items": {
+    "e9aaeb9daa": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "854c4f848d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.63
+  },
+  "p08d6578465": {
+   "items": {
+    "9c90bf0773": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 20.580000000000002
+  },
+  "p23dc487d32": {
+   "items": {
+    "42b8dd8b3f": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0ecbf451bf": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 41.062000000000005
+  },
+  "p6ae4392ce0": {
+   "items": {
+    "12fc4cf3d8": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "c385df59cd": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "2ea4b93624": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 54.047
+  },
+  "pdb10236bd1": {
+   "items": {
+    "738e99fb30": {
+     "score": 2,
+     "cats": [
+      "tie_slur",
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 16.698
+  },
+  "p973e607f62": {
+   "items": {
+    "43e004284d": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.297
+  },
+  "p3e751b14c3": {
+   "items": {
+    "9e5b4643f9": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 23.395
+  },
+  "p944a79c5fe": {
+   "items": {
+    "8b235655d5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "4b102f1d7b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "46fc3bae08": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.329
+  },
+  "p5fce816d4b": {
+   "items": {
+    "da9594d0f1": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    },
+    "7617d79b4b": {
+     "score": 2,
+     "cats": [
+      "accidental",
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 66.046
+  },
+  "p5aa6853e0c": {
+   "items": {
+    "c7990dfcc5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "fb05bb8048": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "f3d5967e88": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 34.229
+  },
+  "p8eb7df392c": {
+   "items": {
+    "cc1c057d0c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "bd61e0cb98": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "6738a55714": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 53.045
+  },
+  "pabf22fb1c4": {
+   "items": {
+    "6e5bb447c8": {
+     "score": 4,
+     "cats": [
+      "accidental"
+     ],
+     "note": ""
+    },
+    "7133ff1230": {
+     "score": 4,
+     "cats": [
+      "accidental"
+     ],
+     "note": ""
+    },
+    "2701a2fbae": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 176.838
+  },
+  "p97fcef2afa": {
+   "items": {
+    "71144d7abd": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "5b1828accc": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "08800a9cc8": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.012999999999998
+  },
+  "p9d9fbb4571": {
+   "items": {
+    "b929ff5cb5": {
+     "score": 3,
+     "cats": [
+      "pitch",
+      "expression"
+     ],
+     "note": ""
+    },
+    "b3094d014c": {
+     "score": 4,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 129.992
+  },
+  "pcbc17da324": {
+   "items": {
+    "745df0e257": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "07056d9bd6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "81e65bd5c9": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 49.999
+  },
+  "p5149da3bc9": {
+   "items": {
+    "38dfe1f886": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "b8cee05e53": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 59.101
+  },
+  "pdefe0d77d4": {
+   "items": {
+    "f5aef76760": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 7.23
+  },
+  "p7dd114449d": {
+   "items": {
+    "5d8f2b90a6": {
+     "score": 1,
+     "cats": [
+      "key_time",
+      "missing"
+     ],
+     "note": ""
+    },
+    "769887cdc5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "8e836d379f": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 38.006
+  },
+  "p2ffc116a1f": {
+   "items": {
+    "0624f44785": {
+     "score": 1,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "14cfb9948f": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "afe9a58de9": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 16.215
+  },
+  "pc6adb3f43f": {
+   "items": {
+    "b823c6f479": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 17.448
+  },
+  "p221bd57628": {
+   "items": {
+    "0f8b552fb1": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "2f089e30e6": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "97bd90e464": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 152.431
+  },
+  "peebb801e59": {
+   "items": {
+    "cced94d907": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "8e67c9f07c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 22.232
+  },
+  "pe918f80ec8": {
+   "items": {
+    "ff90550c73": {
+     "score": 3,
+     "cats": [
+      "key_time",
+      "missing"
+     ],
+     "note": ""
+    },
+    "cca9069ca0": {
+     "score": 3,
+     "cats": [
+      "accidental"
+     ],
+     "note": ""
+    },
+    "25143be87d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 200.42600000000002
+  },
+  "p21f4bab856": {
+   "items": {
+    "7d5e4e0db7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "9108e6a886": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "40de527c10": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "5990f0223c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 75.848
+  },
+  "p3660194c0f": {
+   "items": {
+    "b5f449bd77": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "90d7337414": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 20.347
+  },
+  "pe489d4ae97": {
+   "items": {
+    "2485395053": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "358b944780": {
+     "score": 1,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "0400eb3bbf": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 51.554
+  },
+  "pa893d2791f": {
+   "items": {
+    "8dfd7530c6": {
+     "score": 3,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 23.583000000000002
+  },
+  "p4560e3f91c": {
+   "items": {
+    "b1b477302f": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 18.499
+  },
+  "pbb4a2ffb64": {
+   "items": {
+    "fb8c037cd0": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "513aa743d1": {
+     "score": 3,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 38.116
+  },
+  "p38bf5b8b8d": {
+   "items": {
+    "399b80e84b": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "3ea87da24d": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "725bb82446": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 20.315
+  },
+  "p5e31e970c5": {
+   "items": {
+    "4a9c27cc92": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "230423e27d": {
+     "score": 4,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "fc41e9da34": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 39.297
+  },
+  "paff1887588": {
+   "items": {
+    "79a9bd975b": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "823495ce82": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "62b6a04a14": {
+     "score": 1,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 19.597
+  },
+  "p372f4d204f": {
+   "items": {
+    "8f463f954a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "c51a1f7584": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 42.549
+  },
+  "p779990d52e": {
+   "items": {
+    "96d5d5100f": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "b007eab851": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "6d7ef17c5b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 35.981
+  },
+  "p410d3685f1": {
+   "items": {
+    "007040a99d": {
+     "score": 1,
+     "cats": [
+      "rhythm",
+      "key_time"
+     ],
+     "note": ""
+    },
+    "fb63a4294e": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "8d517f3471": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 37.907
+  },
+  "p87e89a1c0f": {
+   "items": {
+    "5434c1f6a4": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e3f47e0d15": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b9fe4e2d51": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 24.614
+  },
+  "pc86583476d": {
+   "items": {
+    "a4b858f008": {
+     "score": 1,
+     "cats": [
+      "voice_staff",
+      "missing"
+     ],
+     "note": ""
+    },
+    "c9ed94791d": {
+     "score": 1,
+     "cats": [
+      "voice_staff",
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.63
+  },
+  "p9eee06380c": {
+   "items": {
+    "e849bc6ec8": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "6bc48ba34c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 20.133
+  },
+  "p9d63bf41af": {
+   "items": {
+    "a1ffba3169": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "022ccb7e77": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 28.433
+  },
+  "p89919939de": {
+   "items": {
+    "3be3e664f0": {
+     "score": 4,
+     "cats": [
+      "expression"
+     ],
+     "note": ""
+    },
+    "4f9b4b023b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 67.574
+  },
+  "p81c325b433": {
+   "items": {
+    "fbced232ac": {
+     "score": 4,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "1a3691f067": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 11.631
+  },
+  "pae09ffefcf": {
+   "items": {
+    "b2a2f74f95": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0f0f297241": {
+     "score": 2,
+     "cats": [
+      "rhythm"
+     ],
+     "note": ""
+    },
+    "eeb472144b": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 29.354
+  },
+  "p997082845d": {
+   "items": {
+    "13d6133500": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "756ec11650": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "882eb8ddf9": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 27.03
+  },
+  "p97ddbca004": {
+   "items": {
+    "c7bf5e09a9": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e3fc1c620f": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 37.83
+  },
+  "pddd48f05ba": {
+   "items": {
+    "04156f2217": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "816104fd8a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e5a39d1884": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.815
+  },
+  "p957cfbbac1": {
+   "items": {
+    "f071314b5e": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 12.513
+  },
+  "p4fed57b33a": {
+   "items": {
+    "616cbf12c9": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "c7d76691dd": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 19.548
+  },
+  "p3036718475": {
+   "items": {
+    "7bda5aefb8": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "3bc5a34188": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.998
+  },
+  "p451e3855d7": {
+   "items": {
+    "cda8fac0c3": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a91b7dc2ff": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e025eaf904": {
+     "score": 1,
+     "cats": [
+      "pitch",
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 33.514
+  },
+  "pc704ceb85d": {
+   "items": {
+    "b97d673e8e": {
+     "score": 2,
+     "cats": [
+      "tie_slur",
+      "expression"
+     ],
+     "note": ""
+    },
+    "447a91b835": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "1be13b4845": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 30.78
+  },
+  "p36b5f7ef68": {
+   "items": {
+    "68a68bdfe1": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "320aa8ae30": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 24.499
+  },
+  "pda74208912": {
+   "items": {
+    "f62143be4b": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "8f18989625": {
+     "score": 2,
+     "cats": [
+      "tie_slur",
+      "expression"
+     ],
+     "note": ""
+    },
+    "d7d2b2312a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 24.014
+  },
+  "p4c889666f9": {
+   "items": {
+    "8f3b2760ba": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "1600b64d29": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b525cd2dfc": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 14.164
+  },
+  "p55de1ce59c": {
+   "items": {
+    "85d85a9718": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "94428b1ee9": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0bb742065d": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 39.63
+  },
+  "pd3271b656d": {
+   "items": {
+    "c27382c268": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    },
+    "025ee528d7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 10.431
+  },
+  "p5c573cc8f5": {
+   "items": {
+    "1358742506": {
+     "score": 3,
+     "cats": [
+      "voice_staff"
+     ],
+     "note": ""
+    },
+    "9863eb6a89": {
+     "score": 3,
+     "cats": [
+      "voice_staff"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 25.2
+  },
+  "p4aa9582a81": {
+   "items": {
+    "33942f270f": {
+     "score": 4,
+     "cats": [
+      "pitch"
+     ],
+     "note": ""
+    },
+    "31ca804e3c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "eeb2317bde": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "2c02b93ced": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 30.695
+  },
+  "p73b0713ec1": {
+   "items": {
+    "defc8adbb2": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "577929377b": {
+     "score": 4,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 14.431
+  },
+  "pb0dbddbf71": {
+   "items": {
+    "7254e32dfe": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "b1a26b31b1": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 13.765
+  },
+  "p77b0576d19": {
+   "items": {
+    "47b6c1b07a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "7da9ffd78e": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "0d5d1eb0f5": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 43.331
+  },
+  "pe24690ca59": {
+   "items": {
+    "d3b05a3443": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "518060fa23": {
+     "score": 4,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 35.547
+  },
+  "p624ce743cf": {
+   "items": {
+    "b01781c42e": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "c466817517": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "9513b965b8": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 33.064
+  },
+  "p323b0bd547": {
+   "items": {
+    "f6b279e919": {
+     "score": 3,
+     "cats": [
+      "rhythm",
+      "expression"
+     ],
+     "note": ""
+    },
+    "63fed76a74": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e956386e03": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 40.771
+  },
+  "p0d13b6a895": {
+   "items": {
+    "633f6d4441": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "547d001fd7": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 19.93
+  },
+  "peedf8faeff": {
+   "items": {
+    "bfe1e1c5fe": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "de874ff918": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 16.331
+  },
+  "pd355ca2c7e": {
+   "items": {
+    "3acb3d8efe": {
+     "score": 3,
+     "cats": [
+      "tie_slur"
+     ],
+     "note": ""
+    },
+    "92e3946bb2": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "e0a24fdbd5": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 19.364
+  },
+  "pb2c60af8f2": {
+   "items": {
+    "e9188c529a": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "a2734fa83c": {
+     "score": 3,
+     "cats": [
+      "rhythm"
+     ],
+     "note": ""
+    },
+    "5de08844db": {
+     "score": 3,
+     "cats": [
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 26.615
+  },
+  "p384c138e61": {
+   "items": {
+    "7f561b487c": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "59596e19df": {
+     "score": 3,
+     "cats": [
+      "key_time",
+      "missing"
+     ],
+     "note": ""
+    },
+    "b3d7c2699a": {
+     "score": 1,
+     "cats": [
+      "voice_staff",
+      "missing"
+     ],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 49.864000000000004
+  },
+  "pb5e7126b0d": {
+   "items": {
+    "0f3c997135": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    },
+    "0d6517b4cc": {
+     "score": 5,
+     "cats": [],
+     "note": ""
+    }
+   },
+   "gt_mismatch": false,
+   "gt_note": "",
+   "seconds": 15.865
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+  "note": "micro-average，越低越好；無法計分的頁算成 GT 全漏",
+  "n_all": 118,
+  "n_common": 45,
+  "common_pages": [
+    "test_bach_bwv978_3_bwv978_3_1",
+    "test_beethoven_sonata01_2_sonata01_2_2",
+    "test_beethoven_sonata09_2_sonata09_2_4",
+    "test_beethoven_sonata11_3_sonata11_3_1",
+    "test_beethoven_sonata22_2_sonata22_2_6",
+    "test_beethoven_sonata23_3_sonata23_3_1",
+    "test_chopin_etude10_09_etude10_09_1",
+    "test_chopin_mazurka07_4_mazurka07_4_2",
+    "test_chopin_mazurka67_2_mazurka67_2_1",
+    "test_chopin_mazurka68_4_mazurka68_4_1",
+    "test_chopin_prelude28_02_prelude28_02_1",
+    "test_chopin_prelude28_23_prelude28_23_2",
+    "test_haydn_sonata15_1_sonata15_1_1",
+    "test_haydn_sonata53_3_sonata53_3_4",
+    "test_haydn_sonata61_1_sonata61_1_3",
+    "test_hummel_prelude67_04_prelude67_04_1",
+    "test_hummel_prelude67_14_prelude67_14_1",
+    "test_hummel_prelude67_20_prelude67_20_1",
+    "test_joplin_binks_binks_5",
+    "test_joplin_leola_leola_4",
+    "test_joplin_lilyqueen_lilyqueen_3",
+    "test_joplin_mapleleaf_mapleleaf_1",
+    "test_joplin_rosebud_rosebud_2",
+    "test_liszt_etude10_05_etude10_05_4",
+    "test_mozart_Sonate_in_B_-_KV_281_27",
+    "test_mozart_Sonate_in_C_-_KV_545_125",
+    "test_mozart_Sonate_in_D_-_KV_576_150",
+    "test_mozart_Sonate_in_Es_-_KV_282_40",
+    "test_mozart_sonata04_1_sonata04_1_1",
+    "test_mozart_sonata04_2_sonata04_2_2",
+    "test_mozart_sonata04_3_sonata04_3_1",
+    "test_mozart_sonata06_3f_sonata06_3f_1",
+    "test_mozart_sonata06_3j_sonata06_3j_1",
+    "test_mozart_sonata07_2_sonata07_2_4",
+    "test_mozart_sonata07_3_sonata07_3_1",
+    "test_mozart_sonata09_2_sonata09_2_3",
+    "test_mozart_sonata09_3_sonata09_3_5",
+    "test_mozart_sonata11_1b_sonata11_1b_1",
+    "test_mozart_sonata15_3_sonata15_3_2",
+    "test_ravel_sonatine_1_sonatine_1_3",
+    "test_scarlatti_L056K281_L056K281_2",
+    "test_scarlatti_L166K085_L166K085_2",
+    "test_scarlatti_L267K052_L267K052_4",
+    "test_scarlatti_L301K049_L301K049_4",
+    "test_scarlatti_L319K442_L319K442_1"
+  ],
+  "views": {
+    "main": {
+      "n_pages": 118,
+      "scores": {
+        "R1 TEDn": {
+          "smt": 80.28330646620277,
+          "zeus": 48.708622593771686,
+          "legato": 43.5061200353188
+        },
+        "R2 OMR-NED": {
+          "smt": 73.48183580758835,
+          "zeus": 57.68074585261874,
+          "legato": 44.012446268906295
+        },
+        "R3 CER": {
+          "smt": 83.25982835594469,
+          "zeus": 83.73445017554506,
+          "legato": 72.73254301937497
+        },
+        "R3 SER": {
+          "smt": 88.82515513375398,
+          "zeus": 82.04620117849507,
+          "legato": 71.14772905042499
+        },
+        "R3 LER": {
+          "smt": 86.70143415906128,
+          "zeus": 99.5567144719687,
+          "legato": 90.40417209908736
+        }
+      },
+      "ranks": {
+        "R1 TEDn": [
+          "legato",
+          "zeus",
+          "smt"
+        ],
+        "R2 OMR-NED": [
+          "legato",
+          "zeus",
+          "smt"
+        ],
+        "R3 CER": [
+          "legato",
+          "smt",
+          "zeus"
+        ],
+        "R3 SER": [
+          "legato",
+          "zeus",
+          "smt"
+        ],
+        "R3 LER": [
+          "smt",
+          "legato",
+          "zeus"
+        ]
+      },
+      "correlations": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R1 TEDn vs R3 CER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R1 TEDn vs R3 SER": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R1 TEDn vs R3 LER": {
+          "spearman": -0.5,
+          "kendall": -0.3333333333333333
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "spearman": -0.5,
+          "kendall": -0.3333333333333333
+        },
+        "R3 CER vs R3 SER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R3 CER vs R3 LER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R3 SER vs R3 LER": {
+          "spearman": -0.5,
+          "kendall": -0.3333333333333333
+        }
+      }
+    },
+    "common": {
+      "n_pages": 45,
+      "scores": {
+        "R1 TEDn": {
+          "smt": 48.41844542256298,
+          "zeus": 49.55038099294808,
+          "legato": 38.1292694085538
+        },
+        "R2 OMR-NED": {
+          "smt": 49.93583162217659,
+          "zeus": 61.39250130046817,
+          "legato": 45.50323508267434
+        },
+        "R3 CER": {
+          "smt": 52.78906106347058,
+          "zeus": 86.27952459756281,
+          "legato": 65.92614880564331
+        },
+        "R3 SER": {
+          "smt": 66.70244385733157,
+          "zeus": 82.58751651254954,
+          "legato": 67.75924702774108
+        },
+        "R3 LER": {
+          "smt": 64.04494382022472,
+          "zeus": 97.22846441947566,
+          "legato": 84.6441947565543
+        }
+      },
+      "ranks": {
+        "R1 TEDn": [
+          "legato",
+          "smt",
+          "zeus"
+        ],
+        "R2 OMR-NED": [
+          "legato",
+          "smt",
+          "zeus"
+        ],
+        "R3 CER": [
+          "smt",
+          "legato",
+          "zeus"
+        ],
+        "R3 SER": [
+          "smt",
+          "legato",
+          "zeus"
+        ],
+        "R3 LER": [
+          "smt",
+          "legato",
+          "zeus"
+        ]
+      },
+      "correlations": {
+        "R1 TEDn vs R2 OMR-NED": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R1 TEDn vs R3 CER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R1 TEDn vs R3 SER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R1 TEDn vs R3 LER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R2 OMR-NED vs R3 CER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R2 OMR-NED vs R3 SER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R2 OMR-NED vs R3 LER": {
+          "spearman": 0.5,
+          "kendall": 0.3333333333333333
+        },
+        "R3 CER vs R3 SER": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R3 CER vs R3 LER": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        },
+        "R3 SER vs R3 LER": {
+          "spearman": 1.0,
+          "kendall": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3808 @@
+{
+ "note": "每筆的狀態與音符數；音符數由 count_notes 計算，只用來判斷有沒有內容",
+ "runs": {
+  "kern-P/music21": {
+   "tool": "music21",
+   "direction": "kern → musicxml",
+   "engine": "music21",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.27,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 67,
+     "out_notes": 65
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 50,
+     "out_notes": 61
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 57,
+     "out_notes": 57
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/music21": {
+   "tool": "music21",
+   "direction": "kern → musicxml",
+   "engine": "music21",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 49,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 49,
+     "out_notes": 46
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 38,
+     "out_notes": 36
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 49,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.17,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "kern-P/converter21": {
+   "tool": "converter21",
+   "direction": "kern → musicxml",
+   "engine": "converter21",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.25,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 50,
+     "out_notes": 63
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 57,
+     "out_notes": 59
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/converter21": {
+   "tool": "converter21",
+   "direction": "kern → musicxml",
+   "engine": "converter21",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "kern-P/hum2xml": {
+   "tool": "hum2xml",
+   "direction": "kern → musicxml",
+   "engine": "humextra",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 50,
+     "out_notes": 63
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 57,
+     "out_notes": 59
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/hum2xml": {
+   "tool": "hum2xml",
+   "direction": "kern → musicxml",
+   "engine": "humextra",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "musicxml-P/musicxml2hum": {
+   "tool": "musicxml2hum",
+   "direction": "musicxml → kern",
+   "engine": "humlib",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 18,
+    "invalid": 2
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.01,
+     "gt_notes": 44,
+     "out_notes": 24
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 52,
+     "out_notes": 21
+    },
+    "6209605_p2-s2": {
+     "status": "invalid",
+     "seconds": 0.0,
+     "gt_notes": 30,
+     "out_notes": null
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 47,
+     "out_notes": 35
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 67,
+     "out_notes": 51
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 83,
+     "out_notes": 83
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 63,
+     "out_notes": 36
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 89,
+     "out_notes": 24
+    },
+    "6570310_p2-s4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 89,
+     "out_notes": 121
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 72,
+     "out_notes": 40
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 73,
+     "out_notes": 71
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 42,
+     "out_notes": 34
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 79,
+     "out_notes": 77
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 41,
+     "out_notes": 12
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "invalid",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": null
+    }
+   }
+  },
+  "musicxml-M/musicxml2hum": {
+   "tool": "musicxml2hum",
+   "direction": "musicxml → kern",
+   "engine": "humlib",
+   "set": "musicxml-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "pdmx_QmTYhkccUoVsUANnmLpz7vKAwXfuHWcJsUQqn4ZSbQf8nZ": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "pdmx_QmZ9QgEFSenPk9NYcvXzdxvr1yjNdqERNcjfXbYtUDGF5i": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmZFwxHiHVk9hxVkcyu3kBUnhR51krTP66ygJPuDqXTUYM": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmaUUVzvUQSJ5ZqKtczyao36tDsyfAnCjmc88XMsGQKwVz": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_QmUfPr2wfUfwqWia3V1n1E66QxSVE3tdvv8w6fXozJmU8G": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 15,
+     "out_notes": 15
+    },
+    "pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 12,
+     "out_notes": 12
+    },
+    "pdmx_Qmd93ez1uogejb11sRFUrUdd1qWnoVXhRSnVe3TJzV4AEc": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 11,
+     "out_notes": 11
+    },
+    "pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 7,
+     "out_notes": 7
+    },
+    "pdmx_QmYAnRXNgckRohHGpz2GYqU6LcMNtF1kRqx65zby746L3p": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmbaouCXhRsuxvgPTSF519qv3xBV67PCa4QeRQqXxAxNBk": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPq7Eu7o5G2z2F7EJTLs1eXQm244bH1Z8dkn5eQfdqwAL": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "pdmx_QmSM8mq7T3EEY2mCy655R6s9u1jodFxAQpyu3TLm8YxNJP": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 14,
+     "out_notes": 14
+    }
+   }
+  },
+  "musicxml-P/converter21:xml2kern": {
+   "tool": "converter21:xml2kern",
+   "direction": "musicxml → kern",
+   "engine": "converter21",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 19,
+    "crash": 1
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 24
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 52,
+     "out_notes": 24
+    },
+    "6209605_p2-s2": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 30,
+     "out_notes": 15
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 47,
+     "out_notes": 35
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 67,
+     "out_notes": 49
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 83,
+     "out_notes": 65
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 63,
+     "out_notes": 36
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.26,
+     "gt_notes": 89,
+     "out_notes": 24
+    },
+    "6570310_p2-s4": {
+     "status": "crash",
+     "seconds": 0.21,
+     "gt_notes": 89,
+     "stderr_tail": "ion(\nmusic21.exceptions21.StreamException: the object (<music21.stream.Measure 23 offset=16.0>, id()=4430722592 is already found in this Stream (<music21.stream.PartStaff P2-Staff1>, id()=4430722688)\n"
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 72,
+     "out_notes": 40
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 73,
+     "out_notes": 71
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 42,
+     "out_notes": 32
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 79,
+     "out_notes": 77
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 41,
+     "out_notes": 12
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 44,
+     "out_notes": 485
+    }
+   }
+  },
+  "musicxml-M/converter21:xml2kern": {
+   "tool": "converter21:xml2kern",
+   "direction": "musicxml → kern",
+   "engine": "converter21",
+   "set": "musicxml-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "pdmx_QmTYhkccUoVsUANnmLpz7vKAwXfuHWcJsUQqn4ZSbQf8nZ": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "pdmx_QmZ9QgEFSenPk9NYcvXzdxvr1yjNdqERNcjfXbYtUDGF5i": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmZFwxHiHVk9hxVkcyu3kBUnhR51krTP66ygJPuDqXTUYM": {
+     "status": "ok",
+     "seconds": 0.34,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmaUUVzvUQSJ5ZqKtczyao36tDsyfAnCjmc88XMsGQKwVz": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_QmUfPr2wfUfwqWia3V1n1E66QxSVE3tdvv8w6fXozJmU8G": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 15,
+     "out_notes": 15
+    },
+    "pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 12,
+     "out_notes": 12
+    },
+    "pdmx_Qmd93ez1uogejb11sRFUrUdd1qWnoVXhRSnVe3TJzV4AEc": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 11,
+     "out_notes": 11
+    },
+    "pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 7,
+     "out_notes": 7
+    },
+    "pdmx_QmYAnRXNgckRohHGpz2GYqU6LcMNtF1kRqx65zby746L3p": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmbaouCXhRsuxvgPTSF519qv3xBV67PCa4QeRQqXxAxNBk": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPq7Eu7o5G2z2F7EJTLs1eXQm244bH1Z8dkn5eQfdqwAL": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "pdmx_QmSM8mq7T3EEY2mCy655R6s9u1jodFxAQpyu3TLm8YxNJP": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 14,
+     "out_notes": 14
+    }
+   }
+  },
+  "musicxml-P/verovio:xml2kern": {
+   "tool": "verovio:xml2kern",
+   "direction": "musicxml → kern",
+   "engine": "verovio",
+   "set": "musicxml-P",
+   "status": {
+    "crash": 20
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "crash",
+     "seconds": 0.11,
+     "gt_notes": 44,
+     "stderr_tail": ""
+    },
+    "6993176_p5-s3": {
+     "status": "crash",
+     "seconds": 0.09,
+     "gt_notes": 52,
+     "stderr_tail": ""
+    },
+    "6209605_p2-s2": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 30,
+     "stderr_tail": ""
+    },
+    "6378337_p1-s1": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 24,
+     "stderr_tail": ""
+    },
+    "5654342_p2-s3": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 47,
+     "stderr_tail": ""
+    },
+    "6686901_p2-s1": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 67,
+     "stderr_tail": ""
+    },
+    "6586696_p4-s1": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 83,
+     "stderr_tail": "[Warning] MusicXML import: dashes/extender lines for 'fmz45rk' could not be closed\n"
+    },
+    "6115317_p1-s1": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 63,
+     "stderr_tail": ""
+    },
+    "6686592_p6-s1": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 89,
+     "stderr_tail": ""
+    },
+    "6570310_p2-s4": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 89,
+     "stderr_tail": ""
+    },
+    "6447342_p2-s2": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 72,
+     "stderr_tail": "[Warning] MusicXML import: slur 1 from measure 4 could not be ended\n"
+    },
+    "6621051_p3-s4": {
+     "status": "crash",
+     "seconds": 0.14,
+     "gt_notes": 53,
+     "stderr_tail": ""
+    },
+    "5026309_p6-s3": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 73,
+     "stderr_tail": ""
+    },
+    "5701612_p1-s4": {
+     "status": "crash",
+     "seconds": 0.12,
+     "gt_notes": 50,
+     "stderr_tail": ""
+    },
+    "6209607_p2-s3": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 42,
+     "stderr_tail": "[Warning] MusicXML import: There are 1 ties left open\n"
+    },
+    "5820797_p1-s3": {
+     "status": "crash",
+     "seconds": 0.11,
+     "gt_notes": 79,
+     "stderr_tail": ""
+    },
+    "5659823_p1-s3": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 41,
+     "stderr_tail": ""
+    },
+    "6986065_p1-s3": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 41,
+     "stderr_tail": ""
+    },
+    "6243836_p6-s4": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 33,
+     "stderr_tail": "[Warning] MusicXML import: There are 1 hairpins left open\n[Warning] MusicXML import: slur 1 from measure 4 could not be ended\n"
+    },
+    "6565727_p7-s2": {
+     "status": "crash",
+     "seconds": 0.1,
+     "gt_notes": 44,
+     "stderr_tail": ""
+    }
+   }
+  },
+  "musicxml-M/verovio:xml2kern": {
+   "tool": "verovio:xml2kern",
+   "direction": "musicxml → kern",
+   "engine": "verovio",
+   "set": "musicxml-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "pdmx_QmTYhkccUoVsUANnmLpz7vKAwXfuHWcJsUQqn4ZSbQf8nZ": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 23,
+     "out_notes": 9
+    },
+    "pdmx_QmZ9QgEFSenPk9NYcvXzdxvr1yjNdqERNcjfXbYtUDGF5i": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 28,
+     "out_notes": 12
+    },
+    "pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 21,
+     "out_notes": 13
+    },
+    "pdmx_QmZFwxHiHVk9hxVkcyu3kBUnhR51krTP66ygJPuDqXTUYM": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 13,
+     "out_notes": 11
+    },
+    "pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 16,
+     "out_notes": 7
+    },
+    "pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 11
+    },
+    "pdmx_QmaUUVzvUQSJ5ZqKtczyao36tDsyfAnCjmc88XMsGQKwVz": {
+     "status": "ok",
+     "seconds": 0.06,
+     "gt_notes": 16,
+     "out_notes": 11
+    },
+    "pdmx_QmUfPr2wfUfwqWia3V1n1E66QxSVE3tdvv8w6fXozJmU8G": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 13,
+     "out_notes": 6
+    },
+    "pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 15,
+     "out_notes": 5
+    },
+    "pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 12,
+     "out_notes": 8
+    },
+    "pdmx_Qmd93ez1uogejb11sRFUrUdd1qWnoVXhRSnVe3TJzV4AEc": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 11,
+     "out_notes": 7
+    },
+    "pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 7,
+     "out_notes": 6
+    },
+    "pdmx_QmYAnRXNgckRohHGpz2GYqU6LcMNtF1kRqx65zby746L3p": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 11
+    },
+    "pdmx_QmbaouCXhRsuxvgPTSF519qv3xBV67PCa4QeRQqXxAxNBk": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 11
+    },
+    "pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 11
+    },
+    "pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 15
+    },
+    "pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 15
+    },
+    "pdmx_QmPq7Eu7o5G2z2F7EJTLs1eXQm244bH1Z8dkn5eQfdqwAL": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 31,
+     "out_notes": 13
+    },
+    "pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 43,
+     "out_notes": 14
+    },
+    "pdmx_QmSM8mq7T3EEY2mCy655R6s9u1jodFxAQpyu3TLm8YxNJP": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 14,
+     "out_notes": 10
+    }
+   }
+  },
+  "abc-M/abc2xml": {
+   "tool": "abc2xml",
+   "direction": "abc → musicxml",
+   "engine": "vree-abc2xml-268",
+   "set": "abc-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "nmd_reelsa-c_035": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 18,
+     "out_notes": 18
+    },
+    "nmd_reelsd-g_056": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_029": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_jigs_265": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 19,
+     "out_notes": 19
+    },
+    "nmd_reelsh-l_044": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_reelsu-z_014": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_jigs_122": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "nmd_reelsh-l_017": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_075": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "nmd_jigs_133": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_099": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "nmd_jigs_247": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "nmd_reelsd-g_012": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "nmd_reelsh-l_022": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_203": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_212": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_morris_018": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_hpps_052": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_reelsm-q_054": {
+     "status": "ok",
+     "seconds": 0.07,
+     "gt_notes": 22,
+     "out_notes": 22
+    },
+    "nmd_reelsu-z_034": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 29,
+     "out_notes": 29
+    }
+   }
+  },
+  "abc-M/legato:abc2xml": {
+   "tool": "legato:abc2xml",
+   "direction": "abc → musicxml",
+   "engine": "vree-abc2xml-245",
+   "set": "abc-M",
+   "status": {
+    "empty": 20
+   },
+   "items": {
+    "nmd_reelsa-c_035": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 18,
+     "stderr_tail": ""
+    },
+    "nmd_reelsd-g_056": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 28,
+     "stderr_tail": ""
+    },
+    "nmd_reelsm-q_029": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 26,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_265": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 19,
+     "stderr_tail": ""
+    },
+    "nmd_reelsh-l_044": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 26,
+     "stderr_tail": ""
+    },
+    "nmd_reelsu-z_014": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 21,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_122": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 24,
+     "stderr_tail": ""
+    },
+    "nmd_reelsh-l_017": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 28,
+     "stderr_tail": ""
+    },
+    "nmd_reelsm-q_075": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 30,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_133": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 23,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_099": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 31,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_247": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 35,
+     "stderr_tail": ""
+    },
+    "nmd_reelsd-g_012": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 33,
+     "stderr_tail": ""
+    },
+    "nmd_reelsh-l_022": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 23,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_203": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 23,
+     "stderr_tail": ""
+    },
+    "nmd_jigs_212": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 25,
+     "stderr_tail": ""
+    },
+    "nmd_morris_018": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 21,
+     "stderr_tail": ""
+    },
+    "nmd_hpps_052": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 25,
+     "stderr_tail": ""
+    },
+    "nmd_reelsm-q_054": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 22,
+     "stderr_tail": ""
+    },
+    "nmd_reelsu-z_034": {
+     "status": "empty",
+     "seconds": 0.05,
+     "gt_notes": 29,
+     "stderr_tail": ""
+    }
+   }
+  },
+  "abc-M/music21:abc2xml": {
+   "tool": "music21:abc2xml",
+   "direction": "abc → musicxml",
+   "engine": "music21",
+   "set": "abc-M",
+   "status": {
+    "ok": 19,
+    "crash": 1
+   },
+   "items": {
+    "nmd_reelsa-c_035": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 18,
+     "out_notes": 18
+    },
+    "nmd_reelsd-g_056": {
+     "status": "crash",
+     "seconds": 0.19,
+     "gt_notes": 28,
+     "stderr_tail": "-packages/music21/chord/__init__.py\", line 1747, in _findRoot\n    raise ChordException(f'no pitches in chord {self!r}')\nmusic21.chord.ChordException: no pitches in chord <music21.harmony.ChordSymbol>\n"
+    },
+    "nmd_reelsm-q_029": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_jigs_265": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 19,
+     "out_notes": 19
+    },
+    "nmd_reelsh-l_044": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_reelsu-z_014": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_jigs_122": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "nmd_reelsh-l_017": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_075": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "nmd_jigs_133": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_099": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "nmd_jigs_247": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "nmd_reelsd-g_012": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "nmd_reelsh-l_022": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_203": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_212": {
+     "status": "ok",
+     "seconds": 0.18,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_morris_018": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_hpps_052": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_reelsm-q_054": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 22,
+     "out_notes": 22
+    },
+    "nmd_reelsu-z_034": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 29,
+     "out_notes": 29
+    }
+   }
+  },
+  "musicxml-P/xml2abc": {
+   "tool": "xml2abc",
+   "direction": "musicxml → abc",
+   "engine": "vree-xml2abc-177",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 52,
+     "out_notes": 52
+    },
+    "6209605_p2-s2": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 47,
+     "out_notes": 47
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 83,
+     "out_notes": 83
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 63,
+     "out_notes": 63
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6570310_p2-s4": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 72,
+     "out_notes": 72
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 73,
+     "out_notes": 73
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 79,
+     "out_notes": 79
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 44,
+     "out_notes": 44
+    }
+   }
+  },
+  "musicxml-M/xml2abc": {
+   "tool": "xml2abc",
+   "direction": "musicxml → abc",
+   "engine": "vree-xml2abc-177",
+   "set": "musicxml-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "pdmx_QmTYhkccUoVsUANnmLpz7vKAwXfuHWcJsUQqn4ZSbQf8nZ": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "pdmx_QmZ9QgEFSenPk9NYcvXzdxvr1yjNdqERNcjfXbYtUDGF5i": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmZFwxHiHVk9hxVkcyu3kBUnhR51krTP66ygJPuDqXTUYM": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmaUUVzvUQSJ5ZqKtczyao36tDsyfAnCjmc88XMsGQKwVz": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_QmUfPr2wfUfwqWia3V1n1E66QxSVE3tdvv8w6fXozJmU8G": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 15,
+     "out_notes": 15
+    },
+    "pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 12,
+     "out_notes": 12
+    },
+    "pdmx_Qmd93ez1uogejb11sRFUrUdd1qWnoVXhRSnVe3TJzV4AEc": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 11,
+     "out_notes": 11
+    },
+    "pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 7,
+     "out_notes": 7
+    },
+    "pdmx_QmYAnRXNgckRohHGpz2GYqU6LcMNtF1kRqx65zby746L3p": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmbaouCXhRsuxvgPTSF519qv3xBV67PCa4QeRQqXxAxNBk": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPq7Eu7o5G2z2F7EJTLs1eXQm244bH1Z8dkn5eQfdqwAL": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "pdmx_QmSM8mq7T3EEY2mCy655R6s9u1jodFxAQpyu3TLm8YxNJP": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 14,
+     "out_notes": 14
+    }
+   }
+  },
+  "musicxml-P/converter21:xml2abc": {
+   "tool": "converter21:xml2abc",
+   "direction": "musicxml → abc",
+   "engine": "converter21（內附 xml2abc 172）",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 19,
+    "crash": 1
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 52,
+     "out_notes": 52
+    },
+    "6209605_p2-s2": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 47,
+     "out_notes": 47
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 83,
+     "out_notes": 83
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 63,
+     "out_notes": 63
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6570310_p2-s4": {
+     "status": "crash",
+     "seconds": 0.22,
+     "gt_notes": 89,
+     "stderr_tail": "ion(\nmusic21.exceptions21.StreamException: the object (<music21.stream.Measure 23 offset=16.0>, id()=4462941136 is already found in this Stream (<music21.stream.PartStaff P2-Staff1>, id()=4449018384)\n"
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 72,
+     "out_notes": 72
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.25,
+     "gt_notes": 73,
+     "out_notes": 73
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 79,
+     "out_notes": 79
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 44
+    }
+   }
+  },
+  "musicxml-M/converter21:xml2abc": {
+   "tool": "converter21:xml2abc",
+   "direction": "musicxml → abc",
+   "engine": "converter21（內附 xml2abc 172）",
+   "set": "musicxml-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "pdmx_QmTYhkccUoVsUANnmLpz7vKAwXfuHWcJsUQqn4ZSbQf8nZ": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "pdmx_QmZ9QgEFSenPk9NYcvXzdxvr1yjNdqERNcjfXbYtUDGF5i": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "pdmx_QmPRp2W6XLhCczQWKWzB1NcjuCZdL5dQnH6ynKyRsLbkPx": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmZFwxHiHVk9hxVkcyu3kBUnhR51krTP66ygJPuDqXTUYM": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmQXGSsy6UBw1Qyx5kFvurN5ByEu84qNAGkD3uB3dBZabf": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_Qmdke3MffyCSMNsa23WBbyk59xYURXCLQsGJRfXHzsBoGY": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmaUUVzvUQSJ5ZqKtczyao36tDsyfAnCjmc88XMsGQKwVz": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 16,
+     "out_notes": 16
+    },
+    "pdmx_QmUfPr2wfUfwqWia3V1n1E66QxSVE3tdvv8w6fXozJmU8G": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 13,
+     "out_notes": 13
+    },
+    "pdmx_QmXf2i4cmKzBHPaU2pmHw5qi4iVMVKch7yZruwoBLKLuZr": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 15,
+     "out_notes": 15
+    },
+    "pdmx_QmVeBsTZ196jVgYKncgQ5yRYUjgaNK8eSqsaDmjBmtexd5": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 12,
+     "out_notes": 12
+    },
+    "pdmx_Qmd93ez1uogejb11sRFUrUdd1qWnoVXhRSnVe3TJzV4AEc": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 11,
+     "out_notes": 11
+    },
+    "pdmx_Qmeu9jccDaUwVimRGTxA4x8FZ4dxksYg6ApXHZwkXvhST1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 7,
+     "out_notes": 7
+    },
+    "pdmx_QmYAnRXNgckRohHGpz2GYqU6LcMNtF1kRqx65zby746L3p": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmbaouCXhRsuxvgPTSF519qv3xBV67PCa4QeRQqXxAxNBk": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "pdmx_QmYaanrAD5AA9J39U62gmA3zREzZDpfQLxV6ChfKPJPgjY": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 17,
+     "out_notes": 17
+    },
+    "pdmx_QmTFpRdui2hxzLsz5djoFEE6wRenrtjGj3vvpEYDP1ZJjp": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPEJN5xQHpc8tneLGsXrEYjwJ4tmggQwt4hnjyRa7DjDh": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "pdmx_QmPq7Eu7o5G2z2F7EJTLs1eXQm244bH1Z8dkn5eQfdqwAL": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "pdmx_QmZZ3FtEmPHooW4vaqiTg32FJ4JjRh26kBTsTCaXVbUhYx": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "pdmx_QmSM8mq7T3EEY2mCy655R6s9u1jodFxAQpyu3TLm8YxNJP": {
+     "status": "ok",
+     "seconds": 0.19,
+     "gt_notes": 14,
+     "out_notes": 14
+    }
+   }
+  },
+  "kern-P/hum2abc": {
+   "tool": "hum2abc",
+   "direction": "kern → abc",
+   "engine": "humextra",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.01,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 50,
+     "out_notes": 63
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 57,
+     "out_notes": 59
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/hum2abc": {
+   "tool": "hum2abc",
+   "direction": "kern → abc",
+   "engine": "humextra",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.0,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "kern-P/converter21:kern2abc": {
+   "tool": "converter21:kern2abc",
+   "direction": "kern → abc",
+   "engine": "converter21",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.27,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.25,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 50,
+     "out_notes": 63
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 57,
+     "out_notes": 59
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.24,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/converter21:kern2abc": {
+   "tool": "converter21:kern2abc",
+   "direction": "kern → abc",
+   "engine": "converter21",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 49,
+     "out_notes": 49
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "kern-P/music21+xml2abc": {
+   "tool": "music21+xml2abc",
+   "direction": "kern → abc",
+   "engine": "music21 → vree-xml2abc-177",
+   "set": "kern-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "scarlatti_L056K281__L056K281_1__r1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "joplin_nonpareil__nonpareil_3__r4": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 66,
+     "out_notes": 80
+    },
+    "joplin_binks__binks_3__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_D_-_KV_576__153__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 33,
+     "out_notes": 56
+    },
+    "mozart_sonata04_1__sonata04_1_1__r5": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 67,
+     "out_notes": 65
+    },
+    "mozart_sonata07_3__sonata07_3_5__r5": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "chopin_mazurka06_3__mazurka06_3_1__r2": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 70,
+     "out_notes": 83
+    },
+    "scarlatti_L055K330__L055K330_2__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 43,
+     "out_notes": 43
+    },
+    "sousa_venus_transit__venus_transit_1__r3": {
+     "status": "ok",
+     "seconds": 0.25,
+     "gt_notes": 55,
+     "out_notes": 55
+    },
+    "chopin_mazurka41_1__mazurka41_1_4__r5": {
+     "status": "ok",
+     "seconds": 0.24,
+     "gt_notes": 45,
+     "out_notes": 69
+    },
+    "beethoven_sonata20_2__sonata20_2_2__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "scarlatti_L348K244__L348K244_2__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 46,
+     "out_notes": 53
+    },
+    "scarlatti_L336K093__L336K093_4__r1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "liszt_etude10_05__etude10_05_1__r2": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 72,
+     "out_notes": 84
+    },
+    "haydn_sonata15_1__sonata15_1_1__r4": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 50,
+     "out_notes": 61
+    },
+    "scarlatti_L008K461__L008K461_1__r1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 57,
+     "out_notes": 57
+    },
+    "beethoven_sonata13_1__sonata13_1_2__r4": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 68,
+     "out_notes": 68
+    },
+    "mozart_Sonate_in_B_-_KV_281__27__r1": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 61,
+     "out_notes": 61
+    },
+    "beethoven_sonata25_1__sonata25_1_4__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "chopin_prelude28_02__prelude28_02_1__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 67,
+     "out_notes": 67
+    }
+   }
+  },
+  "kern-M/music21+xml2abc": {
+   "tool": "music21+xml2abc",
+   "direction": "kern → abc",
+   "engine": "music21 → vree-xml2abc-177",
+   "set": "kern-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "test_mono_scores_mozart_sonata11_3_left_hand__r3": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 49,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.27,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r4": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata12_1_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 49,
+     "out_notes": 46
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r1": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 56,
+     "out_notes": 56
+    },
+    "test_mono_scores_mozart_sonata12_2_left_hand__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata02_2_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 2,
+     "out_notes": 2
+    },
+    "test_mono_scores_mozart_sonata06_2_right_hand__r3": {
+     "status": "ok",
+     "seconds": 0.24,
+     "gt_notes": 39,
+     "out_notes": 39
+    },
+    "test_mono_scores_mozart_viennese1_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata05_1_left_hand__r2": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 54,
+     "out_notes": 54
+    },
+    "test_mono_scores_mozart_sonata09_1_right_hand__r11": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 38,
+     "out_notes": 36
+    },
+    "test_mono_scores_mozart_sonata17_1_left_hand__r10": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 38,
+     "out_notes": 38
+    },
+    "test_mono_scores_mozart_Quartett_in_C_-_KV_157_42_right_hand__r0": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "test_mono_scores_mozart_sonata13_2_left_hand__r5": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 60,
+     "out_notes": 60
+    },
+    "test_mono_scores_mozart_sonata10_1_left_hand__r9": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata07_1_left_hand__r6": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 40,
+     "out_notes": 40
+    },
+    "test_mono_scores_mozart_sonata11_3_left_hand__r7": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 49,
+     "out_notes": 28
+    },
+    "test_mono_scores_mozart_Rondo_in_F_für_Clavier_-_KV_533_116_right_hand__r2": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "test_mono_scores_mozart_sonata06_3m_left_hand__r1": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 48,
+     "out_notes": 48
+    },
+    "test_mono_scores_mozart_sonata11_1c_right_hand__r4": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 13,
+     "out_notes": 13
+    }
+   }
+  },
+  "abc-M/converter21:abc2kern": {
+   "tool": "converter21:abc2kern",
+   "direction": "abc → kern",
+   "engine": "converter21",
+   "set": "abc-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "nmd_reelsa-c_035": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 18,
+     "out_notes": 18
+    },
+    "nmd_reelsd-g_056": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_029": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_jigs_265": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 19,
+     "out_notes": 19
+    },
+    "nmd_reelsh-l_044": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_reelsu-z_014": {
+     "status": "ok",
+     "seconds": 0.2,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_jigs_122": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "nmd_reelsh-l_017": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_075": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "nmd_jigs_133": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_099": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "nmd_jigs_247": {
+     "status": "ok",
+     "seconds": 0.22,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "nmd_reelsd-g_012": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "nmd_reelsh-l_022": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_203": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_212": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_morris_018": {
+     "status": "ok",
+     "seconds": 0.23,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_hpps_052": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_reelsm-q_054": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 22,
+     "out_notes": 22
+    },
+    "nmd_reelsu-z_034": {
+     "status": "ok",
+     "seconds": 0.21,
+     "gt_notes": 29,
+     "out_notes": 29
+    }
+   }
+  },
+  "abc-M/abc2xml+musicxml2hum": {
+   "tool": "abc2xml+musicxml2hum",
+   "direction": "abc → kern",
+   "engine": "vree-abc2xml-268 → humlib",
+   "set": "abc-M",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "nmd_reelsa-c_035": {
+     "status": "ok",
+     "seconds": 0.05,
+     "gt_notes": 18,
+     "out_notes": 18
+    },
+    "nmd_reelsd-g_056": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_029": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_jigs_265": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 19,
+     "out_notes": 19
+    },
+    "nmd_reelsh-l_044": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 26,
+     "out_notes": 26
+    },
+    "nmd_reelsu-z_014": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_jigs_122": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "nmd_reelsh-l_017": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 28,
+     "out_notes": 28
+    },
+    "nmd_reelsm-q_075": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "nmd_jigs_133": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_099": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 31,
+     "out_notes": 31
+    },
+    "nmd_jigs_247": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 35,
+     "out_notes": 35
+    },
+    "nmd_reelsd-g_012": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "nmd_reelsh-l_022": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_203": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 23,
+     "out_notes": 23
+    },
+    "nmd_jigs_212": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_morris_018": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 21,
+     "out_notes": 21
+    },
+    "nmd_hpps_052": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 25,
+     "out_notes": 25
+    },
+    "nmd_reelsm-q_054": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 22,
+     "out_notes": 22
+    },
+    "nmd_reelsu-z_034": {
+     "status": "ok",
+     "seconds": 0.04,
+     "gt_notes": 29,
+     "out_notes": 29
+    }
+   }
+  },
+  "musicxml-P/olimpic:delinearize": {
+   "tool": "olimpic:delinearize",
+   "direction": "lmx → musicxml",
+   "engine": "olimpic",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.06,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 52,
+     "out_notes": 52
+    },
+    "6209605_p2-s2": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 47,
+     "out_notes": 47
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 83,
+     "out_notes": 83
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 63,
+     "out_notes": 63
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6570310_p2-s4": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 72,
+     "out_notes": 72
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 73,
+     "out_notes": 73
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 79,
+     "out_notes": 79
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "ok",
+     "seconds": 0.03,
+     "gt_notes": 44,
+     "out_notes": 44
+    }
+   }
+  },
+  "musicxml-P/olimpic:linearize": {
+   "tool": "olimpic:linearize",
+   "direction": "musicxml → lmx",
+   "engine": "olimpic",
+   "set": "musicxml-P",
+   "status": {
+    "ok": 20
+   },
+   "items": {
+    "4982505_p3-s4": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 44,
+     "out_notes": 44
+    },
+    "6993176_p5-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 52,
+     "out_notes": 52
+    },
+    "6209605_p2-s2": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 30,
+     "out_notes": 30
+    },
+    "6378337_p1-s1": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 24,
+     "out_notes": 24
+    },
+    "5654342_p2-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 47,
+     "out_notes": 47
+    },
+    "6686901_p2-s1": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 67,
+     "out_notes": 67
+    },
+    "6586696_p4-s1": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 83,
+     "out_notes": 83
+    },
+    "6115317_p1-s1": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 63,
+     "out_notes": 63
+    },
+    "6686592_p6-s1": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6570310_p2-s4": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 89,
+     "out_notes": 89
+    },
+    "6447342_p2-s2": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 72,
+     "out_notes": 72
+    },
+    "6621051_p3-s4": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 53,
+     "out_notes": 53
+    },
+    "5026309_p6-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 73,
+     "out_notes": 73
+    },
+    "5701612_p1-s4": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 50,
+     "out_notes": 50
+    },
+    "6209607_p2-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 42,
+     "out_notes": 42
+    },
+    "5820797_p1-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 79,
+     "out_notes": 79
+    },
+    "5659823_p1-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6986065_p1-s3": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 41,
+     "out_notes": 41
+    },
+    "6243836_p6-s4": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 33,
+     "out_notes": 33
+    },
+    "6565727_p7-s2": {
+     "status": "ok",
+     "seconds": 0.02,
+     "gt_notes": 44,
+     "out_notes": 44
+    }
+   }
+  }
+ }
+}

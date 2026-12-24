@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轉換工具評分</title>
+<!-- 實驗二 Step 6：本機評分網頁。由 tools/build_rating_pack.py 複製進題目包資料夾，
+     與 pack.js、img/ 放在一起，直接用瀏覽器開啟（不需要伺服器）。
+     進度存在瀏覽器的 localStorage；評完按「匯出」下載 JSON 交回。 -->
+<style>
+  :root { --fg: #1b1b1b; --muted: #666; --line: #d5d5d5; --bg: #fff; --panel: #f6f6f4;
+          --accent: #2d5fa8; --warn: #b3261e; --ok: #2e7d32; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
+         color: var(--fg); background: var(--bg); }
+  .wrap { max-width: 1500px; margin: 0 auto; padding: 0 16px 80px; }
+  h1 { font-size: 22px; margin: 24px 0 8px; }
+  h2 { font-size: 17px; margin: 0; }
+  button { font: inherit; padding: 6px 14px; border: 1px solid var(--line); border-radius: 6px;
+           background: #fff; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button:disabled { opacity: .45; cursor: default; }
+  input[type=text] { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
+  .hidden { display: none !important; }
+  .muted { color: var(--muted); }
+  .warn { color: var(--warn); }
+
+  #start .card { max-width: 560px; border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  #start .row { margin: 14px 0; }
+  #start label.opt { margin-right: 16px; }
+
+  #bar { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line);
+         padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  #bar .grow { flex: 1; }
+  #bar input[type=range] { width: 120px; vertical-align: middle; }
+
+  .pagehead { display: flex; gap: 12px; align-items: baseline; margin: 18px 0 6px; }
+  .panel { border: 1px solid var(--line); border-radius: 8px; margin: 12px 0; }
+  .panel > .head { background: var(--panel); padding: 6px 12px; border-bottom: 1px solid var(--line);
+                   display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .panel.gt > .head { background: #e9f0fa; }
+  /* GT 固定在工具列下方：往下捲到後面的結果時仍看得到 GT。太高的 GT 最多佔 40% 畫面、框內可捲 */
+  .panel.gt { position: sticky; top: var(--barh, 48px); z-index: 4; background: var(--bg);
+              box-shadow: 0 4px 10px rgba(0,0,0,.12); }
+  .panel.gt .scroll { max-height: 40vh; overflow: auto; }
+  .gtrule { color: var(--accent); }
+  .rulebox { border: 2px solid var(--accent); background: #e9f0fa; border-radius: 8px; padding: 8px 12px;
+             margin: 8px 0 12px; }
+  .scroll { overflow-x: auto; padding: 8px; }
+  .scroll img { display: block; max-width: none; cursor: zoom-in; }
+  .controls { padding: 8px 12px 12px; border-top: 1px solid var(--line); }
+  .scores { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .scores label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  .scores input { margin-right: 4px; }
+  .scores .itemno { align-self: center; margin-right: 4px; }
+  .scores label.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cats { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 8px; }
+  .cats.off { opacity: .4; }
+  .note { width: 100%; }
+  .bad { outline: 2px solid var(--warn); outline-offset: 2px; }
+  .nav { display: flex; gap: 10px; align-items: center; margin-top: 18px; flex-wrap: wrap; }
+  #msg { margin-left: 8px; }
+
+  #err { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--warn); color: #fff;
+         padding: 8px 16px; white-space: pre-wrap; }
+  #help { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 10; display: flex;
+          align-items: flex-start; justify-content: center; overflow-y: auto; padding: 32px 16px; }
+  #help .box { background: #fff; max-width: 760px; border-radius: 10px; padding: 20px 24px; }
+  #help table { border-collapse: collapse; margin: 8px 0; }
+  #help td { border: 1px solid var(--line); padding: 4px 10px; vertical-align: top; }
+</style>
+</head>
+<body>
+<div id="err" class="hidden"></div>
+<script>
+  // 程式出錯時直接顯示在畫面底部，回報時請截圖這段文字
+  window.onerror = (msg, src, line) => {
+    const e = document.getElementById("err");
+    e.textContent = `網頁發生錯誤：${msg}（第 ${line} 行）\n請截圖這段文字回報。`;
+    e.classList.remove("hidden");
+  };
+  window.onunhandledrejection = ev => window.onerror(ev.reason, "", "?");
+</script>
+
+<!-- ───── 開始畫面 ───── -->
+<div id="start" class="wrap">
+  <h1>OMR 轉換工具評分</h1>
+  <p class="muted" id="packinfo"></p>
+  <div class="card">
+    <div class="row">名字：<input type="text" id="name" autocomplete="off"></div>
+    <div class="row">號碼：<span id="slots"></span>
+      <div class="muted">用負責人指定給你的號碼，<b>不能和別人重複</b>；號碼決定你要評哪些題。</div>
+    </div>
+    <div class="row"><button class="primary" id="go">開始（或繼續上次進度）</button></div>
+    <div class="row muted">換電腦或清掉瀏覽器資料後要接續：
+      <input type="file" id="importfile" accept=".json"></div>
+    <div class="row warn hidden" id="nostore">這個瀏覽器無法保存進度（可能是無痕模式）。請改用一般視窗，或常常按「匯出」備份。</div>
+    <div class="row warn" id="startmsg"></div>
+  </div>
+</div>
+
+<!-- ───── 評分畫面 ───── -->
+<div id="rate" class="hidden">
+  <div id="bar">
+    <span id="who"></span>
+    <span id="progress" class="muted"></span>
+    <span class="grow"></span>
+    <label class="muted">圖的大小 <input type="range" id="zoom" min="25" max="100" step="5"> <span id="zoomv"></span></label>
+    <button id="helpbtn">評分說明</button>
+    <button id="export">匯出</button>
+    <button id="quit">回到開始</button>
+  </div>
+  <div class="wrap">
+    <div class="pagehead"><h2 id="dir"></h2><span id="pagemeta" class="muted"></span></div>
+    <div id="page"></div>
+    <div class="nav">
+      <button id="prev">← 上一頁</button>
+      <button class="primary" id="next">下一頁 →</button>
+      <button id="jump">跳到下一個沒評完的</button>
+      <span id="msg" class="warn"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ───── 完成畫面 ───── -->
+<div id="done" class="wrap hidden">
+  <h1>全部評完了，謝謝！</h1>
+  <p>請按下面的按鈕下載結果檔，交給負責人。之後要修改，按「回去檢查」即可。</p>
+  <p><button class="primary" id="export2">匯出結果檔</button> <button id="back">回去檢查</button></p>
+</div>
+
+<!-- ───── 評分說明 ───── -->
+<div id="help" class="hidden"><div class="box">
+  <h2>評分說明</h2>
+  <div class="rulebox"><b>評分一律以中間的「正確答案（GT）」為準</b>：每個結果只和 GT 比。
+  就算 GT 和原始樂譜不一樣、或你覺得 GT 本身有錯，結果和 GT 一樣就算對，和 GT 不一樣就算錯。</div>
+  <p>每一頁是一段樂譜。<b>中間藍色標題的「正確答案（GT）」</b>是正確的樂譜；下方每個「結果」是某個轉換工具（名稱已隱藏、順序隨機）轉出來的。
+  請拿<b>每個結果和 GT 比</b>，看音樂內容有沒有被轉錯。部分頁面最上方另有「原始樂譜」，只是參考（說明見下）。</p>
+  <table>
+    <tr><td><b>5</b></td><td>音樂內容完全相同，只有排版不同</td></tr>
+    <tr><td><b>4</b></td><td>只有次要記號不同（連結線、圓滑線、符槓、articulation）</td></tr>
+    <tr><td><b>3</b></td><td>少數音高或節奏錯（約 10% 以內的音符），結構完整</td></tr>
+    <tr><td><b>2</b></td><td>大量錯誤，或聲部／譜表錯置</td></tr>
+    <tr><td><b>1</b></td><td>大部分遺失或無法辨認</td></tr>
+  </table>
+  <p>給 1–4 分時，請勾出<b>錯誤類別</b>（可複選）；真的沒有適合的類別，就在備註寫一句原因。給 5 分時不用勾。</p>
+  <p><b>不算錯的情況</b>：</p>
+  <ul>
+    <li>換行、間距、字型、符桿方向等純排版差異（GT 與結果常由不同程式畫出，長相本來就不同）</li>
+    <li>小節編號有無或不同</li>
+    <li>標題、作曲者、樂器或聲部名稱不見（我們在畫圖前已全部拿掉）</li>
+    <li>GT 本身就沒有的內容：例如原始樂譜有力度記號、但 GT 沒有，那結果沒有也不算錯</li>
+  </ul>
+  <p><b>原始樂譜</b>：只有部分頁面有。它是 GT 的出處，用來判斷「GT 本身就缺的內容」。若發現中間的 GT 圖和原圖明顯不一致，請勾頁面上的「GT 圖和原圖不一致」並簡單說明，這不影響你對結果的評分（一律和 GT 比）。</p>
+  <p class="muted">圖太小可用上方「圖的大小」調整；點圖可在新分頁看原尺寸。進度會自動保存在這個瀏覽器，可以分好幾次評。</p>
+  <p><button class="primary" id="helpclose">我知道了</button></p>
+</div></div>
+
+<script src="pack.js"></script>
+<script>
+"use strict";
+const CATS = [["pitch", "音高"], ["rhythm", "節奏／時值"], ["accidental", "臨時記號"],
+              ["key_time", "調號／拍號"], ["clef", "譜號"], ["voice_staff", "聲部／譜表錯置"],
+              ["tie_slur", "連結線／圓滑線"], ["expression", "表情／演奏記號"],
+              ["missing", "內容遺失"], ["extra", "多出內容"]];
+const MAX_SECONDS = 600;   // 單次停留超過 10 分鐘多半是離開座位，計時封頂
+const $ = id => document.getElementById(id);
+
+// ── 儲存：localStorage 可能不能用（無痕模式等），全部包 try/catch ──
+function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+if (!store("exp2rating:probe", 1)) $("nostore").classList.remove("hidden");
+
+let S = null;        // 目前的評分紀錄
+let shownAt = 0;     // 這一頁開始顯示的時間
+
+function sessionKey(s) { return `exp2rating:${PACK.version}:${s.slot}:${s.rater}`; }
+function order() { return PACK.orders[S.slot]; }
+function save() { S.saved_at = new Date().toISOString(); store(sessionKey(S), S); }
+
+function pageAnswer(pid) {
+  if (!S.answers[pid]) S.answers[pid] = { items: {}, gt_mismatch: false, gt_note: "", seconds: 0 };
+  return S.answers[pid];
+}
+function itemAnswer(pid, iid) {
+  const a = pageAnswer(pid);
+  if (!a.items[iid]) a.items[iid] = { score: null, cats: [], note: "" };
+  return a.items[iid];
+}
+// 一個結果評完 = 有分數；給 1–4 分時要勾類別或寫備註
+function itemDone(it) { return it && it.score && (it.score === 5 || it.cats.length > 0 || it.note.trim()); }
+function pageDone(pid) {
+  const a = S.answers[pid];
+  return !!a && PACK.pages[pid].items.every(i => itemDone(a.items[i]));
+}
+function nDone() { return order().filter(pageDone).length; }
+
+// ── 開始畫面 ──
+// 號碼選項照題目包裡有的分配產生（分配改過時，網頁不用跟著改）
+if (window.PACK) $("slots").innerHTML = Object.keys(PACK.orders).map(k =>
+  `<label class="opt"><input type="radio" name="slot" value="${k}"> ${k}（${PACK.orders[k].length} 頁）</label>`).join("");
+$("packinfo").textContent = window.PACK
+  ? `題目包版本 ${PACK.version}` : "";
+if (!window.PACK) {
+  $("startmsg").textContent = "找不到題目（pack.js）：請打開題目包資料夾（rating_pack）裡的 index.html，"
+    + "它要和 pack.js、img/ 放在同一個資料夾。";
+  $("go").disabled = true;
+  $("importfile").disabled = true;
+}
+
+$("go").onclick = () => {
+  const rater = $("name").value.trim();
+  const slotEl = document.querySelector("input[name=slot]:checked");
+  if (!rater) return $("startmsg").textContent = "請填名字。";
+  if (!slotEl) return $("startmsg").textContent = "請選號碼。";
+  const s = { rater, slot: slotEl.value };
+  S = load(sessionKey(s)) || { ...s, pack_version: PACK.version, pos: 0, answers: {},
+                               started_at: new Date().toISOString() };
+  begin();
+};
+
+$("importfile").onchange = async e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  let d;
+  try { d = JSON.parse(await f.text()); } catch (err) { return $("startmsg").textContent = "這不是匯出的結果檔。"; }
+  if (d.pack_version !== PACK.version)
+    return $("startmsg").textContent = `結果檔屬於題目包 ${d.pack_version}，和目前的 ${PACK.version} 不同，無法接續。`;
+  S = { rater: d.rater, slot: d.slot, pack_version: d.pack_version, pos: d.pos || 0,
+        answers: d.answers, started_at: d.started_at };
+  begin();
+};
+
+function syncBarHeight() {
+  document.documentElement.style.setProperty("--barh", $("bar").offsetHeight + "px");
+}
+window.addEventListener("resize", syncBarHeight);
+
+function begin() {
+  save();
+  $("start").classList.add("hidden");
+  $("rate").classList.remove("hidden");
+  $("who").textContent = `${S.rater}・${S.slot} 號`;
+  if (!load("exp2rating:seen-help")) { $("help").classList.remove("hidden"); store("exp2rating:seen-help", 1); }
+  syncBarHeight();
+  show(Math.min(S.pos, order().length - 1));
+}
+
+// ── 縮放：所有圖用同一個比例，大小本身才不會變成工具的線索 ──
+let zoom = load("exp2rating:zoom") || 50;
+$("zoom").value = zoom;
+$("zoomv").textContent = zoom + "%";
+$("zoom").oninput = () => {
+  zoom = +$("zoom").value;
+  $("zoomv").textContent = zoom + "%";
+  store("exp2rating:zoom", zoom);
+  document.querySelectorAll(".scroll img").forEach(sizeImg);
+};
+function sizeImg(img) { if (img.naturalWidth) img.style.width = img.naturalWidth * zoom / 100 + "px"; }
+function imgPanel(cls, title, file) {
+  const p = document.createElement("div");
+  p.className = "panel " + cls;
+  p.innerHTML = `<div class="head"><b></b></div><div class="scroll"><a target="_blank"><img alt=""></a></div>`;
+  p.querySelector("b").textContent = title;
+  p.querySelector("a").href = "img/" + file;
+  const img = p.querySelector("img");
+  img.onload = () => sizeImg(img);
+  img.src = "img/" + file;
+  return p;
+}
+
+// ── 顯示一頁 ──
+function flushTime() {
+  if (!shownAt) return;
+  const pid = order()[S.pos];
+  pageAnswer(pid).seconds += Math.min((Date.now() - shownAt) / 1000, MAX_SECONDS);
+  shownAt = 0;
+  save();
+}
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) flushTime(); else if (!$("rate").classList.contains("hidden")) shownAt = Date.now();
+});
+
+function show(pos) {
+  flushTime();
+  S.pos = pos;
+  save();
+  const pid = order()[pos], pg = PACK.pages[pid], a = pageAnswer(pid);
+  $("dir").textContent = `${pg.dir}（${pg.texture}）`;
+  $("pagemeta").textContent = `第 ${pos + 1} 頁`;
+  $("msg").textContent = "";
+  const box = $("page");
+  box.innerHTML = "";
+
+  if (pg.orig) {
+    const p = imgPanel("orig", "原始樂譜（參考）", pg.orig);
+    const h = p.querySelector(".head");
+    h.insertAdjacentHTML("beforeend",
+      `<label><input type="checkbox"> GT 圖和原圖不一致</label><input type="text" class="note" style="flex:1;min-width:200px" placeholder="哪裡不一致？">`);
+    const cb = h.querySelector("input[type=checkbox]"), nt = h.querySelector("input[type=text]");
+    cb.checked = a.gt_mismatch; nt.value = a.gt_note;
+    cb.onchange = () => { a.gt_mismatch = cb.checked; save(); };
+    nt.oninput = () => { a.gt_note = nt.value; save(); };
+    box.appendChild(p);
+  }
+  const gt = imgPanel("gt", "正確答案（GT）", pg.gt);
+  gt.querySelector(".head").insertAdjacentHTML("beforeend", `<b class="gtrule">評分一律以這張為準</b>`);
+  box.appendChild(gt);
+
+  pg.items.forEach((iid, k) => {
+    const it = itemAnswer(pid, iid);
+    const p = imgPanel("item", `結果 ${k + 1}`, iid + ".png");
+    p.dataset.iid = iid;
+    const c = document.createElement("div");
+    c.className = "controls";
+    // 標題會被固定的 GT 蓋住，評分列前面再標一次是第幾個結果
+    c.innerHTML = `<div class="scores"><b class="itemno">結果 ${k + 1}：</b>${[5, 4, 3, 2, 1].map(v =>
+        `<label><input type="radio" name="s_${iid}" value="${v}">${v} 分</label>`).join("")}</div>
+      <div class="cats">${CATS.map(([key, label]) =>
+        `<label><input type="checkbox" value="${key}"> ${label}</label>`).join("")}</div>
+      <input type="text" class="note" placeholder="備註（選填；給 1–4 分但沒有適合的類別時必填）">`;
+    const radios = c.querySelectorAll(".scores input"), boxes = c.querySelectorAll(".cats input");
+    const note = c.querySelector(".note");
+    const refresh = () => {
+      radios.forEach(r => r.parentNode.classList.toggle("on", r.checked));
+      const five = it.score === 5;
+      c.querySelector(".cats").classList.toggle("off", five);
+      boxes.forEach(b => b.disabled = five);
+      if (itemDone(it)) p.classList.remove("bad");
+    };
+    radios.forEach(r => {
+      r.checked = it.score === +r.value;
+      r.onchange = () => { it.score = +r.value; if (it.score === 5) it.cats = [];
+                           boxes.forEach(b => b.checked = it.cats.includes(b.value)); refresh(); save(); };
+    });
+    boxes.forEach(b => {
+      b.checked = it.cats.includes(b.value);
+      b.onchange = () => { it.cats = [...boxes].filter(x => x.checked).map(x => x.value); refresh(); save(); };
+    });
+    note.value = it.note;
+    note.oninput = () => { it.note = note.value; refresh(); save(); };
+    refresh();
+    p.appendChild(c);
+    box.appendChild(p);
+  });
+
+  $("prev").disabled = pos === 0;
+  updateProgress();
+  window.scrollTo(0, 0);
+  shownAt = document.hidden ? 0 : Date.now();
+}
+
+function updateProgress() {
+  $("progress").textContent = `第 ${S.pos + 1} / ${order().length} 頁・已評完 ${nDone()} 頁`;
+}
+document.addEventListener("change", () => S && updateProgress());
+
+// 檢查目前這頁；沒評完的結果加紅框
+function checkPage() {
+  const pid = order()[S.pos];
+  let ok = true;
+  document.querySelectorAll("#page .panel.item").forEach(p => {
+    const done = itemDone(S.answers[pid].items[p.dataset.iid]);
+    p.classList.toggle("bad", !done);
+    ok = ok && done;
+  });
+  if (!ok) $("msg").textContent = "紅框的結果還沒評完：要給分數；給 1–4 分時要勾錯誤類別或寫備註。";
+  return ok;
+}
+
+$("prev").onclick = () => show(S.pos - 1);
+$("next").onclick = () => {
+  if (!checkPage()) return;
+  if (S.pos + 1 < order().length) return show(S.pos + 1);
+  const left = order().findIndex(pid => !pageDone(pid));
+  if (left >= 0) { $("msg").textContent = `這是最後一頁，但還有沒評完的頁（例如第 ${left + 1} 頁）。`; return; }
+  flushTime();
+  $("rate").classList.add("hidden");
+  $("done").classList.remove("hidden");
+};
+$("jump").onclick = () => {
+  const n = order().length;
+  for (let k = 1; k <= n; k++) {
+    const p = (S.pos + k) % n;
+    if (!pageDone(order()[p])) return show(p);
+  }
+  $("msg").textContent = "全部都評完了。";
+};
+$("back").onclick = () => { $("done").classList.add("hidden"); $("rate").classList.remove("hidden"); show(S.pos); };
+$("quit").onclick = () => { flushTime(); location.reload(); };
+$("helpbtn").onclick = () => $("help").classList.remove("hidden");
+$("helpclose").onclick = () => $("help").classList.add("hidden");
+
+function exportJSON() {
+  flushTime();
+  if (!$("rate").classList.contains("hidden")) shownAt = Date.now();
+  const out = { pack_version: PACK.version, rater: S.rater, slot: S.slot,
+                started_at: S.started_at, exported_at: new Date().toISOString(),
+                pages_total: order().length, pages_done: nDone(), pos: S.pos, answers: S.answers };
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
+  a.download = `rating_${S.rater}_slot${S.slot}_${out.pages_done}of${out.pages_total}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+$("export").onclick = exportJSON;
+$("export2").onclick = exportJSON;
+</script>
+</body>
+</html>
