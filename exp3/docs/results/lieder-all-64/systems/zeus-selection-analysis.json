@@ -1,0 +1,132 @@
+{
+  "source_results_sha256": "063128c94b30e1e5c6013f9b60fbebb223c8b1172a466beaae9cdbec4bf8bf77",
+  "excluded": [
+    "IMSLP183800-Barnby_The_Beggar_Maid",
+    "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+    "IMSLP412044-Abbott_Just_for_Today",
+    "IMSLP81909-Brahms_Op49_4"
+  ],
+  "compositions": 11,
+  "resamples": 10000,
+  "seed": 0,
+  "definition": "Zeus success means metric_status=ok; LEGATO means omit its own unscorable rows.",
+  "caveat": "LEGATO performance is a model-specific difficulty proxy. Groups are not randomized. Bootstrap intervals do not remove selection or composition confounding.",
+  "conditions": [
+    {
+      "condition": "typeset",
+      "groups": {
+        "zeus_scored": {
+          "n": 139,
+          "legato_scored": 139,
+          "zeus_stages": {
+            "ok/ok": 139
+          },
+          "legato_means": {
+            "omr_ned": 0.28646896893169077,
+            "note_f1": 0.41133149136959374,
+            "measure_f1": 0.5360659309989765
+          }
+        },
+        "zeus_unscorable": {
+          "n": 55,
+          "legato_scored": 55,
+          "zeus_stages": {
+            "failed/not_run": 55
+          },
+          "legato_means": {
+            "omr_ned": 0.34151402757644705,
+            "note_f1": 0.28358197075651687,
+            "measure_f1": 0.42832611593835035
+          }
+        }
+      },
+      "contrasts": {
+        "omr_ned": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": 0.055045058644756284,
+          "low": -0.015941543184770448,
+          "high": 0.11523905850915263,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": 0.018633575718426533
+        },
+        "note_f1": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": -0.12774952061307687,
+          "low": -0.23864899379902393,
+          "high": -0.009948298888955822,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": -0.06137797267856042
+        },
+        "measure_f1": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": -0.10773981506062608,
+          "low": -0.23986462129405522,
+          "high": 0.026674287988375633,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": -0.05444043269048766
+        }
+      }
+    },
+    {
+      "condition": "source-pdf",
+      "groups": {
+        "zeus_scored": {
+          "n": 121,
+          "legato_scored": 120,
+          "zeus_stages": {
+            "ok/ok": 121
+          },
+          "legato_means": {
+            "omr_ned": 0.40826544450807783,
+            "note_f1": 0.22930902368915457,
+            "measure_f1": 0.31597668526778644
+          }
+        },
+        "zeus_unscorable": {
+          "n": 59,
+          "legato_scored": 57,
+          "zeus_stages": {
+            "failed/not_run": 59
+          },
+          "legato_means": {
+            "omr_ned": 0.5007521278052871,
+            "note_f1": 0.16871806033881936,
+            "measure_f1": 0.19314864567198253
+          }
+        }
+      },
+      "contrasts": {
+        "omr_ned": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": 0.09248668329720927,
+          "low": 0.027055234282955858,
+          "high": 0.15376250475438819,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": 0.037094267784704545
+        },
+        "note_f1": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": -0.0605909633503352,
+          "low": -0.14251512053715332,
+          "high": 0.01303046925389282,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": -0.020349288009969154
+        },
+        "measure_f1": {
+          "definition": "LEGATO mean on Zeus-unscorable minus Zeus-scored systems",
+          "estimate": -0.1228280395958039,
+          "low": -0.2159069350874068,
+          "high": -0.03554183333091099,
+          "valid_resamples": 10000,
+          "compositions_with_both_legato_scored_groups": 11,
+          "equal_weight_within_composition_difference": -0.06412501267831704
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "run": "lieder-all-systems",
+  "resamples": 10000,
+  "seed": 0,
+  "unit": "composition",
+  "compositions": 15,
+  "cells": [
+    {
+      "model": "legato-abc",
+      "condition": "source-pdf",
+      "conversion_success_rate": {
+        "estimate": 0.9953271028037384,
+        "low": 0.9850732293588238,
+        "high": 1.0,
+        "n": 214,
+        "compositions": 14
+      },
+      "scored_rate": {
+        "estimate": 0.985981308411215,
+        "low": 0.9671347012113835,
+        "high": 1.0,
+        "n": 214,
+        "compositions": 14
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.42259633619072023,
+        "low": 0.33296891117747934,
+        "high": 0.4961655722078526,
+        "n": 211,
+        "compositions": 14
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.43069078007589706,
+        "low": 0.33447795078005055,
+        "high": 0.51004812778965,
+        "n": 214,
+        "compositions": 14
+      },
+      "note_f1_success_only": {
+        "estimate": 0.23972145127327923,
+        "low": 0.14851018443058053,
+        "high": 0.3558091031255712,
+        "n": 211,
+        "compositions": 14
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.30074878903569957,
+        "low": 0.1961264029458928,
+        "high": 0.4288725005302087,
+        "n": 211,
+        "compositions": 14
+      }
+    },
+    {
+      "model": "legato-abc",
+      "condition": "typeset",
+      "conversion_success_rate": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 242,
+        "compositions": 15
+      },
+      "scored_rate": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 242,
+        "compositions": 15
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.2967308204268836,
+        "low": 0.23600954476300637,
+        "high": 0.34789462057055826,
+        "n": 242,
+        "compositions": 15
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.2967308204268836,
+        "low": 0.23600954476300637,
+        "high": 0.34789462057055826,
+        "n": 242,
+        "compositions": 15
+      },
+      "note_f1_success_only": {
+        "estimate": 0.39557535841831504,
+        "low": 0.2936291308994984,
+        "high": 0.5141272609776856,
+        "n": 242,
+        "compositions": 15
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.5224003781428385,
+        "low": 0.41145265928350433,
+        "high": 0.6433027489607072,
+        "n": 242,
+        "compositions": 15
+      }
+    },
+    {
+      "model": "smtpp-kern-upscale",
+      "condition": "source-pdf",
+      "conversion_success_rate": {
+        "estimate": 0.3644859813084112,
+        "low": 0.2811234125691957,
+        "high": 0.45454545454545453,
+        "n": 214,
+        "compositions": 14
+      },
+      "scored_rate": {
+        "estimate": 0.3644859813084112,
+        "low": 0.2811234125691957,
+        "high": 0.45454545454545453,
+        "n": 214,
+        "compositions": 14
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.3499028406759667,
+        "low": 0.2751666331655728,
+        "high": 0.42413475168453957,
+        "n": 78,
+        "compositions": 13
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.7630486989379693,
+        "low": 0.6981080558390006,
+        "high": 0.8172413729157699,
+        "n": 214,
+        "compositions": 14
+      },
+      "note_f1_success_only": {
+        "estimate": 0.3152329273470775,
+        "low": 0.1875116567371427,
+        "high": 0.4529402224902528,
+        "n": 78,
+        "compositions": 13
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.6186097696399192,
+        "low": 0.5096190261931447,
+        "high": 0.7024857643615501,
+        "n": 78,
+        "compositions": 13
+      }
+    },
+    {
+      "model": "smtpp-kern-upscale",
+      "condition": "typeset",
+      "conversion_success_rate": {
+        "estimate": 0.4090909090909091,
+        "low": 0.3164918414918415,
+        "high": 0.4973854549243312,
+        "n": 242,
+        "compositions": 15
+      },
+      "scored_rate": {
+        "estimate": 0.4090909090909091,
+        "low": 0.3164918414918415,
+        "high": 0.4973854549243312,
+        "n": 242,
+        "compositions": 15
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.3398321817152648,
+        "low": 0.2875243205902073,
+        "high": 0.39702671324827904,
+        "n": 99,
+        "compositions": 14
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.7299313470653356,
+        "low": 0.6590439292190367,
+        "high": 0.7970061683566759,
+        "n": 242,
+        "compositions": 15
+      },
+      "note_f1_success_only": {
+        "estimate": 0.28465517499896664,
+        "low": 0.18800828806063724,
+        "high": 0.3827123960083879,
+        "n": 99,
+        "compositions": 14
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.6195429255002685,
+        "low": 0.47091538248525233,
+        "high": 0.7212379047244966,
+        "n": 99,
+        "compositions": 14
+      }
+    },
+    {
+      "model": "zeus-lmx",
+      "condition": "source-pdf",
+      "conversion_success_rate": {
+        "estimate": 0.6588785046728972,
+        "low": 0.5577843132714262,
+        "high": 0.75,
+        "n": 214,
+        "compositions": 14
+      },
+      "scored_rate": {
+        "estimate": 0.6588785046728972,
+        "low": 0.5577843132714262,
+        "high": 0.75,
+        "n": 214,
+        "compositions": 14
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.20158096118898614,
+        "low": 0.14292951106417723,
+        "high": 0.25100385586410784,
+        "n": 141,
+        "compositions": 14
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.4739388576058273,
+        "low": 0.3782994563595827,
+        "high": 0.5692857020645841,
+        "n": 214,
+        "compositions": 14
+      },
+      "note_f1_success_only": {
+        "estimate": 0.4217232461600864,
+        "low": 0.30331673215144356,
+        "high": 0.5674934246316995,
+        "n": 141,
+        "compositions": 14
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.467489208302807,
+        "low": 0.3391935150532742,
+        "high": 0.6312500995600272,
+        "n": 141,
+        "compositions": 14
+      }
+    },
+    {
+      "model": "zeus-lmx",
+      "condition": "typeset",
+      "conversion_success_rate": {
+        "estimate": 0.7520661157024794,
+        "low": 0.6276992615227909,
+        "high": 0.8494685810180869,
+        "n": 242,
+        "compositions": 15
+      },
+      "scored_rate": {
+        "estimate": 0.7520661157024794,
+        "low": 0.6276992615227909,
+        "high": 0.8494685810180869,
+        "n": 242,
+        "compositions": 15
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.18421606235825388,
+        "low": 0.12674691789913545,
+        "high": 0.25469051647560464,
+        "n": 182,
+        "compositions": 15
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.3864765427652984,
+        "low": 0.2764261705922932,
+        "high": 0.5063557076265757,
+        "n": 242,
+        "compositions": 15
+      },
+      "note_f1_success_only": {
+        "estimate": 0.5182304720575607,
+        "low": 0.32961690168760077,
+        "high": 0.6828827595964104,
+        "n": 182,
+        "compositions": 15
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.5644824445599674,
+        "low": 0.36575090603055666,
+        "high": 0.736285417229019,
+        "n": 182,
+        "compositions": 15
+      }
+    }
+  ],
+  "paired_conditions": [
+    {
+      "model": "legato-abc",
+      "pairs": 214,
+      "both_scored": 211,
+      "typeset_minus_source_note_f1": {
+        "estimate": 0.14561596573054522,
+        "low": 0.08962257787747033,
+        "high": 0.20017174650750186,
+        "n": 211,
+        "compositions": 14
+      },
+      "typeset_minus_source_measure_f1": {
+        "estimate": 0.2118829244628523,
+        "low": 0.1521715226510208,
+        "high": 0.27229818375784054,
+        "n": 211,
+        "compositions": 14
+      },
+      "typeset_minus_source_omr_ned": {
+        "estimate": -0.11835753823105785,
+        "low": -0.15886113894468745,
+        "high": -0.0709878937539165,
+        "n": 211,
+        "compositions": 14
+      }
+    },
+    {
+      "model": "smtpp-kern-upscale",
+      "pairs": 214,
+      "both_scored": 58,
+      "typeset_minus_source_note_f1": {
+        "estimate": -0.025394641442817844,
+        "low": -0.11366500780148943,
+        "high": 0.07257289380162293,
+        "n": 58,
+        "compositions": 13
+      },
+      "typeset_minus_source_measure_f1": {
+        "estimate": 0.008784560318752873,
+        "low": -0.07524661285070267,
+        "high": 0.07958934336550703,
+        "n": 58,
+        "compositions": 13
+      },
+      "typeset_minus_source_omr_ned": {
+        "estimate": -0.0006302653615780219,
+        "low": -0.050034894331443806,
+        "high": 0.05630290394720614,
+        "n": 58,
+        "compositions": 13
+      }
+    },
+    {
+      "model": "zeus-lmx",
+      "pairs": 214,
+      "both_scored": 118,
+      "typeset_minus_source_note_f1": {
+        "estimate": 0.06475114832876755,
+        "low": -0.20382176532423874,
+        "high": 0.3285274872305497,
+        "n": 118,
+        "compositions": 14
+      },
+      "typeset_minus_source_measure_f1": {
+        "estimate": 0.057934771587177046,
+        "low": -0.22934810636882827,
+        "high": 0.33641433245674524,
+        "n": 118,
+        "compositions": 14
+      },
+      "typeset_minus_source_omr_ned": {
+        "estimate": -0.0068902948712235585,
+        "low": -0.08059835252338443,
+        "high": 0.0675254966863876,
+        "n": 118,
+        "compositions": 14
+      }
+    }
+  ],
+  "model_contrasts": [
+    {
+      "condition": "source-pdf",
+      "a": "legato-abc",
+      "b": "smtpp-kern-upscale",
+      "samples": 214,
+      "both_scored": 78,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": -0.3323579188620721,
+        "low": -0.41142759975898413,
+        "high": -0.27006494239227513,
+        "n": 214,
+        "compositions": 14
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": 0.002894204342509312,
+        "low": -0.11164236568130116,
+        "high": 0.09326966355295849,
+        "n": 78,
+        "compositions": 13
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": -0.23474728278592435,
+        "low": -0.3265990462115625,
+        "high": -0.12409897837706517,
+        "n": 78,
+        "compositions": 13
+      }
+    },
+    {
+      "condition": "source-pdf",
+      "a": "legato-abc",
+      "b": "zeus-lmx",
+      "samples": 214,
+      "both_scored": 140,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": -0.043248077529930255,
+        "low": -0.104008426874756,
+        "high": 0.015398497435183482,
+        "n": 214,
+        "compositions": 14
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": 0.19456026086630063,
+        "low": 0.15300014349759716,
+        "high": 0.2308124739849332,
+        "n": 140,
+        "compositions": 14
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": -0.12938850758206816,
+        "low": -0.24205957692358693,
+        "high": -0.0333096593087976,
+        "n": 140,
+        "compositions": 14
+      }
+    },
+    {
+      "condition": "source-pdf",
+      "a": "smtpp-kern-upscale",
+      "b": "zeus-lmx",
+      "samples": 214,
+      "both_scored": 62,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": 0.28910984133214185,
+        "low": 0.20851620551716477,
+        "high": 0.36847155319362995,
+        "n": 214,
+        "compositions": 14
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": 0.17249761937226762,
+        "low": 0.08186217793120447,
+        "high": 0.2738267838051513,
+        "n": 62,
+        "compositions": 13
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": 0.09786387421695854,
+        "low": -0.09189268672430938,
+        "high": 0.26950166434539324,
+        "n": 62,
+        "compositions": 13
+      }
+    },
+    {
+      "condition": "typeset",
+      "a": "legato-abc",
+      "b": "smtpp-kern-upscale",
+      "samples": 242,
+      "both_scored": 99,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": -0.433200526638452,
+        "low": -0.5079832445656068,
+        "high": -0.36296587658357077,
+        "n": 242,
+        "compositions": 15
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": -0.0881459430821983,
+        "low": -0.16175847028505155,
+        "high": -0.030918373832513883,
+        "n": 99,
+        "compositions": 14
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": -0.030342289419048343,
+        "low": -0.14140005571023023,
+        "high": 0.11377304909038846,
+        "n": 99,
+        "compositions": 14
+      }
+    },
+    {
+      "condition": "typeset",
+      "a": "legato-abc",
+      "b": "zeus-lmx",
+      "samples": 242,
+      "both_scored": 182,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": -0.08974572233841475,
+        "low": -0.19633691528143557,
+        "high": 0.017678412654640843,
+        "n": 242,
+        "compositions": 15
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": 0.09354893716654746,
+        "low": 0.011397187925073307,
+        "high": 0.164647719465157,
+        "n": 182,
+        "compositions": 15
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": -0.0067861184585049665,
+        "low": -0.2360258561652759,
+        "high": 0.25287371179474594,
+        "n": 182,
+        "compositions": 15
+      }
+    },
+    {
+      "condition": "typeset",
+      "a": "smtpp-kern-upscale",
+      "b": "zeus-lmx",
+      "samples": 242,
+      "both_scored": 78,
+      "a_minus_b_omr_ned_failure_as_1": {
+        "estimate": 0.3434548043000372,
+        "low": 0.2371451717709706,
+        "high": 0.44485110154762203,
+        "n": 242,
+        "compositions": 15
+      },
+      "a_minus_b_omr_ned_both_scored": {
+        "estimate": 0.16767457834352803,
+        "low": 0.09649459880226638,
+        "high": 0.2251341019501858,
+        "n": 78,
+        "compositions": 13
+      },
+      "a_minus_b_measure_f1_both_scored": {
+        "estimate": 0.02582961510754454,
+        "low": -0.17686636624518365,
+        "high": 0.2472840575056411,
+        "n": 78,
+        "compositions": 13
+      }
+    }
+  ]
+}

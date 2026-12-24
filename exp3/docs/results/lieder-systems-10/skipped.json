@@ -1,0 +1,16 @@
+[
+  {
+    "id": "lieder-f7e1d954aef13017-source-pdf",
+    "staves": 5,
+    "detected": 0,
+    "expected": 3,
+    "skew": 0.9
+  },
+  {
+    "id": "lieder-d5c75984f482ef4a-source-pdf",
+    "staves": 4,
+    "detected": 2,
+    "expected": 3,
+    "skew": 0.0
+  }
+]

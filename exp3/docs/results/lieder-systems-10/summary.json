@@ -1,0 +1,80 @@
+[
+  {
+    "model": "smtpp-kern",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "system",
+    "n": 30,
+    "eligible_n": 30,
+    "evaluated_n": 7,
+    "conversion_success_rate": 0.23333333333333334,
+    "mean_omr_ned_success_only": 0.6996638608381257,
+    "mean_note_f1_success_only": 0.0071428571428571435,
+    "mean_omr_ned_failure_as_1": 0.929921567528896
+  },
+  {
+    "model": "smtpp-kern",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "system",
+    "n": 36,
+    "eligible_n": 36,
+    "evaluated_n": 3,
+    "conversion_success_rate": 0.08333333333333333,
+    "mean_omr_ned_success_only": 0.7402919173192588,
+    "mean_note_f1_success_only": 0.018018018018018018,
+    "mean_omr_ned_failure_as_1": 0.9783576597766049
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "system",
+    "n": 30,
+    "eligible_n": 30,
+    "evaluated_n": 30,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.36080654434540255,
+    "mean_note_f1_success_only": 0.2973735131962317,
+    "mean_omr_ned_failure_as_1": 0.36080654434540255
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "system",
+    "n": 36,
+    "eligible_n": 36,
+    "evaluated_n": 36,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.2674342778114208,
+    "mean_note_f1_success_only": 0.47960737454479613,
+    "mean_omr_ned_failure_as_1": 0.2674342778114208
+  },
+  {
+    "model": "zeus-lmx",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "system",
+    "n": 30,
+    "eligible_n": 30,
+    "evaluated_n": 19,
+    "conversion_success_rate": 0.6333333333333333,
+    "mean_omr_ned_success_only": 0.1721108476133813,
+    "mean_note_f1_success_only": 0.5152662112542938,
+    "mean_omr_ned_failure_as_1": 0.47567020348847483
+  },
+  {
+    "model": "zeus-lmx",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "system",
+    "n": 36,
+    "eligible_n": 36,
+    "evaluated_n": 27,
+    "conversion_success_rate": 0.75,
+    "mean_omr_ned_success_only": 0.17048821289505625,
+    "mean_note_f1_success_only": 0.576814169845334,
+    "mean_omr_ned_failure_as_1": 0.3778661596712922
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "split": "test",
+  "protocol": "native pipeline pilot; greedy; startup included in pipeline_seconds",
+  "models": [
+    {
+      "id": "legato-abc",
+      "format": "abc",
+      "scopes": [
+        "page",
+        "system"
+      ],
+      "timeout": 900,
+      "command": [
+        "/home/allegro/legato/.venv/bin/python",
+        "adapters/infer.py",
+        "legato",
+        "--repo",
+        "/home/allegro/legato",
+        "--checkpoint",
+        "guangyangmusic/legato",
+        "--revision",
+        "0a3e974e4a61a138f2d35f54405271f8d4ae3c86",
+        "--device",
+        "cuda",
+        "--beams",
+        "1",
+        "--fp16",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        "/home/allegro/legato/.venv/bin/python",
+        "adapters/convert_abc.py",
+        "--repo",
+        "/home/allegro/legato",
+        "{input}",
+        "{output}"
+      ]
+    }
+  ]
+}

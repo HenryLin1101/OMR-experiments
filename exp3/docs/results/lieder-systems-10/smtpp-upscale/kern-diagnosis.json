@@ -1,0 +1,1313 @@
+[
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 4, found 3: 8r\t2r\t2d- 2e- 2g 2dd-"
+      }
+    },
+    "lines": 48,
+    "notes": 2,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 8: expected 4, found 3: 8r\t2r\t2d- 2e- 2g 2dd-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 62,
+    "notes": 50,
+    "rests": 20,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=51) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 103,
+    "notes": 104,
+    "rests": 20,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=94) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-source-pdf-s4",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 30,
+        "text": "expected 2, found 3: 4.GG- 4.G-\t8r\t4r"
+      }
+    },
+    "lines": 97,
+    "notes": 37,
+    "rests": 4,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 30: expected 2, found 3: 4.GG- 4.G-\t8r\t4r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-source-pdf-s5",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 84,
+    "notes": 100,
+    "rests": 19,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=73) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 12,
+        "text": "expected 3, found 4: 4r\t4AA-[ 4E-[ 4A-[\t4a-[ 4cc[\t12cL"
+      }
+    },
+    "lines": 48,
+    "notes": 8,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 12: expected 3, found 4: 4r\t4AA-[ 4E-[ 4A-[\t4a-[ 4cc[\t12cL"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 40,
+        "text": "expected 3, found 4: .\t.\t4r\t8f"
+      }
+    },
+    "lines": 118,
+    "notes": 30,
+    "rests": 15,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 40: expected 3, found 4: .\t.\t4r\t8f"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 15,
+        "text": "expected 3, found 2: 8E-\t8r"
+      }
+    },
+    "lines": 112,
+    "notes": 13,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 15: expected 3, found 2: 8E-\t8r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-typeset-s4",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 43,
+        "text": "expected 2, found 3: 8e-L\t8ee-L\t2r"
+      }
+    },
+    "lines": 95,
+    "notes": 54,
+    "rests": 7,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 43: expected 2, found 3: 8e-L\t8ee-L\t2r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-06031ec033bf1893-typeset-s5",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 36,
+        "text": "expected 2, found 3: .\t8g-L 8ee-L\t8g-L"
+      }
+    },
+    "lines": 50,
+    "notes": 40,
+    "rests": 9,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 36: expected 2, found 3: .\t8g-L 8ee-L\t8g-L"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 3,
+        "text": "expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+      }
+    },
+    "lines": 38,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 3: expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 15,
+        "text": "expected 3, found 4: 4r\t2r\t2.A-] 2.f]\t2r"
+      }
+    },
+    "lines": 32,
+    "notes": 7,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 15: expected 3, found 4: 4r\t2r\t2.A-] 2.f]\t2r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 34,
+    "notes": 46,
+    "rests": 15,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=25) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-source-pdf-s4",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 3, found 4: 4BBB- 4BB-\t2.G_ 2.g\t\t2.G"
+      }
+    },
+    "lines": 38,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 7: expected 3, found 4: 4BBB- 4BB-\t2.G_ 2.g\t\t2.G"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 13,
+        "text": "expected 2, found 3: 4r\t2G] 2g]\t4r"
+      }
+    },
+    "lines": 30,
+    "notes": 7,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 13: expected 2, found 3: 4r\t2G] 2g]\t4r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 22,
+        "text": "expected 3, found 4: 4r\t2EEE- 2EE-\t2.e- 2.ee-\t4r"
+      }
+    },
+    "lines": 34,
+    "notes": 27,
+    "rests": 6,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 22: expected 3, found 4: 4r\t2EEE- 2EE-\t2.e- 2.ee-\t4r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-typeset-s3",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 34,
+    "notes": 46,
+    "rests": 17,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-3403a99365973352-typeset-s4",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 36,
+    "notes": 58,
+    "rests": 20,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=29) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 53,
+    "notes": 44,
+    "rests": 24,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 77,
+    "notes": 66,
+    "rests": 36,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 77,
+    "notes": 66,
+    "rests": 36,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf-s4",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 14,
+        "text": "expected 2, found 3: 8r\t8b#\t16g#L"
+      }
+    },
+    "lines": 51,
+    "notes": 9,
+    "rests": 5,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 14: expected 2, found 3: 8r\t8b#\t16g#L"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-typeset-s1",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 41,
+    "notes": 33,
+    "rests": 18,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-typeset-s2",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 41,
+    "notes": 33,
+    "rests": 18,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-typeset-s3",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 41,
+    "notes": 33,
+    "rests": 18,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-4c1d54729cbc5ec6-typeset-s4",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 14,
+        "text": "expected 2, found 3: 8r\t8b#L\t16g#L"
+      }
+    },
+    "lines": 51,
+    "notes": 9,
+    "rests": 5,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 14: expected 2, found 3: 8r\t8b#L\t16g#L"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 6,
+        "text": "expected 3, found 4: 16DD-L\t1.GGG\t1r\t1bb-"
+      }
+    },
+    "lines": 30,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 6: expected 3, found 4: 16DD-L\t1.GGG\t1r\t1bb-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 3, found 4: 16DD-L\t1r\t1r\t4r"
+      }
+    },
+    "lines": 72,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 7: expected 3, found 4: 16DD-L\t1r\t1r\t4r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 9,
+        "text": "expected 2, found 3: .\t.\t16B-"
+      }
+    },
+    "lines": 51,
+    "notes": 4,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 9: expected 2, found 3: .\t.\t16B-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 9,
+        "text": "48"
+      },
+      "field_count_mismatch": {
+        "line": 11,
+        "text": "expected 3, found 1: 48B-"
+      }
+    },
+    "lines": 32,
+    "notes": 4,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 11: expected 3, found 1: 48B-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 9,
+        "text": "expected 2, found 3: .\t.\t16B-"
+      }
+    },
+    "lines": 40,
+    "notes": 4,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 9: expected 2, found 3: .\t.\t16B-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-55bb0099822ae1fe-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 9,
+        "text": "expected 2, found 3: .\t.\t16B-"
+      }
+    },
+    "lines": 70,
+    "notes": 4,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 9: expected 2, found 3: .\t.\t16B-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 12,
+        "text": "expected 3, found 4: *\t*\t*v\t*v"
+      }
+    },
+    "lines": 40,
+    "notes": 5,
+    "rests": 7,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 12: expected 3, found 4: *\t*\t*v\t*v"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 16,
+        "text": "expected 3, found 4: *\t*\t*v\t*v"
+      }
+    },
+    "lines": 40,
+    "notes": 23,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 16: expected 3, found 4: *\t*\t*v\t*v"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 28,
+        "text": "expected 2, found 3: 16.C[[ 16.F[[ 16.c#[\t8.DDn[ 8.GGn[\t."
+      }
+    },
+    "lines": 43,
+    "notes": 24,
+    "rests": 9,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 28: expected 2, found 3: 16.C[[ 16.F[[ 16.c#[\t8.DDn[ 8.GGn[\t."
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-source-pdf-s4",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 36,
+    "notes": 28,
+    "rests": 11,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=30) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 4, found 3: 8r\t8r\t8r"
+      }
+    },
+    "lines": 40,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 8: expected 4, found 3: 8r\t8r\t8r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 15,
+        "text": "expected 2, found 3: .\t.\t8eJ 8cc#J"
+      }
+    },
+    "lines": 345,
+    "notes": 21,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 15: expected 2, found 3: .\t.\t8eJ 8cc#J"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 26,
+        "text": "expected 3, found 4: 16r\t8.DD[ 8.Fn[ 8.c[\t8.DD[ 8.GG[\t2cc-"
+      }
+    },
+    "lines": 42,
+    "notes": 22,
+    "rests": 6,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 26: expected 3, found 4: 16r\t8.DD[ 8.Fn[ 8.c[\t8.DD[ 8.GG[\t2cc-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-5d93202941206aa7-typeset-s4",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 34,
+    "notes": 28,
+    "rests": 11,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=28) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 4, found 3: 2c\t4F\t4ff 4f"
+      }
+    },
+    "lines": 34,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 7: expected 4, found 3: 2c\t4F\t4ff 4f"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 27,
+    "notes": 48,
+    "rests": 0,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=21) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 3,
+        "text": "expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+      }
+    },
+    "lines": 32,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 3: expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 3, found 4: .\t4G\t8eeL\t4e 4b-"
+      }
+    },
+    "lines": 31,
+    "notes": 5,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 8: expected 3, found 4: .\t4G\t8eeL\t4e 4b-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-typeset-s2",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 24,
+    "notes": 41,
+    "rests": 0,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=17) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-646763a479af8064-typeset-s3",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "meter_mismatch_only",
+    "issues": {
+      "meter_mismatch": {
+        "line": 5,
+        "text": "*M4/4\t*M3/4\t*M3/4\t*M4/4"
+      }
+    },
+    "lines": 35,
+    "notes": 49,
+    "rests": 0,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=27) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 21,
+        "text": "expected 3, found 4: 4GG] 4F]\t4GGG]\t4G] 4g]\t2B: 2.e:"
+      }
+    },
+    "lines": 27,
+    "notes": 18,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 21: expected 3, found 4: 4GG] 4F]\t4GGG]\t4G] 4g]\t2B: 2.e:"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "meter_mismatch_only",
+    "issues": {
+      "meter_mismatch": {
+        "line": 4,
+        "text": "*M4/4\t*M3/4"
+      }
+    },
+    "lines": 35,
+    "notes": 56,
+    "rests": 23,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=28) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "mixed_interpretation_line": {
+        "line": 13,
+        "text": "*^D\t4d"
+      },
+      "field_count_mismatch": {
+        "line": 14,
+        "text": "expected 2, found 3: 2E\t2r\t4e"
+      }
+    },
+    "lines": 38,
+    "notes": 12,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 14: expected 2, found 3: 2E\t2r\t4e"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 20,
+        "text": "expected 3, found 4: *\t*\t*v\t*v"
+      }
+    },
+    "lines": 37,
+    "notes": 18,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 20: expected 3, found 4: *\t*\t*v\t*v"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 29,
+        "text": "expected 3, found 2: 4r\t4E 4e"
+      }
+    },
+    "lines": 32,
+    "notes": 46,
+    "rests": 18,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 29: expected 3, found 2: 4r\t4E 4e"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-ad1f5db7b96f16da-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 12,
+        "text": "expected 3, found 2: 4GG 4GGG\t4B] 4b]"
+      }
+    },
+    "lines": 40,
+    "notes": 8,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 12: expected 3, found 2: 4GG 4GGG\t4B] 4b]"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d5c75984f482ef4a-typeset-s1",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 34,
+    "notes": 64,
+    "rests": 4,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=22) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d5c75984f482ef4a-typeset-s2",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 37,
+    "notes": 60,
+    "rests": 6,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=24) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d5c75984f482ef4a-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 9,
+        "text": "expected 3, found 4: 8E-\t.\t.\t4b-"
+      }
+    },
+    "lines": 63,
+    "notes": 4,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 9: expected 3, found 4: 8E-\t.\t.\t4b-"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-source-pdf-s1",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 27,
+        "text": "expected 4, found 2: 1EE] 2GG]\t2A 2c 2g"
+      }
+    },
+    "lines": 34,
+    "notes": 69,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 27: expected 4, found 2: 1EE] 2GG]\t2A 2c 2g"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-source-pdf-s2",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 9,
+        "text": "expected 3, found 2: 2EE 2GG\t2G 2c 2g"
+      }
+    },
+    "lines": 42,
+    "notes": 10,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 9: expected 3, found 2: 2EE 2GG\t2G 2c 2g"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-source-pdf-s3",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 10,
+        "text": "expected 3, found 2: 1r\t1g[ 1b-[ 1dd["
+      }
+    },
+    "lines": 72,
+    "notes": 10,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 10: expected 3, found 2: 1r\t1g[ 1b-[ 1dd["
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-source-pdf-s4",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 42,
+        "text": "expected 3, found 2: ==\t=="
+      }
+    },
+    "lines": 43,
+    "notes": 81,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 42: expected 3, found 2: ==\t=="
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-typeset-s1",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 13,
+        "text": "expected 2, found 3: 2F[\t2DD[ 2GG[\t2G[ 2B[ 2f["
+      }
+    },
+    "lines": 30,
+    "notes": 27,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 13: expected 2, found 3: 2F[\t2DD[ 2GG[\t2G[ 2B[ 2f["
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 16,
+        "text": "expected 3, found 2: 2GGG[ 2FF#\t2e 2a 2cc"
+      }
+    },
+    "lines": 42,
+    "notes": 39,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 16: expected 3, found 2: 2GGG[ 2FF#\t2e 2a 2cc"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 5,
+        "text": "*M4/4\t*M3/4\t*M4/4"
+      },
+      "mixed_interpretation_line": {
+        "line": 39,
+        "text": "*D\t1FF#\t2A 2c 2d"
+      },
+      "field_count_mismatch": {
+        "line": 40,
+        "text": "expected 3, found 4: 2D#\t.\t2c 2d# 2cc\t2r"
+      }
+    },
+    "lines": 74,
+    "notes": 74,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 40: expected 3, found 4: 2D#\t.\t2c 2d# 2cc\t2r"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-d908f9b37a5815cc-typeset-s4",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 17,
+        "text": "expected 3, found 2: 2A-J 2BnJ.\t."
+      }
+    },
+    "lines": 41,
+    "notes": 36,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 17: expected 3, found 2: 2A-J 2BnJ.\t."
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-f7e1d954aef13017-typeset-s1",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 31,
+    "notes": 37,
+    "rests": 10,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=22) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-f7e1d954aef13017-typeset-s2",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "lone_merge": {
+        "line": 33,
+        "text": "*\t*\t*v"
+      },
+      "field_count_mismatch": {
+        "line": 41,
+        "text": "expected 2, found 3: =\t=\t="
+      }
+    },
+    "lines": 43,
+    "notes": 60,
+    "rests": 20,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 41: expected 2, found 3: =\t=\t="
+  },
+  {
+    "run": "smtpp-lieder-systems-upscale",
+    "id": "lieder-f7e1d954aef13017-typeset-s3",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 4, found 3: 8FF#L\t4AAA\t16r"
+      }
+    },
+    "lines": 46,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "RuntimeError: No notes/rests after fixed-header restoration; kern structure: field_count_mismatch at line 7: expected 4, found 3: 8FF#L\t4AAA\t16r"
+  }
+]

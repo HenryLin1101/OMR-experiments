@@ -1,0 +1,54 @@
+[
+  {
+    "model": "smtpp-kern",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 2,
+    "conversion_success_rate": 0.2,
+    "mean_omr_ned_success_only": 0.813840266014179,
+    "mean_note_f1_success_only": 0.004784688995215311,
+    "mean_omr_ned_failure_as_1": 0.9627680532028359
+  },
+  {
+    "model": "smtpp-kern",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 2,
+    "conversion_success_rate": 0.2,
+    "mean_omr_ned_success_only": 0.9078466709954989,
+    "mean_note_f1_success_only": 0.006097560975609756,
+    "mean_omr_ned_failure_as_1": 0.9815693341990996
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 10,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.36014656149009494,
+    "mean_note_f1_success_only": 0.3936142480431386,
+    "mean_omr_ned_failure_as_1": 0.36014656149009494
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 10,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.1849269528789216,
+    "mean_note_f1_success_only": 0.5361095772547781,
+    "mean_omr_ned_failure_as_1": 0.1849269528789216
+  }
+]

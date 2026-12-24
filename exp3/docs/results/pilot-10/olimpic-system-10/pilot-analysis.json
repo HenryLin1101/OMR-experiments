@@ -1,0 +1,33 @@
+{
+  "diagnostics": [
+    {
+      "model": "legato-abc",
+      "n": 10,
+      "inference_failures": 0,
+      "conversion_failures": 0,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 2
+    },
+    {
+      "model": "smtpp-kern",
+      "n": 10,
+      "inference_failures": 0,
+      "conversion_failures": 9,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 0
+    },
+    {
+      "model": "zeus-lmx",
+      "n": 10,
+      "inference_failures": 0,
+      "conversion_failures": 2,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 0
+    }
+  ],
+  "paired": [],
+  "note": "Paired means use only pairs with both metrics available; report their denominator and failures. No significance or causal claims."
+}

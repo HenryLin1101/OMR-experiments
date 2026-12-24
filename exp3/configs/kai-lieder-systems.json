@@ -1,0 +1,100 @@
+{
+  "split": "evaluation",
+  "protocol": "Lieder pilot pages cut into piano systems (layout breaks + staff detection); same images as lieder-paired-10; three native pipelines; CPU Zeus vs GPU others",
+  "models": [
+    {
+      "id": "smtpp-kern",
+      "format": "kern",
+      "scopes": [
+        "system",
+        "page"
+      ],
+      "timeout": 600,
+      "command": [
+        "/home/allegro/omr-scenario-benchmark/.venv-smt/bin/python",
+        "adapters/infer.py",
+        "smt",
+        "--repo",
+        "third_party/SMT",
+        "--checkpoint",
+        "PRAIG/smt-fp-grandstaff",
+        "--revision",
+        "6f8d5c093d218a71117ef51492efc2952adcc217",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        "/home/allegro/omr-scenario-benchmark/.venv/bin/python",
+        "adapters/convert_smt_kern.py",
+        "--spines",
+        "2",
+        "{input}",
+        "{output}"
+      ]
+    },
+    {
+      "id": "legato-abc",
+      "format": "abc",
+      "scopes": [
+        "page",
+        "system"
+      ],
+      "timeout": 900,
+      "command": [
+        "/home/allegro/legato/.venv/bin/python",
+        "adapters/infer.py",
+        "legato",
+        "--repo",
+        "/home/allegro/legato",
+        "--checkpoint",
+        "guangyangmusic/legato",
+        "--revision",
+        "0a3e974e4a61a138f2d35f54405271f8d4ae3c86",
+        "--device",
+        "cuda",
+        "--beams",
+        "1",
+        "--fp16",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        "/home/allegro/legato/.venv/bin/python",
+        "adapters/convert_abc.py",
+        "--repo",
+        "/home/allegro/legato",
+        "{input}",
+        "{output}"
+      ]
+    },
+    {
+      "id": "zeus-lmx",
+      "format": "lmx",
+      "scopes": [
+        "system"
+      ],
+      "timeout": 600,
+      "command": [
+        "/home/allegro/omr-scenario-benchmark/.venv-zeus/bin/python",
+        "adapters/infer.py",
+        "zeus",
+        "--checkpoint",
+        "models/zeus-olimpic-1.0-2024-02-12.model",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        "/home/allegro/omr-scenario-benchmark/.venv-zeus/bin/python",
+        "adapters/convert_lmx.py",
+        "{input}",
+        "{output}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿model,texture,condition,scope,n,eligible_n,evaluated_n,conversion_success_rate,mean_omr_ned_success_only,mean_note_f1_success_only,mean_omr_ned_failure_as_1
+smtpp-kern-upscale,piano,source-pdf,system,30,30,10,0.3333333333333333,0.4264183564909888,0.32592574755975046,0.8088061188303296
+smtpp-kern-upscale,piano,typeset,system,36,36,11,0.3055555555555556,0.23121553491573826,0.37985167794737335,0.7650936356686978

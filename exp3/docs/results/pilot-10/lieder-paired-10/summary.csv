@@ -1,0 +1,5 @@
+﻿model,texture,condition,scope,n,eligible_n,evaluated_n,conversion_success_rate,mean_omr_ned_success_only,mean_note_f1_success_only,mean_omr_ned_failure_as_1
+smtpp-kern,piano,source-pdf,page,10,10,2,0.2,0.813840266014179,0.004784688995215311,0.9627680532028359
+smtpp-kern,piano,typeset,page,10,10,2,0.2,0.9078466709954989,0.006097560975609756,0.9815693341990996
+legato-abc,piano,source-pdf,page,10,10,10,1.0,0.36014656149009494,0.3936142480431386,0.36014656149009494
+legato-abc,piano,typeset,page,10,10,10,1.0,0.1849269528789216,0.5361095772547781,0.1849269528789216

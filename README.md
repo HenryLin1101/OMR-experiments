@@ -1,30 +1,46 @@
-# OMR 評估研究：實驗一、二程式碼
+# OMR 評估研究：三項實驗的程式與結果
 
 | 實驗 | 問題 |
 |---|---|
 | [`exp1/`](exp1/README.md) | 同一批模型、同一批測試資料，換了表示法與評估指標之後，模型排名會不會改變？ |
 | [`exp2/`](exp2/README.md) | MusicXML、ABC、`**kern`、LMX 之間的現有轉換工具，品質如何？（人工評分＋自動指標）|
 
-各實驗的內容、結果與 insight 見各資料夾的 README；本頁說明環境與執行方式。
+| [`exp3/`](exp3/README.md) | 面對排版或掃描的鋼琴譜，輸入為 system 或整頁時，應如何選擇 LEGATO、Zeus 或 SMT++？ |
+
+各實驗的資料、方法、結果與限制見各自的 README。下方列出重算統計及重跑實驗的入口。
 
 ## 目錄
 
 ```
-├── setup.sh        環境重建（Linux）：下載上游 repo、套用 patch、建立虛擬環境、下載權重
+├── setup.sh        實驗一、二的環境重建（Linux）：下載上游 repo、套用 patch、建立虛擬環境、下載權重
 ├── patches/        我們對上游 repo（LEGATO、OLiMPiC）的修改
 ├── exp1/
 │   ├── tools/      實驗一程式
 │   └── results/    實驗一結果（JSON）與測試集的頁面 ID
-└── exp2/
-    ├── tools/      實驗二程式
-    ├── rating/     人工評分用的網頁
-    ├── results/    實驗二結果（JSON、tables.md）與匿名評分（R1、R2）
-    └── requirements.txt
+├── exp2/
+│   ├── tools/      實驗二程式
+│   ├── rating/     人工評分用的網頁
+│   ├── results/    實驗二結果（JSON、tables.md）與匿名評分（R1、R2）
+│   └── requirements.txt
+└── exp3/
+    ├── scripts/、adapters/、omrbench/  資料準備、模型推論、轉換與評分
+    ├── configs/                     system、整頁及解碼器對照設定
+    ├── docs/results/                逐筆結果與統計
+    └── final_results.csv             論文正式結果與 SMT++ 先導結果
 ```
 
 ## 不需要資料集就能執行的部分
 
-以下步驟只讀 `results/`，會重新產生論文使用的統計結果：
+以下步驟使用各實驗已保存的結果，無須下載資料集或執行模型推論。
+
+實驗三只需要 Python 3.10+ 標準函式庫。從 repo 根目錄執行下列指令，會重算並核對 12 組統計：
+
+```bash
+cd exp3
+python3 verify_results.py   # → final_results.csv
+```
+
+實驗一、二的指令從 repo 根目錄開始：
 
 ```bash
 # 實驗二環境（Python 3.12）
@@ -54,7 +70,7 @@ cd ../exp1
 
 抽到的樣本 ID 在 `exp1/results/phase1_page_sample_ids.txt` 和 `exp2/results/source_ids.json`。
 
-## 完整環境
+## 實驗一、二的完整環境
 
 ```bash
 ./setup.sh             # 需先 hf auth login，並取得 meta-llama/Llama-3.2-11B-Vision 的存取權
@@ -116,6 +132,20 @@ cd ../exp1
 | 7. 分析 | `tools/analyze.py` | 產生 `results/analysis/`，包含統計表與圖 |
 
 其他模組：`converters.py`（所有受測工具的登記表）、`py_tools.py`、`olimpic_linearize.py`、`render.py`、`stats.py`、`test_stats.py`。
+
+## 實驗三：依輸入情境選擇 OMR 模型
+
+從 [實驗三 README](exp3/README.md) 可查看正式 system、整頁評估及 SMT++ 先導測試的數據、分母和解讀限制。
+
+| 步驟 | 程式或設定 | 結果 |
+|---|---|---|
+| OpenScore Lieder 配對與 system 裁切 | [匯入資料](exp3/scripts/import_lieder_pilot.py)、[裁切工具](exp3/scripts/cut_lieder_systems.py) | [選樣紀錄](exp3/docs/results/lieder-all-64/selection.json) |
+| 三模型 system 辨識 | [模型設定](exp3/configs/kai-lieder-all-systems.json)、[推論轉接程式](exp3/adapters/infer.py) | [逐筆結果（舊 Zeus 解碼器）](exp3/docs/results/lieder-all-64/systems/results.csv) |
+| Zeus 原始解碼器重評 | [重評設定](exp3/configs/kai-zeus-original-decoder.json)、[解碼程式](exp3/adapters/convert_original_lmx.py) | [最終統計與解碼器對照](exp3/docs/results/zeus-decoder-ablation/decoder-comparison.json) |
+| LEGATO 正式整頁評估 | [整頁設定](exp3/configs/kai-lieder-all-pages-legato.json) | [整頁統計](exp3/docs/results/lieder-all-64/pages-legato/bootstrap-clean.json) |
+| SMT++ 整頁先導測試 | [原尺寸設定](exp3/configs/kai-lieder-paired.json)、[放大設定](exp3/configs/kai-smtpp-lieder-upscale.json) | [失敗診斷](exp3/docs/SMTPP_DIAGNOSIS.md) |
+
+[最終結果 CSV](exp3/final_results.csv) 採用原始官方解碼器的 Zeus 分數。完整重跑請依 [實驗三的獨立環境設定](exp3/docs/SETUP.md) 與 [執行指令](exp3/docs/LIEDER_ALL_64.md)。OpenScore Lieder 需向 Hugging Face 申請資料存取權，模型權重需另外取得。根目錄的 `setup.sh` 用於實驗一、二。
 
 ## 備註
 

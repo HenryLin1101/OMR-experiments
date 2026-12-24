@@ -1,0 +1,2 @@
+﻿model,texture,condition,scope,n,eligible_n,evaluated_n,conversion_success_rate,mean_omr_ned_success_only,mean_note_f1_success_only,mean_omr_ned_failure_as_1
+smtpp-kern,piano,synthetic-in-domain,page,10,10,6,0.6,0.13503479852622097,0.6328165051390519,0.48102087911573255

@@ -1,0 +1,23 @@
+{
+  "diagnostics": [
+    {
+      "model": "smtpp-kern-upscale",
+      "n": 20,
+      "inference_failures": 0,
+      "conversion_failures": 19,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 0
+    }
+  ],
+  "paired": [
+    {
+      "model": "smtpp-kern-upscale",
+      "paired_n": 10,
+      "both_evaluated_n": 0,
+      "typeset_minus_source_note_f1": null,
+      "typeset_minus_source_omr_ned": null
+    }
+  ],
+  "note": "Paired means use only pairs with both metrics available; report their denominator and failures. No significance or causal claims."
+}

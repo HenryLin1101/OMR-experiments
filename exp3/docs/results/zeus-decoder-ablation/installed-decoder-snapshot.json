@@ -1,0 +1,10 @@
+{
+  "installed_zeus_converter": {
+    "path": "/home/allegro/omr-scenario-benchmark/.venv-zeus/lib/python3.10/site-packages/zeus/musicxml/lmx_to_musicxml.py",
+    "sha256": "bc97a93fc9b25e3656e8039264e0d302054deb999328f01f03f73695b0a2840a"
+  },
+  "installed_lmx_decoder": {
+    "path": "/home/allegro/omr-scenario-benchmark/.venv-zeus/lib/python3.10/site-packages/lmx/tokenization/Decoder.py",
+    "sha256": "be087db94fca79faf65af4d8f1d36d399104320d66751513e2688d4dafbb30a7"
+  }
+}

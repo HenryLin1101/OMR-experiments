@@ -1,0 +1,23 @@
+{
+  "diagnostics": [
+    {
+      "model": "legato-abc",
+      "n": 128,
+      "inference_failures": 0,
+      "conversion_failures": 0,
+      "render_failures": 0,
+      "metric_failures": 1,
+      "hit_length_cap": 3
+    }
+  ],
+  "paired": [
+    {
+      "model": "legato-abc",
+      "paired_n": 64,
+      "both_evaluated_n": 63,
+      "typeset_minus_source_note_f1": 0.12128122836547711,
+      "typeset_minus_source_omr_ned": -0.12182942558888774
+    }
+  ],
+  "note": "Paired means use only pairs with both metrics available; report their denominator and failures. No significance or causal claims."
+}

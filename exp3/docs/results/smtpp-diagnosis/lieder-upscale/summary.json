@@ -1,0 +1,28 @@
+[
+  {
+    "model": "smtpp-kern-upscale",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 1,
+    "conversion_success_rate": 0.1,
+    "mean_omr_ned_success_only": 0.6838709677419355,
+    "mean_note_f1_success_only": 0.010526315789473684,
+    "mean_omr_ned_failure_as_1": 0.9683870967741935
+  },
+  {
+    "model": "smtpp-kern-upscale",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "page",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 0,
+    "conversion_success_rate": 0.0,
+    "mean_omr_ned_success_only": null,
+    "mean_note_f1_success_only": null,
+    "mean_omr_ned_failure_as_1": 1.0
+  }
+]

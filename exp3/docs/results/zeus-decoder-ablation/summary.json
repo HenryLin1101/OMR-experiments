@@ -1,0 +1,20 @@
+[
+  {
+    "model": "zeus-original-decoder",
+    "condition": "source-pdf",
+    "n": 214,
+    "evaluated_n": 214,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.2276105124952219,
+    "mean_omr_ned_failure_as_1": 0.2276105124952219
+  },
+  {
+    "model": "zeus-original-decoder",
+    "condition": "typeset",
+    "n": 242,
+    "evaluated_n": 242,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.19932801580361362,
+    "mean_omr_ned_failure_as_1": 0.19932801580361362
+  }
+]

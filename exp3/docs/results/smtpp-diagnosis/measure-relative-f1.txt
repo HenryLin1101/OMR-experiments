@@ -1,0 +1,9 @@
+smtpp-kern           synthetic-in-domain  n=6   note_f1=0.633 measure_relative_f1=0.882
+legato-abc           source-pdf           n=10  note_f1=0.394 measure_relative_f1=0.424
+legato-abc           typeset              n=10  note_f1=0.536 measure_relative_f1=0.666
+smtpp-kern           source-pdf           n=2   note_f1=0.005 measure_relative_f1=0.000
+smtpp-kern           typeset              n=2   note_f1=0.006 measure_relative_f1=0.012
+legato-abc           scanned              n=10  note_f1=0.024 measure_relative_f1=0.041
+smtpp-kern           scanned              n=1   note_f1=0.574 measure_relative_f1=0.667
+zeus-lmx             scanned              n=8   note_f1=0.856 measure_relative_f1=0.896
+smtpp-kern-upscale   source-pdf           n=1   note_f1=0.011 measure_relative_f1=0.158

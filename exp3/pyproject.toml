@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omr-scenario-benchmark"
+version = "0.1.0"
+description = "Scenario-based evaluation of native OMR model pipelines"
+requires-python = ">=3.10"
+dependencies = ["musicdiff==5.2", "verovio==6.3.0", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+data = ["datasets>=3,<6"]
+smoke = ["cairosvg>=2.7,<3"]
+
+[project.scripts]
+omrbench = "omrbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["omrbench*"]

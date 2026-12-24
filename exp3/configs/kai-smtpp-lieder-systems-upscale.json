@@ -1,0 +1,39 @@
+{
+  "split": "evaluation",
+  "protocol": "SMT++ diagnosis: Lieder systems enlarged to checkpoint maxw/maxh; otherwise as kai-lieder-systems",
+  "models": [
+    {
+      "id": "smtpp-kern-upscale",
+      "format": "kern",
+      "scopes": [
+        "system",
+        "page"
+      ],
+      "timeout": 600,
+      "command": [
+        "/home/allegro/omr-scenario-benchmark/.venv-smt/bin/python",
+        "adapters/infer.py",
+        "smt",
+        "--repo",
+        "third_party/SMT",
+        "--checkpoint",
+        "PRAIG/smt-fp-grandstaff",
+        "--revision",
+        "6f8d5c093d218a71117ef51492efc2952adcc217",
+        "--upscale",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        "/home/allegro/omr-scenario-benchmark/.venv/bin/python",
+        "adapters/convert_smt_kern.py",
+        "--spines",
+        "2",
+        "{input}",
+        "{output}"
+      ]
+    }
+  ]
+}

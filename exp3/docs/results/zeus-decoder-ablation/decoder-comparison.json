@@ -1,0 +1,293 @@
+{
+  "inference_performed": false,
+  "partial": false,
+  "n": 456,
+  "native_hashes_verified": true,
+  "inputs_and_references_verified": true,
+  "historical_baseline_reproduction": {
+    "inference_performed": false,
+    "n": 456,
+    "statuses_matching": 456,
+    "successful_xml_identical": 323,
+    "baseline_conversion_success": 323
+  },
+  "scoring_packages_verified": true,
+  "bootstrap": {
+    "unit": "composition",
+    "resamples": 10000,
+    "seed": 0
+  },
+  "excluded": [
+    "IMSLP183800-Barnby_The_Beggar_Maid",
+    "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+    "IMSLP412044-Abbott_Just_for_Today",
+    "IMSLP81909-Brahms_Op49_4"
+  ],
+  "caution": "Scorable is not semantically valid. Original decoder and music21 may tolerate timing errors. Conditional means have different denominators; paired means isolate score changes on previously scorable cases.",
+  "all_compositions": {
+    "compositions": 15,
+    "conditions": [
+      {
+        "condition": "typeset",
+        "n": 242,
+        "both_scored": 182,
+        "rescued": 60,
+        "regressed": 0,
+        "rescued_with_timing_flags": 60,
+        "paired_changed_cases": {
+          "omr_ned": 0,
+          "note_f1": 4,
+          "measure_f1": 4
+        },
+        "baseline": {
+          "scored": 182,
+          "conversion_ok": 182,
+          "mean_omr_ned_success_only": 0.18421606235825388,
+          "mean_measure_f1_success_only": 0.5644824445599674,
+          "mean_omr_ned_failure_as_1": 0.3864765427652984
+        },
+        "original_decoder": {
+          "scored": 242,
+          "conversion_ok": 242,
+          "mean_omr_ned_success_only": 0.19932801580361362,
+          "mean_measure_f1_success_only": 0.5223958613012971,
+          "mean_omr_ned_failure_as_1": 0.19932801580361362
+        },
+        "both_scored_means": {
+          "original_decoder": {
+            "omr_ned": 0.18421606235825388,
+            "note_f1": 0.5177858160870822,
+            "measure_f1": 0.5640377885894889
+          },
+          "baseline": {
+            "omr_ned": 0.18421606235825388,
+            "note_f1": 0.5182304720575606,
+            "measure_f1": 0.5644824445599674
+          }
+        },
+        "rescued_means": {
+          "original_decoder": {
+            "omr_ned": 0.24516760792120473,
+            "note_f1": 0.3358854252041693,
+            "measure_f1": 0.3960820151937821
+          }
+        },
+        "paired_original_minus_baseline_omr_ned": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 182
+        },
+        "paired_original_minus_baseline_note_f1": {
+          "estimate": -0.0004446559704784926,
+          "low": -0.0009435737417535864,
+          "high": 0.0,
+          "n": 182
+        },
+        "paired_original_minus_baseline_measure_f1": {
+          "estimate": -0.0004446559704784932,
+          "low": -0.0009435737417535865,
+          "high": 0.0,
+          "n": 182
+        }
+      },
+      {
+        "condition": "source-pdf",
+        "n": 214,
+        "both_scored": 141,
+        "rescued": 73,
+        "regressed": 0,
+        "rescued_with_timing_flags": 72,
+        "paired_changed_cases": {
+          "omr_ned": 0,
+          "note_f1": 5,
+          "measure_f1": 6
+        },
+        "baseline": {
+          "scored": 141,
+          "conversion_ok": 141,
+          "mean_omr_ned_success_only": 0.2015809611889861,
+          "mean_measure_f1_success_only": 0.46748920830280705,
+          "mean_omr_ned_failure_as_1": 0.4739388576058273
+        },
+        "original_decoder": {
+          "scored": 214,
+          "conversion_ok": 214,
+          "mean_omr_ned_success_only": 0.2276105124952219,
+          "mean_measure_f1_success_only": 0.42324039832201593,
+          "mean_omr_ned_failure_as_1": 0.2276105124952219
+        },
+        "both_scored_means": {
+          "original_decoder": {
+            "omr_ned": 0.2015809611889861,
+            "note_f1": 0.4210450560708732,
+            "measure_f1": 0.4665920497958173
+          },
+          "baseline": {
+            "omr_ned": 0.2015809611889861,
+            "note_f1": 0.4217232461600864,
+            "measure_f1": 0.46748920830280705
+          }
+        },
+        "rescued_means": {
+          "original_decoder": {
+            "omr_ned": 0.2778867691278143,
+            "note_f1": 0.2385275687936931,
+            "measure_f1": 0.339506386571249
+          }
+        },
+        "paired_original_minus_baseline_omr_ned": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 141
+        },
+        "paired_original_minus_baseline_note_f1": {
+          "estimate": -0.0006781900892132245,
+          "low": -0.001297210602817724,
+          "high": 0.0,
+          "n": 141
+        },
+        "paired_original_minus_baseline_measure_f1": {
+          "estimate": -0.0008971585069897923,
+          "low": -0.0017781605663897864,
+          "high": 0.0,
+          "n": 141
+        }
+      }
+    ]
+  },
+  "main_cohort": {
+    "compositions": 11,
+    "conditions": [
+      {
+        "condition": "typeset",
+        "n": 194,
+        "both_scored": 139,
+        "rescued": 55,
+        "regressed": 0,
+        "rescued_with_timing_flags": 55,
+        "paired_changed_cases": {
+          "omr_ned": 0,
+          "note_f1": 4,
+          "measure_f1": 4
+        },
+        "baseline": {
+          "scored": 139,
+          "conversion_ok": 139,
+          "mean_omr_ned_success_only": 0.20082941287485426,
+          "mean_measure_f1_success_only": 0.5213910981905662,
+          "mean_omr_ned_failure_as_1": 0.42739839376084915
+        },
+        "original_decoder": {
+          "scored": 194,
+          "conversion_ok": 194,
+          "mean_omr_ned_success_only": 0.21376613752917978,
+          "mean_measure_f1_success_only": 0.48356122299630955,
+          "mean_omr_ned_failure_as_1": 0.21376613752917978
+        },
+        "both_scored_means": {
+          "original_decoder": {
+            "omr_ned": 0.20082941287485426,
+            "note_f1": 0.4649691778027906,
+            "measure_f1": 0.5208088867759829
+          },
+          "baseline": {
+            "omr_ned": 0.20082941287485426,
+            "note_f1": 0.46555138921737393,
+            "measure_f1": 0.5213910981905662
+          }
+        },
+        "rescued_means": {
+          "original_decoder": {
+            "omr_ned": 0.24646076892829327,
+            "note_f1": 0.3284757660118833,
+            "measure_f1": 0.38942621817131684
+          }
+        },
+        "paired_original_minus_baseline_omr_ned": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 139
+        },
+        "paired_original_minus_baseline_note_f1": {
+          "estimate": -0.00058221141458335,
+          "low": -0.0011336449115761495,
+          "high": 0.0,
+          "n": 139
+        },
+        "paired_original_minus_baseline_measure_f1": {
+          "estimate": -0.0005822114145833508,
+          "low": -0.0011336449115761501,
+          "high": 0.0,
+          "n": 139
+        }
+      },
+      {
+        "condition": "source-pdf",
+        "n": 180,
+        "both_scored": 121,
+        "rescued": 59,
+        "regressed": 0,
+        "rescued_with_timing_flags": 58,
+        "paired_changed_cases": {
+          "omr_ned": 0,
+          "note_f1": 4,
+          "measure_f1": 5
+        },
+        "baseline": {
+          "scored": 121,
+          "conversion_ok": 121,
+          "mean_omr_ned_success_only": 0.2079145877633297,
+          "mean_measure_f1_success_only": 0.43972816552623745,
+          "mean_omr_ned_failure_as_1": 0.4675425839964605
+        },
+        "original_decoder": {
+          "scored": 180,
+          "conversion_ok": 180,
+          "mean_omr_ned_success_only": 0.23589380956726555,
+          "mean_measure_f1_success_only": 0.4015359432086844,
+          "mean_omr_ned_failure_as_1": 0.23589380956726555
+        },
+        "both_scored_means": {
+          "original_decoder": {
+            "omr_ned": 0.2079145877633297,
+            "note_f1": 0.3875336147724167,
+            "measure_f1": 0.4387530522106367
+          },
+          "baseline": {
+            "omr_ned": 0.2079145877633297,
+            "note_f1": 0.3882535665433357,
+            "measure_f1": 0.43972816552623745
+          }
+        },
+        "rescued_means": {
+          "original_decoder": {
+            "omr_ned": 0.2932749254702527,
+            "note_f1": 0.2208251452053201,
+            "measure_f1": 0.3252093298317992
+          }
+        },
+        "paired_original_minus_baseline_omr_ned": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 121
+        },
+        "paired_original_minus_baseline_note_f1": {
+          "estimate": -0.0007199517709189447,
+          "low": -0.001404679286299049,
+          "high": 0.0,
+          "n": 121
+        },
+        "paired_original_minus_baseline_measure_f1": {
+          "estimate": -0.0009751133156007302,
+          "low": -0.001938465500884259,
+          "high": 0.0,
+          "n": 121
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+﻿model,texture,condition,scope,n,eligible_n,evaluated_n,conversion_success_rate,mean_omr_ned_success_only,mean_note_f1_success_only,mean_measure_f1_success_only,mean_omr_ned_failure_as_1
+legato-abc,piano,source-pdf,page,64,64,63,1.0,0.36462707000664585,0.2651249753950053,0.38277594204458526,0.374554772037792
+legato-abc,piano,typeset,page,64,64,64,1.0,0.243811623531423,0.38711576591763397,0.5270543753508465,0.243811623531423

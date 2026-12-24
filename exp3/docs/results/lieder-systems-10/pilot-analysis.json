@@ -1,0 +1,55 @@
+{
+  "diagnostics": [
+    {
+      "model": "legato-abc",
+      "n": 66,
+      "inference_failures": 0,
+      "conversion_failures": 0,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 1
+    },
+    {
+      "model": "smtpp-kern",
+      "n": 66,
+      "inference_failures": 0,
+      "conversion_failures": 56,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 30
+    },
+    {
+      "model": "zeus-lmx",
+      "n": 66,
+      "inference_failures": 0,
+      "conversion_failures": 20,
+      "render_failures": 0,
+      "metric_failures": 0,
+      "hit_length_cap": 0
+    }
+  ],
+  "paired": [
+    {
+      "model": "legato-abc",
+      "paired_n": 30,
+      "both_evaluated_n": 30,
+      "typeset_minus_source_note_f1": 0.19892338449903232,
+      "typeset_minus_source_omr_ned": -0.08883408306981279
+    },
+    {
+      "model": "smtpp-kern",
+      "paired_n": 30,
+      "both_evaluated_n": 0,
+      "typeset_minus_source_note_f1": null,
+      "typeset_minus_source_omr_ned": null
+    },
+    {
+      "model": "zeus-lmx",
+      "paired_n": 30,
+      "both_evaluated_n": 15,
+      "typeset_minus_source_note_f1": 0.02823886828186512,
+      "typeset_minus_source_omr_ned": 0.02133952308135344
+    }
+  ],
+  "note": "Paired means use only pairs with both metrics available; report their denominator and failures. No significance or causal claims."
+}

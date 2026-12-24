@@ -1,0 +1,646 @@
+[
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-06031ec033bf1893-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "mixed_interpretation_line",
+    "issues": {
+      "mixed_interpretation_line": {
+        "line": 8,
+        "text": "8\t*"
+      },
+      "invalid_token": {
+        "line": 179,
+        "text": "8"
+      }
+    },
+    "lines": 270,
+    "notes": 192,
+    "rests": 289,
+    "terminated": true,
+    "converter_error": "music21.musicxml.xmlObjects.MusicXMLExportException: In part (None), measure (0): Cannot convert complex durations to MusicXML. Try exporting with makeNotation=True or manually running splitAtDuration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-06031ec033bf1893-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 404,
+        "text": "8"
+      },
+      "field_count_mismatch": {
+        "line": 429,
+        "text": "expected 2, found 3: .\t.\t."
+      }
+    },
+    "lines": 556,
+    "notes": 1,
+    "rests": 397,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-3403a99365973352-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 10,
+        "text": "8"
+      },
+      "field_count_mismatch": {
+        "line": 11,
+        "text": "expected 2, found 3: 8.r\t2.r\t2.r"
+      }
+    },
+    "lines": 890,
+    "notes": 0,
+    "rests": 6,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-3403a99365973352-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 8,
+        "text": "*M2/4\t*M7/4"
+      },
+      "lone_merge": {
+        "line": 22,
+        "text": "*\t*v"
+      },
+      "field_count_mismatch": {
+        "line": 27,
+        "text": "expected 2, found 3: *\t*v\t*v"
+      }
+    },
+    "lines": 377,
+    "notes": 0,
+    "rests": 19,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 258,
+    "notes": 3,
+    "rests": 490,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=38) is negative: -1.0"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-4c1d54729cbc5ec6-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 4,
+        "text": "*M2/4\t*M9/16"
+      },
+      "mixed_interpretation_line": {
+        "line": 80,
+        "text": "8\t*^"
+      },
+      "field_count_mismatch": {
+        "line": 81,
+        "text": "expected 2, found 3: 8r\t8r\t8r"
+      }
+    },
+    "lines": 224,
+    "notes": 0,
+    "rests": 138,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-55bb0099822ae1fe-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 24,
+        "text": "expected 2, found 3: 8.d\t.\t."
+      }
+    },
+    "lines": 28,
+    "notes": 9,
+    "rests": 9,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-55bb0099822ae1fe-typeset",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "rests_only",
+    "issues": {},
+    "lines": 26,
+    "notes": 0,
+    "rests": 23,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=0) is negative: -1.0"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-5d93202941206aa7-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 3,
+        "text": "expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+      }
+    },
+    "lines": 98,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-5d93202941206aa7-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 21,
+        "text": "expected 3, found 4: 2F\t2D-]\t8ffL\t2dd-"
+      }
+    },
+    "lines": 350,
+    "notes": 11,
+    "rests": 10,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-646763a479af8064-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 360,
+        "text": "8"
+      },
+      "field_count_mismatch": {
+        "line": 376,
+        "text": "expected 2, found 1: ."
+      }
+    },
+    "lines": 450,
+    "notes": 44,
+    "rests": 322,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-646763a479af8064-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 19,
+        "text": "expected 2, found 3: 2r\t2r\t1g[ 2b["
+      }
+    },
+    "lines": 368,
+    "notes": 4,
+    "rests": 16,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-ad1f5db7b96f16da-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 6,
+        "text": "expected 4, found 3: 4.r\t2.GG 2.D\t2.c 2.e_"
+      }
+    },
+    "lines": 30,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-ad1f5db7b96f16da-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "mixed_interpretation_line",
+    "issues": {
+      "mixed_interpretation_line": {
+        "line": 14,
+        "text": "32\t*M12/16"
+      }
+    },
+    "lines": 14,
+    "notes": 11,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "music21.musicxml.xmlObjects.MusicXMLExportException: In part (None), measure (0): Cannot convert complex durations to MusicXML. Try exporting with makeNotation=True or manually running splitAtDuration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-d5c75984f482ef4a-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "unterminated",
+    "issues": {},
+    "lines": 34,
+    "notes": 37,
+    "rests": 12,
+    "terminated": false,
+    "converter_error": "offsetInScore(startIdx=17) is negative: -1.0"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-d5c75984f482ef4a-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 5,
+        "text": "*M4/4\t*M3/4\t*M3/4"
+      },
+      "field_count_mismatch": {
+        "line": 19,
+        "text": "expected 4, found 5: .\t.\t.\t16r\t."
+      }
+    },
+    "lines": 354,
+    "notes": 2,
+    "rests": 14,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-d908f9b37a5815cc-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 11,
+        "text": "expected 3, found 4: *\t*\t*v\t*v"
+      }
+    },
+    "lines": 201,
+    "notes": 11,
+    "rests": 5,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-d908f9b37a5815cc-typeset",
+    "condition": "typeset",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 209,
+    "notes": 9,
+    "rests": 223,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=203) is negative: -1.0"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-f7e1d954aef13017-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 3, found 2: 8CC#\t."
+      }
+    },
+    "lines": 77,
+    "notes": 3,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "lieder-paired-10-repro-20261012",
+    "id": "lieder-f7e1d954aef13017-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": true,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 3, found 2: 8CC 8CC\t."
+      }
+    },
+    "lines": 891,
+    "notes": 3,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-5654342-p2-s4",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42347247428917123,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 5,
+        "text": "*M2/2\t*M3/4\t*M3/4"
+      },
+      "field_count_mismatch": {
+        "line": 31,
+        "text": "expected 2, found 3: 4.C[\t8CL\t8r"
+      }
+    },
+    "lines": 41,
+    "notes": 46,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-5656522-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42347247428917123,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 40,
+        "text": "expected 4, found 5: .\t.\t.\t16e-J\t."
+      }
+    },
+    "lines": 55,
+    "notes": 63,
+    "rests": 9,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-5659823-p3-s4",
+    "condition": "scanned",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 0.42347247428917123,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 44,
+    "notes": 61,
+    "rests": 12,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6302395-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42347247428917123,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 43,
+        "text": "expected 2, found 3: .\t16GG\t."
+      }
+    },
+    "lines": 48,
+    "notes": 49,
+    "rests": 17,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6320420-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "unterminated",
+    "issues": {},
+    "lines": 5,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6586696-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.8152173913043478,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 13,
+        "text": "expected 3, found 2: 4c 4d 4f\t4cc 4ff 4ccc"
+      }
+    },
+    "lines": 32,
+    "notes": 27,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6686592-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42304593070104757,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 3, found 4: 4AA\t.\t4c# 4e 4cc#\t2E"
+      }
+    },
+    "lines": 40,
+    "notes": 6,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6686901-p3-s4",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42304593070104757,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 47,
+        "text": "expected 2, found 4: *\t*v\t*v\t*"
+      }
+    },
+    "lines": 50,
+    "notes": 59,
+    "rests": 11,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6686980-p3-s4",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42304593070104757,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "meter_mismatch": {
+        "line": 5,
+        "text": "*M2/2\t*M4/4\t*M4/4"
+      },
+      "field_count_mismatch": {
+        "line": 39,
+        "text": "expected 3, found 2: 2BB 2E 2G# 2B\t."
+      }
+    },
+    "lines": 42,
+    "notes": 78,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "olimpic-system-10-repro-20261012",
+    "id": "olimpic-samples-6687153-p4-s1",
+    "condition": "scanned",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 0.42304593070104757,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 33,
+        "text": "expected 2, found 3: 4EEE 4EE\t\t8GL"
+      }
+    },
+    "lines": 80,
+    "notes": 35,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  }
+]

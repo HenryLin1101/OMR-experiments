@@ -1,0 +1,317 @@
+{
+  "summary": {
+    "compositions": 15,
+    "lieder_songs_in_olimpic": 1295,
+    "lieder_songs_in_pdmx_synth_train": 537,
+    "zeus_overlap": [
+      "IMSLP183800-Barnby_The_Beggar_Maid",
+      "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+      "IMSLP412044-Abbott_Just_for_Today"
+    ],
+    "legato_overlap": [
+      "IMSLP81909-Brahms_Op49_4"
+    ],
+    "conservative_matches": [
+      "IMSLP15779_Satie_Socrate",
+      "IMSLP16883-Satie_Je-te-Veux",
+      "IMSLP16890-Satie_Tendrement",
+      "IMSLP183800-Barnby_The_Beggar_Maid",
+      "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+      "IMSLP412044-Abbott_Just_for_Today"
+    ],
+    "note": "Identity match only; LEGATO overlap is a lower bound (other uploads of the same song are not detected). SMT++ trains on GrandStaff/FP-GrandStaff solo piano (KernScores), not checked by identity."
+  },
+  "compositions": [
+    {
+      "composition_id": "IMSLP09951-Webern_op03_5_Songs",
+      "pages": 6,
+      "movement_titles": [
+        "An Bachesranft",
+        "Dies ist ein Lied für dich allein",
+        "Im Morgentaun",
+        "Im Windesweben",
+        "Kahl reckt der Baum"
+      ],
+      "musescore_ids": [
+        "6715306",
+        "6715339",
+        "6715795",
+        "6716614",
+        "6716631"
+      ],
+      "song_names": [
+        "An Bachesranft",
+        "Dies ist ein Lied für dich allein",
+        "Im Morgentaun",
+        "Im Windesweben",
+        "Kahl reckt der Baum"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP15779_Satie_Socrate",
+      "pages": 14,
+      "movement_titles": [],
+      "musescore_ids": [
+        "6481218",
+        "6481941",
+        "6482032"
+      ],
+      "song_names": [
+        "Bords de l’Ilissus",
+        "Mort de Socrate",
+        "Portrait de Socrate"
+      ],
+      "match": "all songs of publication",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP16883-Satie_Je-te-Veux",
+      "pages": 6,
+      "movement_titles": [],
+      "musescore_ids": [
+        "6986302"
+      ],
+      "song_names": [
+        "Je te veux"
+      ],
+      "match": "single song",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP16890-Satie_Tendrement",
+      "pages": 6,
+      "movement_titles": [],
+      "musescore_ids": [
+        "6993176"
+      ],
+      "song_names": [
+        "Tendrement"
+      ],
+      "match": "single song",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP183800-Barnby_The_Beggar_Maid",
+      "pages": 4,
+      "movement_titles": [],
+      "musescore_ids": [
+        "6478624"
+      ],
+      "song_names": [
+        "The Beggar Maid"
+      ],
+      "match": "single song",
+      "zeus_olimpic_train": true,
+      "olimpic_splits": [
+        "train"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP271883-Schumann_Op96_1",
+      "pages": 1,
+      "movement_titles": [
+        "Nachtlied"
+      ],
+      "musescore_ids": [
+        "6984262"
+      ],
+      "song_names": [
+        "Nachtlied"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP271883-Schumann_Op96_2",
+      "pages": 4,
+      "movement_titles": [
+        "Schneeglöckchen"
+      ],
+      "musescore_ids": [
+        "6984553"
+      ],
+      "song_names": [
+        "Schneeglöckchen"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP271883-Schumann_Op96_3",
+      "pages": 3,
+      "movement_titles": [
+        "Ihre Stimme"
+      ],
+      "musescore_ids": [
+        "6834630"
+      ],
+      "song_names": [
+        "Ihre Stimme"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP271883-Schumann_Op96_4",
+      "pages": 2,
+      "movement_titles": [
+        "Gesungen"
+      ],
+      "musescore_ids": [
+        "6984631"
+      ],
+      "song_names": [
+        "Gesungen"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP271883-Schumann_Op96_5",
+      "pages": 2,
+      "movement_titles": [
+        "Himmel und Erde"
+      ],
+      "musescore_ids": [
+        "6985082"
+      ],
+      "song_names": [
+        "Himmel und Erde"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+      "pages": 5,
+      "movement_titles": [
+        "The Year's at the Spring"
+      ],
+      "musescore_ids": [
+        "6212196"
+      ],
+      "song_names": [
+        "I Send My Heart up to Thee!"
+      ],
+      "match": "single song",
+      "zeus_olimpic_train": true,
+      "olimpic_splits": [
+        "train"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP412044-Abbott_Just_for_Today",
+      "pages": 3,
+      "movement_titles": [],
+      "musescore_ids": [
+        "6583477"
+      ],
+      "song_names": [
+        "Just for Today"
+      ],
+      "match": "single song",
+      "zeus_olimpic_train": true,
+      "olimpic_splits": [
+        "train"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP81909-Brahms_Op49_2",
+      "pages": 4,
+      "movement_titles": [
+        "An ein Veilchen"
+      ],
+      "musescore_ids": [
+        "5667944"
+      ],
+      "song_names": [
+        "An ein Veilchen"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP81909-Brahms_Op49_3",
+      "pages": 3,
+      "movement_titles": [
+        "Sehnsucht"
+      ],
+      "musescore_ids": [
+        "5098713"
+      ],
+      "song_names": [
+        "Sehnsucht"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": false
+    },
+    {
+      "composition_id": "IMSLP81909-Brahms_Op49_4",
+      "pages": 1,
+      "movement_titles": [
+        "Wiegenlied"
+      ],
+      "musescore_ids": [
+        "5701612"
+      ],
+      "song_names": [
+        "Wiegenlied"
+      ],
+      "match": "title",
+      "zeus_olimpic_train": false,
+      "olimpic_splits": [
+        "test"
+      ],
+      "legato_pdmx_synth_train": true
+    }
+  ]
+}

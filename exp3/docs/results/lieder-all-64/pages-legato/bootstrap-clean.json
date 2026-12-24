@@ -1,0 +1,136 @@
+{
+  "run": "lieder-all-pages-legato",
+  "resamples": 10000,
+  "seed": 0,
+  "unit": "composition",
+  "compositions": 11,
+  "excluded": [
+    "IMSLP183800-Barnby_The_Beggar_Maid",
+    "IMSLP361244-Beach_Op44_3_I_Send_My_Heart_up_to_Thee",
+    "IMSLP412044-Abbott_Just_for_Today",
+    "IMSLP81909-Brahms_Op49_4"
+  ],
+  "cells": [
+    {
+      "model": "legato-abc",
+      "condition": "source-pdf",
+      "conversion_success_rate": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 51,
+        "compositions": 11
+      },
+      "scored_rate": {
+        "estimate": 0.9803921568627451,
+        "low": 0.9558823529411765,
+        "high": 1.0,
+        "n": 51,
+        "compositions": 11
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.3715990683197618,
+        "low": 0.27511631577343887,
+        "high": 0.4724392160597144,
+        "n": 50,
+        "compositions": 11
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.38392065521545266,
+        "low": 0.28085588141289614,
+        "high": 0.47797622478802015,
+        "n": 51,
+        "compositions": 11
+      },
+      "note_f1_success_only": {
+        "estimate": 0.2552916082895777,
+        "low": 0.16101675646868585,
+        "high": 0.34302236289882404,
+        "n": 50,
+        "compositions": 11
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.35442073132689694,
+        "low": 0.23549089777297832,
+        "high": 0.4752706467007742,
+        "n": 50,
+        "compositions": 11
+      }
+    },
+    {
+      "model": "legato-abc",
+      "condition": "typeset",
+      "conversion_success_rate": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 51,
+        "compositions": 11
+      },
+      "scored_rate": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 51,
+        "compositions": 11
+      },
+      "omr_ned_success_only": {
+        "estimate": 0.25688812276279677,
+        "low": 0.19348775906204432,
+        "high": 0.29873441128085965,
+        "n": 51,
+        "compositions": 11
+      },
+      "omr_ned_failure_as_1": {
+        "estimate": 0.25688812276279677,
+        "low": 0.19348775906204432,
+        "high": 0.29873441128085965,
+        "n": 51,
+        "compositions": 11
+      },
+      "note_f1_success_only": {
+        "estimate": 0.3429606514014581,
+        "low": 0.24539808157824056,
+        "high": 0.46247737674177897,
+        "n": 51,
+        "compositions": 11
+      },
+      "measure_f1_success_only": {
+        "estimate": 0.4944988583820553,
+        "low": 0.38803120348506076,
+        "high": 0.6428534397437761,
+        "n": 51,
+        "compositions": 11
+      }
+    }
+  ],
+  "paired_conditions": [
+    {
+      "model": "legato-abc",
+      "pairs": 51,
+      "both_scored": 50,
+      "typeset_minus_source_note_f1": {
+        "estimate": 0.08589189250354584,
+        "low": 0.02140205084863181,
+        "high": 0.1686247065290286,
+        "n": 50,
+        "compositions": 11
+      },
+      "typeset_minus_source_measure_f1": {
+        "estimate": 0.14229282747003197,
+        "low": 0.040547899882957365,
+        "high": 0.25885503638711144,
+        "n": 50,
+        "compositions": 11
+      },
+      "typeset_minus_source_omr_ned": {
+        "estimate": -0.11572702925555524,
+        "low": -0.1998817262133594,
+        "high": -0.04994428170580799,
+        "n": 50,
+        "compositions": 11
+      }
+    }
+  ],
+  "model_contrasts": []
+}

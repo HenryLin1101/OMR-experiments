@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lieder-f7e1d954aef13017-source-pdf",
+    "staves": 5,
+    "detected": 0,
+    "expected": 3,
+    "skew": 0.9
+  },
+  {
+    "id": "lieder-3245545ca656c381-source-pdf",
+    "staves": 5,
+    "detected": 0,
+    "expected": 3,
+    "skew": 0.5
+  },
+  {
+    "id": "lieder-c05fe7da6bd61cb8-source-pdf",
+    "staves": 7,
+    "detected": 0,
+    "expected": 4,
+    "skew": -0.4
+  },
+  {
+    "id": "lieder-b2cc6a0f23a683de-source-pdf",
+    "staves": 6,
+    "detected": 3,
+    "expected": 4,
+    "skew": 0.0
+  },
+  {
+    "id": "lieder-d5c75984f482ef4a-source-pdf",
+    "staves": 4,
+    "detected": 2,
+    "expected": 3,
+    "skew": 0.0
+  },
+  {
+    "id": "lieder-d51c9f99fbcaa1aa-source-pdf",
+    "staves": 6,
+    "detected": 3,
+    "expected": 4,
+    "skew": 0.0
+  },
+  {
+    "id": "lieder-ba5aa35d060c053f-source-pdf",
+    "staves": 5,
+    "detected": 0,
+    "expected": 4,
+    "skew": 0.0
+  },
+  {
+    "id": "lieder-7dfd88df34accbdb-source-pdf",
+    "staves": 5,
+    "detected": 0,
+    "expected": 3,
+    "skew": 0.0
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "split": "test",
+  "models": [
+    {
+      "id": "smtpp-kern",
+      "format": "kern",
+      "scopes": [
+        "page",
+        "system"
+      ],
+      "timeout": 600,
+      "command": [
+        ".venv-smt/bin/python",
+        "adapters/infer.py",
+        "smt",
+        "--repo",
+        "third_party/SMT",
+        "--checkpoint",
+        "PRAIG/smt-fp-grandstaff",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        ".venv/bin/python",
+        "adapters/convert_smt_kern.py",
+        "--spines",
+        "2",
+        "{input}",
+        "{output}"
+      ]
+    },
+    {
+      "id": "legato-abc",
+      "format": "abc",
+      "scopes": [
+        "page",
+        "system"
+      ],
+      "timeout": 900,
+      "command": [
+        ".venv-legato/bin/python",
+        "adapters/infer.py",
+        "legato",
+        "--repo",
+        "third_party/legato",
+        "--checkpoint",
+        "guangyangmusic/legato",
+        "--beams",
+        "1",
+        "--fp16",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        ".venv-legato/bin/python",
+        "adapters/convert_abc.py",
+        "--repo",
+        "third_party/legato",
+        "{input}",
+        "{output}"
+      ]
+    },
+    {
+      "id": "zeus-lmx",
+      "format": "lmx",
+      "scopes": [
+        "system"
+      ],
+      "timeout": 600,
+      "command": [
+        ".venv-zeus/bin/python",
+        "adapters/infer.py",
+        "zeus",
+        "--checkpoint",
+        "models/zeus-olimpic-1.0-2024-02-12.model",
+        "--image",
+        "{image}",
+        "--output",
+        "{output}"
+      ],
+      "converter": [
+        ".venv-zeus/bin/python",
+        "adapters/convert_lmx.py",
+        "{input}",
+        "{output}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0000",
+    "condition": "synthetic-in-domain",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 62,
+        "text": ""
+      },
+      "field_count_mismatch": {
+        "line": 165,
+        "text": "expected 3, found 2: 4BB-\t8b-L"
+      }
+    },
+    "lines": 230,
+    "notes": 374,
+    "rests": 8,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0001",
+    "condition": "synthetic-in-domain",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 73,
+        "text": "expected 3, found 2: 4f 4F\t4ff 4ee- 4a"
+      }
+    },
+    "lines": 87,
+    "notes": 158,
+    "rests": 10,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0002",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 243,
+    "notes": 527,
+    "rests": 5,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=234) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0003",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 236,
+    "notes": 488,
+    "rests": 9,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=228) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0004",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 232,
+    "notes": 474,
+    "rests": 36,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0005",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 242,
+    "notes": 534,
+    "rests": 46,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0006",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 11,
+    "notes": 19,
+    "rests": 2,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0007",
+    "condition": "synthetic-in-domain",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 70,
+        "text": "expected 3, found 2: .\t16gJ[ 16fJ[ 16d-Jk"
+      }
+    },
+    "lines": 246,
+    "notes": 139,
+    "rests": 4,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0008",
+    "condition": "synthetic-in-domain",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 14,
+    "notes": 25,
+    "rests": 0,
+    "terminated": true,
+    "converter_error": null
+  },
+  {
+    "run": "smtpp-fpgs-test-10",
+    "id": "fpgs-test-0009",
+    "condition": "synthetic-in-domain",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.0,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 113,
+        "text": "expected 4, found 3: 8.GL\t2C\t16eL 16cL"
+      }
+    },
+    "lines": 258,
+    "notes": 221,
+    "rests": 3,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  }
+]

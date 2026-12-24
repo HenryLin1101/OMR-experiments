@@ -1,0 +1,13 @@
+﻿scope,model,condition,scorable,total,mean_omr_ned,evidence
+system,legato-abc,source-pdf,177,180,0.438049291672,docs/results/lieder-all-64/systems/results.csv
+system,legato-abc,typeset,194,194,0.302074526795,docs/results/lieder-all-64/systems/results.csv
+system,smtpp-kern-upscale,source-pdf,68,180,0.365866482198,docs/results/lieder-all-64/systems/results.csv
+system,smtpp-kern-upscale,typeset,83,194,0.336183410160,docs/results/lieder-all-64/systems/results.csv
+full-page,legato-abc,source-pdf,50,51,0.371599068320,docs/results/lieder-all-64/pages-legato/results.csv
+full-page,legato-abc,typeset,51,51,0.256888122763,docs/results/lieder-all-64/pages-legato/results.csv
+system,zeus-original-decoder,typeset,194,194,0.213766137529,docs/results/zeus-decoder-ablation/results.csv
+system,zeus-original-decoder,source-pdf,180,180,0.235893809567,docs/results/zeus-decoder-ablation/results.csv
+full-page-pilot,smtpp-kern,source-pdf,2,10,0.813840266014,docs/results/pilot-10/lieder-paired-10/results.csv
+full-page-pilot,smtpp-kern,typeset,2,10,0.907846670995,docs/results/pilot-10/lieder-paired-10/results.csv
+full-page-pilot,smtpp-kern-upscale,source-pdf,1,10,0.683870967742,docs/results/smtpp-diagnosis/lieder-upscale/results.csv
+full-page-pilot,smtpp-kern-upscale,typeset,0,10,,docs/results/smtpp-diagnosis/lieder-upscale/results.csv

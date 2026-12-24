@@ -1,0 +1,41 @@
+[
+  {
+    "model": "smtpp-kern",
+    "texture": "piano",
+    "condition": "scanned",
+    "scope": "system",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 1,
+    "conversion_success_rate": 0.1,
+    "mean_omr_ned_success_only": 0.18219461697722567,
+    "mean_note_f1_success_only": 0.5736434108527132,
+    "mean_omr_ned_failure_as_1": 0.9182194616977226
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "scanned",
+    "scope": "system",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 10,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.6913331434542032,
+    "mean_note_f1_success_only": 0.024395745564746288,
+    "mean_omr_ned_failure_as_1": 0.6913331434542032
+  },
+  {
+    "model": "zeus-lmx",
+    "texture": "piano",
+    "condition": "scanned",
+    "scope": "system",
+    "n": 10,
+    "eligible_n": 10,
+    "evaluated_n": 8,
+    "conversion_success_rate": 0.8,
+    "mean_omr_ned_success_only": 0.0791750629699673,
+    "mean_note_f1_success_only": 0.8556528793660816,
+    "mean_omr_ned_failure_as_1": 0.26334005037597386
+  }
+]

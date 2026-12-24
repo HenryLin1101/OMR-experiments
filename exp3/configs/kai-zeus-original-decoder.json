@@ -1,0 +1,12 @@
+{
+  "split": "evaluation",
+  "protocol": "Cached Zeus LMX decoder ablation; no inference; unchanged reference and scoring; original Delinearizer without custom repairs",
+  "original_decoder_commit": "f4f45ac523ebe09832342270a68b1b4368f63da2",
+  "models": [{
+    "id": "zeus-original-decoder",
+    "format": "lmx",
+    "scopes": ["system"],
+    "command": ["/home/allegro/omr-scenario-benchmark/.venv/bin/python", "adapters/reuse_zeus_output.py", "--run", "/home/allegro/omr-scenario-benchmark/runs/lieder-all-systems", "--id", "{id}", "--output", "{output}"],
+    "converter": ["/home/allegro/omr-scenario-benchmark/.venv/bin/python", "adapters/convert_original_lmx.py", "--repo", "third_party/olimpic-decoder-original", "{input}", "{output}"]
+  }]
+}

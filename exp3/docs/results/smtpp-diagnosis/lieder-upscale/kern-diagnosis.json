@@ -1,0 +1,437 @@
+[
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-06031ec033bf1893-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.9959677419354838,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 25,
+        "text": "expected 3, found 2: .\t8A-L"
+      }
+    },
+    "lines": 260,
+    "notes": 26,
+    "rests": 5,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-06031ec033bf1893-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 3, found 4: 8r\t2dd-\t2e- 2g 2dd-\t4r"
+      }
+    },
+    "lines": 244,
+    "notes": 2,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-3403a99365973352-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 19,
+        "text": "expected 2, found 3: 4BBB- 4BB-\t.\t4d- 4e-"
+      }
+    },
+    "lines": 35,
+    "notes": 17,
+    "rests": 5,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-3403a99365973352-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 14,
+        "text": "expected 2, found 3: 4r\t2G] 2g:\t4r"
+      }
+    },
+    "lines": 32,
+    "notes": 7,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-4c1d54729cbc5ec6-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 168,
+        "text": "expected 2, found 3: 8DD#\t4.an[ 4.cc#[\t16r"
+      }
+    },
+    "lines": 202,
+    "notes": 146,
+    "rests": 73,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-4c1d54729cbc5ec6-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 158,
+        "text": "expected 2, found 3: 8r\t8b#L\t16g#L"
+      }
+    },
+    "lines": 195,
+    "notes": 141,
+    "rests": 77,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-55bb0099822ae1fe-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 6,
+        "text": "8"
+      },
+      "field_count_mismatch": {
+        "line": 36,
+        "text": "expected 3, found 4: 24DD-L\t1.GGG-\t1r\t1r"
+      }
+    },
+    "lines": 139,
+    "notes": 56,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-55bb0099822ae1fe-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 9,
+        "text": "8"
+      },
+      "field_count_mismatch": {
+        "line": 10,
+        "text": "expected 3, found 1: 24A-"
+      }
+    },
+    "lines": 32,
+    "notes": 4,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-5d93202941206aa7-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.001347708894879,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "invalid_token": {
+        "line": 12,
+        "text": "12"
+      },
+      "field_count_mismatch": {
+        "line": 34,
+        "text": "expected 3, found 4: 4e]\t4B-\t16ffnL\t4b-"
+      }
+    },
+    "lines": 169,
+    "notes": 1,
+    "rests": 25,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-5d93202941206aa7-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 20,
+        "text": "expected 4, found 3: 8r\t8r\t8r"
+      }
+    },
+    "lines": 125,
+    "notes": 1,
+    "rests": 9,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-646763a479af8064-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "ok",
+    "metric": "ok",
+    "hit_length_cap": false,
+    "scale": 1.877370417193426,
+    "cause": "structurally_valid",
+    "issues": {},
+    "lines": 35,
+    "notes": 46,
+    "rests": 8,
+    "terminated": true,
+    "converter_error": "offsetInScore(startIdx=30) is negative: -1.0"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-646763a479af8064-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 8,
+        "text": "expected 3, found 4: .\t4G\t1ee\t4e 4b-"
+      }
+    },
+    "lines": 71,
+    "notes": 5,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-ad1f5db7b96f16da-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 32,
+        "text": "expected 2, found 3: .\t.\t."
+      }
+    },
+    "lines": 148,
+    "notes": 6,
+    "rests": 1,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-ad1f5db7b96f16da-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 10,
+        "text": "expected 3, found 2: 2.GG 2.F\t2.A 2.d"
+      }
+    },
+    "lines": 61,
+    "notes": 2,
+    "rests": 2,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-d5c75984f482ef4a-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "mixed_interpretation_line": {
+        "line": 5,
+        "text": "8\t*-"
+      },
+      "field_count_mismatch": {
+        "line": 126,
+        "text": "expected 3, found 2: *-\t*-"
+      }
+    },
+    "lines": 126,
+    "notes": 170,
+    "rests": 68,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-d5c75984f482ef4a-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 63,
+        "text": "expected 3, found 4: 8E-\t.\t.\t4b-"
+      }
+    },
+    "lines": 117,
+    "notes": 124,
+    "rests": 10,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-d908f9b37a5815cc-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 1.9959677419354838,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 6,
+        "text": "expected 3, found 2: 2.D 2GG\t1.g 1.b-"
+      }
+    },
+    "lines": 199,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-d908f9b37a5815cc-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 7,
+        "text": "expected 2, found 3: 2FF 2GG\t\t2G 2B 2d 2g"
+      }
+    },
+    "lines": 31,
+    "notes": 6,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-f7e1d954aef13017-source-pdf",
+    "condition": "source-pdf",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "mixed_interpretation_line": {
+        "line": 5,
+        "text": "8\t*-"
+      },
+      "field_count_mismatch": {
+        "line": 6,
+        "text": "expected 2, found 3: 8FFL\t8CC#L\t8.r"
+      }
+    },
+    "lines": 143,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  },
+  {
+    "run": "smtpp-lieder-upscale-20261013",
+    "id": "lieder-f7e1d954aef13017-typeset",
+    "condition": "typeset",
+    "conversion": "failed",
+    "metric": "not_run",
+    "hit_length_cap": false,
+    "scale": 2.05078125,
+    "cause": "field_count_mismatch",
+    "issues": {
+      "field_count_mismatch": {
+        "line": 3,
+        "text": "expected 4, found 3: *clefF4\t*clefF4\t*clefG2"
+      }
+    },
+    "lines": 119,
+    "notes": 0,
+    "rests": 0,
+    "terminated": false,
+    "converter_error": "ValueError: No notes/rests after fixed-header restoration"
+  }
+]

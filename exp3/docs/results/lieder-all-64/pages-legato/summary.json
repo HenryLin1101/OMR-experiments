@@ -1,0 +1,30 @@
+[
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "source-pdf",
+    "scope": "page",
+    "n": 64,
+    "eligible_n": 64,
+    "evaluated_n": 63,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.36462707000664585,
+    "mean_note_f1_success_only": 0.2651249753950053,
+    "mean_measure_f1_success_only": 0.38277594204458526,
+    "mean_omr_ned_failure_as_1": 0.374554772037792
+  },
+  {
+    "model": "legato-abc",
+    "texture": "piano",
+    "condition": "typeset",
+    "scope": "page",
+    "n": 64,
+    "eligible_n": 64,
+    "evaluated_n": 64,
+    "conversion_success_rate": 1.0,
+    "mean_omr_ned_success_only": 0.243811623531423,
+    "mean_note_f1_success_only": 0.38711576591763397,
+    "mean_measure_f1_success_only": 0.5270543753508465,
+    "mean_omr_ned_failure_as_1": 0.243811623531423
+  }
+]

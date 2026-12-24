@@ -1,0 +1,11 @@
+﻿id,model,dataset,score_id,texture,condition,scope,native_format,inference_status,conversion_status,render_status,metric_status,omr_ned,note_f1,pipeline_seconds
+fpgs-test-0000,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0000,piano,synthetic-in-domain,page,kern,ok,failed,not_run,not_run,,,126.89449490000334
+fpgs-test-0001,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0001,piano,synthetic-in-domain,page,kern,ok,failed,not_run,not_run,,,37.735814094998204
+fpgs-test-0002,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0002,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.3963270142180095,0.06741573033707865,137.87235637100093
+fpgs-test-0003,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0003,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.39878048780487807,0.026831785345717233,122.97680948100242
+fpgs-test-0004,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0004,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.0,1.0,121.2441545010006
+fpgs-test-0005,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0005,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.015101289134438306,0.7026515151515151,140.8223601799982
+fpgs-test-0006,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0006,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.0,1.0,7.228524051002751
+fpgs-test-0007,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0007,piano,synthetic-in-domain,page,kern,ok,failed,not_run,not_run,,,235.1030697189999
+fpgs-test-0008,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0008,piano,synthetic-in-domain,page,kern,ok,ok,ok,ok,0.0,1.0,9.134700087000965
+fpgs-test-0009,smtpp-kern,antoniorv6/full-page-grandstaff,fpgs-test-0009,piano,synthetic-in-domain,page,kern,ok,failed,not_run,not_run,,,262.305765289002
